@@ -6779,6 +6779,12 @@
     "repoId": 1504607369,
     "firstSeen": "2026-12-22T15:19:23.312Z"
   },
+  "ddki.mise@1.6.2": {
+    "commit": "9f060705900889250d28783653f9776a5dc3478e",
+    "contentHash": "b881a74f735c991be6d9f956bfb0fc050a9bacfa842816dbbba9e24def707980",
+    "repoId": 1504607369,
+    "firstSeen": "2026-12-22T16:20:29.838Z"
+  },
   "ddki.mobile@1.0.1": {
     "commit": "37b464a1712fecc374777068adca17b2cbd3bb22",
     "contentHash": "7141ec4a7b94b4895700485341e5096bff39b4b0c547b684af9b4dc75a9a1282",
@@ -9502,6 +9508,12 @@
     "contentHash": "c2b9b44b8b20ddc3cd464b0a4fbc66e0cecc4dfd4b4bfb368d74e84380c81f15",
     "repoId": 1497272758,
     "firstSeen": "2026-12-20T07:16:08.263Z"
+  },
+  "fhat-dev.openpbs-toolkit@0.1.9": {
+    "commit": "28dac9797d447dd40d5539115e8b3965ac9ffbf5",
+    "contentHash": "672a1389fa3889861e5b733b5bd25463aebc816b68d14d04c1199b06ddbb8705",
+    "repoId": 1497272758,
+    "firstSeen": "2026-12-22T16:20:29.838Z"
   },
   "fireworkofsummer.smart-chat-namer@1.0.0": {
     "commit": "138a03ea41eb3ca8f25cd41ffd2e0a0729390a94",
