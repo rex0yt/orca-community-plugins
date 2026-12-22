@@ -22481,6 +22481,12 @@
     "repoId": 1496937955,
     "firstSeen": "2026-12-16T22:42:41.156Z"
   },
+  "riondev.agentduck@0.0.9": {
+    "commit": "45a0b5a3bca0d978b3274e996a4f4bd559eccdb8",
+    "contentHash": "1f2aa7bd8f5820fa157dca98103e6762185587a2a0626157b889c8ec5676c82b",
+    "repoId": 1500223674,
+    "firstSeen": "2026-12-22T07:07:42.886Z"
+  },
   "rizanw.steno@0.1.6": {
     "commit": "525d38345f30e66d9dfe0211557b1e24d9187076",
     "contentHash": "358dbd236c5ff115aafa2598045d1e1f8e437e94a52326694da973164f17fa08",
@@ -23464,6 +23470,12 @@
     "contentHash": "be92cc52208dec6ab05e940e363ff38530c70b0b99690fd2b00ec938fc412dcb",
     "repoId": 1501468882,
     "firstSeen": "2026-12-21T13:07:17.498Z"
+  },
+  "selenehyun.verdict@0.6.0": {
+    "commit": "57ef1695ef14ee80819f0f093a6995b533d02e59",
+    "contentHash": "8221b399ce148ee3df6552bb327522c7a93ad6e855b447b2d4895bc38046dabf",
+    "repoId": 1501468882,
+    "firstSeen": "2026-12-22T07:07:42.886Z"
   },
   "senadaruc.grazr@0.11.0": {
     "commit": "bfbda265a1ded83195e44f81bdb3c272aa550287",
@@ -25277,6 +25289,12 @@
     "repoId": 1496088585,
     "firstSeen": "2026-12-14T11:10:38.053Z"
   },
+  "t7r5fz7848-lab.multi-repo-review@0.1.0": {
+    "commit": "ad53eacb47b5f0e5b0466b803274368ce1b88360",
+    "contentHash": "c28ece0f89fcbc3de9fa1f77429ab9c4646b6d32fa395080491c84f9a380bcca",
+    "repoId": 1506677282,
+    "firstSeen": "2026-12-22T07:07:42.886Z"
+  },
   "tagliatti.openapi-preview@0.1.0": {
     "commit": "ef949604d1513e1c49a9406d5a843d04dbbb278c",
     "contentHash": "6c918d8b13388dc518fd6412572f44b6ff80b89c81814fedb9d069814ef14419",
@@ -25300,6 +25318,12 @@
     "contentHash": "d790fe3aac06b28e7c0e47f1704894afcc995b13c507f72c24660b5c14bbb52c",
     "repoId": 1506567687,
     "firstSeen": "2026-12-22T04:42:53.748Z"
+  },
+  "taiyanyu.obsidian-aurora@2.0.0": {
+    "commit": "8e4b72eaa018affbc7eda9cfa261aea23d7968f1",
+    "contentHash": "bd569fe258f472f8b4f5a145c7732c9ea4d4d12a338c954becd80f251ce4539e",
+    "repoId": 1506567687,
+    "firstSeen": "2026-12-22T07:07:42.886Z"
   },
   "takboo.frost-sakura@1.1.0": {
     "commit": "b127e105e9e76608864fb2dc5725b241bc095ce8",
@@ -28270,6 +28294,12 @@
     "contentHash": "9c1fdbe267a989411e7387e31779cbc47005ae375632045f9049f701b8dfb228",
     "repoId": 1489278558,
     "firstSeen": "2026-12-10T02:27:38.731Z"
+  },
+  "xianyuspadding.dolly-stock@0.1.2": {
+    "commit": "4d61a9b7485ce819702b11b360b809dab2be72f3",
+    "contentHash": "85e5e1fe6fef9a4107a2be8f304d7e7099e4ca377b09a0c3c836da5c5a83eb9a",
+    "repoId": 1489278558,
+    "firstSeen": "2026-12-22T07:07:42.886Z"
   },
   "xiaoan19.workspace-commit-graph@1.1.0": {
     "commit": "fb926103c65f6198b29ac1238014ad41e479dcbb",

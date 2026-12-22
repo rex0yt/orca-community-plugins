@@ -6338,6 +6338,12 @@
     "repository": "Rifat1/orca-plugin-pomoMusic",
     "firstSeen": "2026-12-14T22:43:33.938Z"
   },
+  "riondev.agentduck": {
+    "repoId": 1500223674,
+    "ownerId": 46412481,
+    "repository": "RionDev/AgentDuck",
+    "firstSeen": "2026-12-22T07:07:42.886Z"
+  },
   "rizanw.steno": {
     "repoId": 1457501116,
     "ownerId": 32553461,
@@ -7249,6 +7255,12 @@
     "ownerId": 154748261,
     "repository": "Syharipf/provider-usage",
     "firstSeen": "2026-12-14T11:10:38.053Z"
+  },
+  "t7r5fz7848-lab.multi-repo-review": {
+    "repoId": 1506677282,
+    "ownerId": 274158293,
+    "repository": "t7r5fz7848-lab/orca-multi-repo-review",
+    "firstSeen": "2026-12-22T07:07:42.886Z"
   },
   "tagliatti.openapi-preview": {
     "repoId": 1457071871,
