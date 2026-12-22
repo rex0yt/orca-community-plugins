@@ -7067,6 +7067,12 @@
     "repoId": 1506200818,
     "firstSeen": "2026-12-22T10:09:09.465Z"
   },
+  "digi-lab-io.coder-remote@0.3.1": {
+    "commit": "b4c93b4fa0317b6aef1529ae6d66c3f1e0b1f281",
+    "contentHash": "bd2c113f2bfe8acf1b9c83dac2ea0afb09e964f5635a3206840a4f71b548bd01",
+    "repoId": 1506200818,
+    "firstSeen": "2026-12-22T10:21:35.134Z"
+  },
   "dimsedra.borderless-mono@0.1.6": {
     "commit": "1f0dc3eb4a194554b1a6cb5eecd316c3b5e2c500",
     "contentHash": "67817f39274fcb9e8fd948532d4329a5e2e9f4d02374c4ebf6c25e9c7592a13e",
@@ -13793,6 +13799,12 @@
     "repoId": 1502681044,
     "firstSeen": "2026-12-20T02:18:25.975Z"
   },
+  "kar1n1911.roundtable@1.5.0": {
+    "commit": "c5a415151a390d416cd78b0143149dd4896d0834",
+    "contentHash": "567254f0e91a0ee1319597e702b1ad6d2dd5fc308c345f54a94bb95d1ae55422",
+    "repoId": 1502681044,
+    "firstSeen": "2026-12-22T10:21:35.134Z"
+  },
   "karazum.fizz-syntax@0.1.0": {
     "commit": "aec7fbc85f9cbb9be0d709e996051f20dcd79762",
     "contentHash": "360f5d14dd226e403b175d2f88f82b8d387de50c51a6a678c5340bda47896687",
@@ -17362,6 +17374,12 @@
     "contentHash": "4c33d02e7d09419043274e7afa9724710bfa72ca4e273b9dbf0d40b5717eccc9",
     "repoId": 1497301997,
     "firstSeen": "2026-12-22T06:45:34.051Z"
+  },
+  "maxichao.feature-hub@0.2.8": {
+    "commit": "9000e3dcaddf60b821d37df584277da9ebea2438",
+    "contentHash": "5dcbf6ecfd543a01b8928f062164332110c5049aaaa9ac51182ede5e8b9413bc",
+    "repoId": 1497301997,
+    "firstSeen": "2026-12-22T10:21:35.134Z"
   },
   "maxichao.issue-investigation@0.1.0": {
     "commit": "e858251979ee63958a2d45cdeb897fa0bbdfa1e7",
@@ -25823,6 +25841,12 @@
     "repoId": 1492177479,
     "firstSeen": "2026-12-22T06:24:19.762Z"
   },
+  "tayduynguyen.encoding-explorer@1.10.5": {
+    "commit": "c916381feb42dbad089603ebb77d656717e465d0",
+    "contentHash": "7b78f73bd30164f87ba9006b67cd2080799631aea8a0f582ea593c1d66ebfd5c",
+    "repoId": 1492177479,
+    "firstSeen": "2026-12-22T10:21:35.134Z"
+  },
   "tayduynguyen.encoding-explorer@1.6.0": {
     "commit": "c31be1c3d485e12ab36e15bae56c39e755d13995",
     "contentHash": "bc7124201570f78716924c4b4526029c2cebc778f5a9c631d6609f9bfe26f61d",
@@ -27556,6 +27580,12 @@
     "contentHash": "6377baba035afe6ffa2bc36c0f5713749b25772419d6ddc02ee8085c9acbe4ce",
     "repoId": 1506776388,
     "firstSeen": "2026-12-22T10:09:09.465Z"
+  },
+  "wangsiyuan0215.multi-repo-git@1.2.0": {
+    "commit": "dceb57e40eb9ef25c0ae2dfc2803ae64c905d0d4",
+    "contentHash": "3001dce0ab6752c92547476a513399c80847af8bce3cb6b0ce9dc385c6f1be05",
+    "repoId": 1506776388,
+    "firstSeen": "2026-12-22T10:21:35.134Z"
   },
   "wds980312.dingtalk-personal-copilot@0.1.0": {
     "commit": "1f032f975b38c6da42b8ee00112259e55436f493",
