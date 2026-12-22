@@ -443,6 +443,12 @@
     "repository": "alexesprit/orca-unfancy-file-icons",
     "firstSeen": "2026-11-05T14:15:56.349Z"
   },
+  "alexhiesch.agentview": {
+    "repoId": 1490205065,
+    "ownerId": 9136948,
+    "repository": "AlexHiesch/AgentView",
+    "firstSeen": "2026-12-22T23:08:25.675Z"
+  },
   "alfianahar.mermaid-sidebar": {
     "repoId": 1479188889,
     "ownerId": 58506749,
@@ -3655,6 +3661,12 @@
     "ownerId": 103128282,
     "repository": "icacerescai/orca-walkie-talkie",
     "firstSeen": "2026-12-19T11:18:49.918Z"
+  },
+  "iceq-jo.dither": {
+    "repoId": 1507825474,
+    "ownerId": 151853839,
+    "repository": "ICEQ-JO/dither-orca",
+    "firstSeen": "2026-12-22T23:08:25.675Z"
   },
   "iceq-jo.tape": {
     "repoId": 1502686896,
