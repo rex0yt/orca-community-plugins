@@ -4250,6 +4250,12 @@
     "repository": "JonesZeng/orca-orchestra",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "joneszeng.swarm-radar": {
+    "repoId": 1507346779,
+    "ownerId": 37136863,
+    "repository": "JonesZeng/orca-swarm-radar",
+    "firstSeen": "2026-12-22T18:10:17.057Z"
+  },
   "jonstuebe.todos": {
     "repoId": 1458007942,
     "ownerId": 156722,
@@ -4327,6 +4333,12 @@
     "ownerId": 54363948,
     "repository": "JuanTorchia/gmm-gitea-orca",
     "firstSeen": "2026-12-16T20:16:19.284Z"
+  },
+  "junkaleb-hash.between-bots": {
+    "repoId": 1507270872,
+    "ownerId": 236157417,
+    "repository": "junkaleb-hash/orca-between-bots",
+    "firstSeen": "2026-12-22T18:10:17.057Z"
   },
   "jvm-builds.runner": {
     "repoId": 1491805490,
