@@ -20795,6 +20795,12 @@
     "repoId": 1498836328,
     "firstSeen": "2026-12-18T06:22:25.277Z"
   },
+  "notice-cx.ntasks@0.1.0": {
+    "commit": "755372d8ceba10ffefab98093f29c738fba04e13",
+    "contentHash": "15f5e05be4dd55c4d1331482f249ea350cccea842c8808c7d863c3c40f41c421",
+    "repoId": 1507621333,
+    "firstSeen": "2026-12-22T19:18:27.722Z"
+  },
   "novarave.model-router@1.0.0": {
     "commit": "6adb7bd48cfeed6a78ddf66961ef9386bdef58ac",
     "contentHash": "36884e860a0937bef04ddf97e813a7e937dd9969e984757ef966d1282dad0664",
@@ -21514,6 +21520,12 @@
     "contentHash": "50343ea1fa96ef9d2847b3050610bc7db0a52127182035ef24b42fa0f98fb6ec",
     "repoId": 1505086990,
     "firstSeen": "2026-12-22T06:24:19.762Z"
+  },
+  "otherwow.bot-attendance@1.4.12": {
+    "commit": "1d607ad1def1de9f8aec5d715572a5148ff9d97c",
+    "contentHash": "549cc03e7e838d713f4f7dca5073179e8d26db5c163f63209a6958c0dee1deb9",
+    "repoId": 1505086990,
+    "firstSeen": "2026-12-22T19:18:27.722Z"
   },
   "otherwow.bot-attendance@1.4.2": {
     "commit": "92329b6889bdf6a9203a84c31dedb08006088ab7",
