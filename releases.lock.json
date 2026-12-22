@@ -4883,6 +4883,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-20T14:42:30.080Z"
   },
+  "chaoc2624.board-pro@0.10.24": {
+    "commit": "ca3e30ccfdaf474b0510fa9f1820d9c659b5e80d",
+    "contentHash": "8ee3f9d6e17eb83cc39d9fdf026909c48940c78783ecbda6c0f1aef13c8c6605",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-22T19:09:02.048Z"
+  },
   "chaoc2624.board-pro@0.10.3": {
     "commit": "9d3fe8392e39570f2940b1e108cd3aac5c77ef4d",
     "contentHash": "173b2aace55a803efd8ec5143dec2eab3091da9b66a622b05af823dcf49ef681",
@@ -7096,6 +7102,12 @@
     "contentHash": "995c79b0f5082940319fbe9226cbe1fe60a9f97cbbada247b62052df1cdd33ce",
     "repoId": 1446064030,
     "firstSeen": "2026-12-09T14:45:11.414Z"
+  },
+  "dennysan7.task-overview@0.2.1": {
+    "commit": "78f5584d925a4edeb12200879e0c6e8d6a7edae0",
+    "contentHash": "ad7deae4fd1da3203f60dc0e2eb94bd5654e469a9aa4506af9e3a576e51256d7",
+    "repoId": 1504859519,
+    "firstSeen": "2026-12-22T19:09:02.048Z"
   },
   "desk36hq.quotamax@0.1.0": {
     "commit": "e31ce8952092bc8ea356cda1973366c87032000c",
@@ -15640,6 +15652,12 @@
     "contentHash": "248a61cb945bd52fcc89608786264c2ee3fd8d248bf528a8431e3ba69d86d3cb",
     "repoId": 1472270082,
     "firstSeen": "2026-12-08T02:09:59.574Z"
+  },
+  "lilykos.fishbone-progress@1.1.0": {
+    "commit": "24386517175f7e3e61da5dc2a9df2df29878b5af",
+    "contentHash": "ea579ae0b9d631e45a3af0e8f17def42f0cc5c993641fa776f22be016ef9b48b",
+    "repoId": 1472270082,
+    "firstSeen": "2026-12-22T19:09:02.048Z"
   },
   "lilykos.fishbone-themes@0.1.0": {
     "commit": "ac7be653a11e70a808f9fa941893082296217a24",
