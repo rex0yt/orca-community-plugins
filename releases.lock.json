@@ -10697,6 +10697,12 @@
     "repoId": 1488430516,
     "firstSeen": "2026-12-08T18:07:52.022Z"
   },
+  "greenteethskull.polyglot-notebook@0.1.0": {
+    "commit": "a78d93deefc7899bd6c8ed9418e34d937fe6f32d",
+    "contentHash": "4274f4395203e750e4114d4dfdc407c2138b636fb026268c39aa6ee8f0a01069",
+    "repoId": 1507859684,
+    "firstSeen": "2026-12-22T23:42:46.075Z"
+  },
   "gri-i.obsidian-chat-export@0.3.2": {
     "commit": "1b915d6899e7050c9a97df91ec1b2527cceafa4f",
     "contentHash": "e3955f6eec18ef21a305ec83539a442a6a9d479cb5a1dd52e9dbbf4d22c8fbae",
@@ -27142,6 +27148,12 @@
     "contentHash": "569c107454677ff3b658f1d25f7b691319b86b141d8ecf2e6751438d0b14303f",
     "repoId": 1507816135,
     "firstSeen": "2026-12-22T23:08:25.675Z"
+  },
+  "thuongtin.seatkeeper@0.2.2": {
+    "commit": "75287369ebcf1bdcb91e32fa488b6a89b2ecd0f3",
+    "contentHash": "d2b581fcc380a0a34ba3d718c3515490a2d17c42943dfe734808d91efe472186",
+    "repoId": 1507816135,
+    "firstSeen": "2026-12-22T23:42:46.075Z"
   },
   "thurue.chat-scheduler@0.1.0": {
     "commit": "dbe159b9216210bfb2638c577946c9c22a8f9220",
