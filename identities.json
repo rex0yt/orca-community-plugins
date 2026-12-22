@@ -2045,6 +2045,12 @@
     "repository": "dflow-sh/orca-plugin",
     "firstSeen": "2026-12-07T10:18:02.481Z"
   },
+  "dgies1.coolify": {
+    "repoId": 1507380549,
+    "ownerId": 6677878,
+    "repository": "Dgies1/orca-coolify",
+    "firstSeen": "2026-12-22T16:11:42.547Z"
+  },
   "diegohonorio.painel-trabalho": {
     "repoId": 1450403143,
     "ownerId": 42255462,
@@ -2888,6 +2894,12 @@
     "repository": "funnysomething/IdleOrca",
     "firstSeen": "2026-12-04T05:42:48.894Z"
   },
+  "furaidosu.dev-progress": {
+    "repoId": 1507396215,
+    "ownerId": 372382383,
+    "repository": "furaidosu/orca-dev-progress",
+    "firstSeen": "2026-12-22T16:11:42.547Z"
+  },
   "fvambi.intake-factory": {
     "repoId": 1496409799,
     "ownerId": 323033158,
@@ -3559,6 +3571,12 @@
     "ownerId": 147599377,
     "repository": "iamfaist/orca-source-control",
     "firstSeen": "2026-11-27T14:17:33.641Z"
+  },
+  "iamroma.running-thread-board": {
+    "repoId": 1507278416,
+    "ownerId": 17610088,
+    "repository": "iamroma/orca-running-thread-board",
+    "firstSeen": "2026-12-22T16:11:42.547Z"
   },
   "ianluo.orange-robot": {
     "repoId": 1492633659,
@@ -4921,6 +4939,12 @@
     "ownerId": 48643189,
     "repository": "luxiangze/plasmid-viewer",
     "firstSeen": "2026-11-30T00:07:01.693Z"
+  },
+  "luyee6813.gitea-browser": {
+    "repoId": 1507359810,
+    "ownerId": 42244975,
+    "repository": "LuYee6813/orca-gitea-browser",
+    "firstSeen": "2026-12-22T16:11:42.547Z"
   },
   "lwwtl.worker-model": {
     "repoId": 1483326185,
