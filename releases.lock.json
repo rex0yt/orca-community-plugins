@@ -11393,6 +11393,12 @@
     "repoId": 1501741176,
     "firstSeen": "2026-12-21T19:42:31.273Z"
   },
+  "hyperherox.fixly@0.17.0": {
+    "commit": "73fd21de4c893dc64c410d43a5fbd98a58d2490a",
+    "contentHash": "369d3771b9c9e304d98d485777e05f9bfe3ebdeae8a2d7ff09a7aefd959fdc9c",
+    "repoId": 1501741176,
+    "firstSeen": "2026-12-22T05:08:32.548Z"
+  },
   "i1eanch.obsidian-for-orca@0.15.0": {
     "commit": "091e8abdf6e8377f24d5685f1715627d3995c2d1",
     "contentHash": "72629b70108a26f407c4d73f2aaf97b790cbdef6c07855fab9720a72d751a04b",
@@ -12796,6 +12802,12 @@
     "contentHash": "5e1399a84a3af85f28f8418da456dee6a5d4853d95ea8a2778a2ba01af3e85c2",
     "repoId": 1500070900,
     "firstSeen": "2026-12-19T19:08:17.623Z"
+  },
+  "jecyxyf.colab-plugin@0.0.6": {
+    "commit": "d2cdf1699feac739654529f58706b70345ccad6b",
+    "contentHash": "123e766ab8dce52af2607be2649ac5453212f1871fa671629c32c677ff0a083d",
+    "repoId": 1500070900,
+    "firstSeen": "2026-12-22T05:08:32.548Z"
   },
   "jecyxyf.tps-plugin@1.6.10": {
     "commit": "05b99071cd99306da63fdd1f0f41ee8cfb461624",
@@ -21689,6 +21701,12 @@
     "repoId": 1501532247,
     "firstSeen": "2026-12-22T04:17:21.334Z"
   },
+  "qpwoei0123.orkit-pod@0.12.0": {
+    "commit": "88ba0045958b998e4881371f0d9fe32db1f7c3c6",
+    "contentHash": "976e3861f4581facee80a9faf833fa922f111f3fff102658844012fd47a77c95",
+    "repoId": 1501532247,
+    "firstSeen": "2026-12-22T05:08:32.548Z"
+  },
   "qpwoei0123.orkit-pod@0.2.0": {
     "commit": "e73198a809c2d5e159570349933481b131187a04",
     "contentHash": "94f48b8a5b624feb85d2b5c3ce87b592ee4617981b4a160879db19f2517884d2",
@@ -23093,6 +23111,12 @@
     "repoId": 1446721393,
     "firstSeen": "2026-12-21T06:52:53.191Z"
   },
+  "satangbudsai.git-control@0.18.0": {
+    "commit": "6562589f8db3f9dbfd275ad4bd646b73e0287a1b",
+    "contentHash": "2c0a9dd20de94c43fedad4690ad7a0a62fbc89812f2d9d0ca9d4d9b353c1a489",
+    "repoId": 1446721393,
+    "firstSeen": "2026-12-22T05:08:32.548Z"
+  },
   "satangbudsai.git-control@0.5.0": {
     "commit": "8636505234ddbdf16a82bbabd45c8b5d555c822d",
     "contentHash": "60a2104bc4ef2e338672cb61aa392cb41ca076893044d13bfbdc8e6fa817d713",
@@ -24334,6 +24358,12 @@
     "contentHash": "3e4b496c93ea48e6960eb76eaa2dd58d13066a19fb34a8724da298fbd6eead22",
     "repoId": 1501755178,
     "firstSeen": "2026-12-22T04:42:53.748Z"
+  },
+  "snowloong.wecom-bridge@0.16.4": {
+    "commit": "f8dd2249f8ab0638e016e8477ce7e0ee13f2e787",
+    "contentHash": "d251ee87e129ad96f6ca7b6cd8016bd693776bf4023e12d2aa3af31cf871c389",
+    "repoId": 1501755178,
+    "firstSeen": "2026-12-22T05:08:32.548Z"
   },
   "sofiacnm.inside-the-black-box@0.3.1": {
     "commit": "815b2bb6e5746431109bb298f16dd44c4751b9ae",
@@ -25606,6 +25636,12 @@
     "contentHash": "b8ecd9d44002f75aeac265af3de9952c3cabf9327b8cd6ff010c440f52a70e75",
     "repoId": 1471790793,
     "firstSeen": "2026-11-25T13:42:41.954Z"
+  },
+  "the0807.dark-charcoal-theme@2.1.0": {
+    "commit": "d4563933c794bf08e1d952ba324b50f4594e3ab3",
+    "contentHash": "0bcb36f4d87b15a08f55bcfe45dc5d162584c1141c56acb2d8464f74d63da0e5",
+    "repoId": 952722667,
+    "firstSeen": "2026-12-22T05:08:32.548Z"
   },
   "thegram-one.thegram@5.19.0": {
     "commit": "4db3f0f6bd507ef1d95d2ba8d34cfd1ed9451c3d",
@@ -28168,6 +28204,12 @@
     "contentHash": "78b37c314d98963a7eacf5def1bf44144d608b1297292bcbbf6578282cc8355c",
     "repoId": 1489515218,
     "firstSeen": "2026-12-09T08:25:29.922Z"
+  },
+  "xiaosenho.db-studio@0.2.0": {
+    "commit": "f60161f44bcbb1d218ac0224bd17b0a11e6f1e36",
+    "contentHash": "2ecb6761e99e079b391fc660fd5e354dc1b54760e848fe70115f254ab59b15ef",
+    "repoId": 1506550233,
+    "firstSeen": "2026-12-22T05:08:32.548Z"
   },
   "xixian42.workinone@1.0.0": {
     "commit": "a59a93855b22b14fe5f4ed05c230e26efc2a7ed2",
