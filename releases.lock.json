@@ -11405,6 +11405,12 @@
     "repoId": 1501741176,
     "firstSeen": "2026-12-22T05:08:32.548Z"
   },
+  "hyperherox.fixly@0.17.2": {
+    "commit": "1732572ca6e15b0a28fd757fcd79b92cbdbc92be",
+    "contentHash": "10289e7255260b311bafee4dfe4d99c5154feb54e1c21f61eaff30845b29c08d",
+    "repoId": 1501741176,
+    "firstSeen": "2026-12-22T05:42:22.612Z"
+  },
   "i1eanch.obsidian-for-orca@0.15.0": {
     "commit": "091e8abdf6e8377f24d5685f1715627d3995c2d1",
     "contentHash": "72629b70108a26f407c4d73f2aaf97b790cbdef6c07855fab9720a72d751a04b",
@@ -24377,6 +24383,12 @@
     "repoId": 1501755178,
     "firstSeen": "2026-12-22T05:08:32.548Z"
   },
+  "snowloong.wecom-bridge@0.16.5": {
+    "commit": "485101df9e4425358fb8b8a8f3f5d1201ceeca57",
+    "contentHash": "6c173c485e86407208d4e917dad6c6b31c97a4a0898c9e1f15fa76555c0c2f1d",
+    "repoId": 1501755178,
+    "firstSeen": "2026-12-22T05:42:22.612Z"
+  },
   "sofiacnm.inside-the-black-box@0.3.1": {
     "commit": "815b2bb6e5746431109bb298f16dd44c4751b9ae",
     "contentHash": "d62f265adb4f8d18b7cba38cd48377e3b1f60a89040e3ef20fdf7d26323645ec",
@@ -25654,6 +25666,12 @@
     "contentHash": "0bcb36f4d87b15a08f55bcfe45dc5d162584c1141c56acb2d8464f74d63da0e5",
     "repoId": 952722667,
     "firstSeen": "2026-12-22T05:08:32.548Z"
+  },
+  "the0807.dark-charcoal-theme@2.1.1": {
+    "commit": "a97c91be2ea2a7aee1ae46e5762c4c94a5a9956b",
+    "contentHash": "f64ac96a91657814ec2da973b162f2d08eb604b2bb674f26b58bb0eb145e55c5",
+    "repoId": 952722667,
+    "firstSeen": "2026-12-22T05:42:22.612Z"
   },
   "thegram-one.thegram@5.19.0": {
     "commit": "4db3f0f6bd507ef1d95d2ba8d34cfd1ed9451c3d",
