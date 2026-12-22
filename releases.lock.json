@@ -287,6 +287,12 @@
     "repoId": 1452144698,
     "firstSeen": "2026-11-10T03:39:00.491Z"
   },
+  "37chengshan.load-swarm@0.2.1": {
+    "commit": "3f336a1e94d4d5026bbd2b4684e195e29ed5f081",
+    "contentHash": "6a62176e9bf76f770dbc9b0edb80963d2d67b25edcb8b5a42d1683a9561a9369",
+    "repoId": 1507164394,
+    "firstSeen": "2026-12-22T14:10:35.194Z"
+  },
   "394481125.news-feeds@0.3.0": {
     "commit": "1540d989e8c38f6536689ba96aa9cc222f53dc50",
     "contentHash": "c5252af672d511f59293cb5653f39c8f38da2e439b08c9ccdf183dd459e48635",
@@ -11717,6 +11723,12 @@
     "repoId": 1501741176,
     "firstSeen": "2026-12-22T08:42:54.856Z"
   },
+  "hyperherox.fixly@0.22.0": {
+    "commit": "25cf9101f2afefb73411a2a95af9df670d679bcd",
+    "contentHash": "3a7a059e78730b8aa373dc62e6e6dce0c42664908914340b2c878ddde7d1f123",
+    "repoId": 1501741176,
+    "firstSeen": "2026-12-22T14:10:35.194Z"
+  },
   "i1eanch.obsidian-for-orca@0.15.0": {
     "commit": "091e8abdf6e8377f24d5685f1715627d3995c2d1",
     "contentHash": "72629b70108a26f407c4d73f2aaf97b790cbdef6c07855fab9720a72d751a04b",
@@ -16139,6 +16151,12 @@
     "repoId": 1478705407,
     "firstSeen": "2026-12-21T02:20:42.062Z"
   },
+  "lukechu88.weixin-clawbot@1.0.4": {
+    "commit": "b56d8be6337525b1d58844f0382ed7c4ae27bdc5",
+    "contentHash": "2e311bfe3a6079c6d6007bc01226b22a87d7402501f28c9175ec2a4eb2f3f435",
+    "repoId": 1478705407,
+    "firstSeen": "2026-12-22T14:10:35.194Z"
+  },
   "lukkaz.autopilot@0.1.11": {
     "commit": "31259be3e789febcee61526838d40033783e0b5a",
     "contentHash": "196960d2076a61e0c3e4298528a05e26b36aa75adf0a902b6b9d8d39d1be4ce8",
@@ -17920,6 +17938,12 @@
     "contentHash": "1b55bda9901d94663397361f6c9bcb56235442b3f67bf9437f5fbd0d4a060558",
     "repoId": 1483065336,
     "firstSeen": "2026-12-22T13:28:40.417Z"
+  },
+  "meteorpark.looknmedam@0.21.1": {
+    "commit": "9a6fd32a2cc7266009a85d2e33798116c4017214",
+    "contentHash": "913597911af4556b74df0cceb4bba9e04e3b1ae8c444475aa8825e7b9be1cdc5",
+    "repoId": 1483065336,
+    "firstSeen": "2026-12-22T14:10:35.194Z"
   },
   "meteorpark.looknmedam@0.8.0": {
     "commit": "2e010e8f3a77e1a62adc8c963f8c55dce8f9c6bc",
@@ -20116,6 +20140,12 @@
     "contentHash": "97cf2668f832dfe9221d8db1bbe2036e552ec9d7f5634ee0beb432a6bbb0128a",
     "repoId": 1477653669,
     "firstSeen": "2026-12-22T13:43:02.142Z"
+  },
+  "ngoclinh93qt.bot-factory@0.6.0": {
+    "commit": "68dfaa05732188d1b01c22ed11b39a56ad04fd2f",
+    "contentHash": "ed8876154525f8b3429ba9827e51673b8d2196fe131ed55f871043a13b8aac9b",
+    "repoId": 1477653669,
+    "firstSeen": "2026-12-22T14:10:35.194Z"
   },
   "ngoclinh93qt.bot-metrics@0.1.0": {
     "commit": "ea4d6cb75d950c50f367380347b94f5e13632fc1",
@@ -23068,6 +23098,12 @@
     "contentHash": "891faa97c66b1b00009190be7ef29adf6cc31ea5892a014b0c5a20630e430650",
     "repoId": 1500223674,
     "firstSeen": "2026-12-22T13:43:02.142Z"
+  },
+  "riondev.agentduck@0.0.15": {
+    "commit": "faac630b37e82c40e656b79c58442b5a761cbcb7",
+    "contentHash": "ce6c1a8dd95c2b718d97eef9c7a60a713390eeb602b5fc83618bbc050bae1edc",
+    "repoId": 1500223674,
+    "firstSeen": "2026-12-22T14:10:35.194Z"
   },
   "riondev.agentduck@0.0.9": {
     "commit": "45a0b5a3bca0d978b3274e996a4f4bd559eccdb8",
@@ -26452,6 +26488,12 @@
     "contentHash": "069761cee5f6537d4da8f96478e07aab37fa3cd25e98b6a4145600b2abe0ea09",
     "repoId": 952722667,
     "firstSeen": "2026-12-22T11:08:40.616Z"
+  },
+  "the0807.git-graph-plus@1.1.0": {
+    "commit": "9ca5bab216b14a5b704a05c028f875c6094f71d9",
+    "contentHash": "59281d233eb723b36dc2a23fc2cf40c7bcbacde60178ea784423c1dad43468c8",
+    "repoId": 1181952751,
+    "firstSeen": "2026-12-22T14:10:35.194Z"
   },
   "thegram-one.thegram@5.19.0": {
     "commit": "4db3f0f6bd507ef1d95d2ba8d34cfd1ed9451c3d",

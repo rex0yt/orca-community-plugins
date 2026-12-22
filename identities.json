@@ -71,6 +71,12 @@
     "repository": "2589195970/orca-shiftlens",
     "firstSeen": "2026-11-10T03:39:00.491Z"
   },
+  "37chengshan.load-swarm": {
+    "repoId": 1507164394,
+    "ownerId": 176214655,
+    "repository": "37chengshan/orca-load-swarm",
+    "firstSeen": "2026-12-22T14:10:35.194Z"
+  },
   "394481125.news-feeds": {
     "repoId": 1492439386,
     "ownerId": 26624049,
@@ -7507,6 +7513,12 @@
     "ownerId": 73097985,
     "repository": "the0807/Dark-Charcoal-Theme",
     "firstSeen": "2026-12-22T05:08:32.548Z"
+  },
+  "the0807.git-graph-plus": {
+    "repoId": 1181952751,
+    "ownerId": 73097985,
+    "repository": "the0807/git-graph-plus",
+    "firstSeen": "2026-12-22T14:10:35.194Z"
   },
   "thegram-one.thegram": {
     "repoId": 1505390489,
