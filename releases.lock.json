@@ -7061,6 +7061,12 @@
     "repoId": 1506200818,
     "firstSeen": "2026-12-22T09:20:01.865Z"
   },
+  "digi-lab-io.coder-remote@0.3.0": {
+    "commit": "f7f5eb87be1f163dcc46b63fec96d23d7d1341de",
+    "contentHash": "a07f792465955beb306fdd76e897f4f266892f2975eb3a026b337004e8961194",
+    "repoId": 1506200818,
+    "firstSeen": "2026-12-22T10:09:09.465Z"
+  },
   "dimsedra.borderless-mono@0.1.6": {
     "commit": "1f0dc3eb4a194554b1a6cb5eecd316c3b5e2c500",
     "contentHash": "67817f39274fcb9e8fd948532d4329a5e2e9f4d02374c4ebf6c25e9c7592a13e",
@@ -18125,6 +18131,12 @@
     "repoId": 1501476737,
     "firstSeen": "2026-12-18T03:09:08.280Z"
   },
+  "ming-log.codebuddy-credits@0.3.0": {
+    "commit": "f26064c8ffd01a9b5e8f3bb3143021a47792c969",
+    "contentHash": "acea60999753954b2c3d1bb56f7ff586cfdb28ca199182425bd4306b4348fb42",
+    "repoId": 1501476737,
+    "firstSeen": "2026-12-22T10:09:09.465Z"
+  },
   "mingi6292.emulator-panel@0.3.0": {
     "commit": "7038e0928f1336977fa1189aa3b6be8870a29bd9",
     "contentHash": "0eea9215b70f9c26eb2f24b23eb97d1361bdc989694f677f5c2bc57a6caa0f1b",
@@ -23489,6 +23501,12 @@
     "repoId": 1446721393,
     "firstSeen": "2026-12-22T05:08:32.548Z"
   },
+  "satangbudsai.git-control@0.19.0": {
+    "commit": "1e8f60108b34d5bcd7ec026d4ae26d1235179923",
+    "contentHash": "e390a7b2a8afd14286507981cb694519b4ceaebdf97717633aa685dc04034c05",
+    "repoId": 1446721393,
+    "firstSeen": "2026-12-22T10:09:09.465Z"
+  },
   "satangbudsai.git-control@0.5.0": {
     "commit": "8636505234ddbdf16a82bbabd45c8b5d555c822d",
     "contentHash": "60a2104bc4ef2e338672cb61aa392cb41ca076893044d13bfbdc8e6fa817d713",
@@ -24190,6 +24208,12 @@
     "contentHash": "d055f8d5fbf743929ef1b3b011fd4a7a3013d6001eadaaf4ec9d4336af6d8eb4",
     "repoId": 1451239680,
     "firstSeen": "2026-11-26T12:23:23.562Z"
+  },
+  "shaurgon.conport-orca@0.11.10": {
+    "commit": "7eeef6a8bf2801d6461402d39a07779d00eecf03",
+    "contentHash": "cd0421394483d3cf19d30a6f42cfa4c4a9d794a702e88de6bd3f33910898be15",
+    "repoId": 1451239680,
+    "firstSeen": "2026-12-22T10:09:09.465Z"
   },
   "shaurgon.conport-orca@0.11.3": {
     "commit": "51bf90c7182eddafc0e9d5d8b14f1a10ae75f849",
@@ -27527,6 +27551,12 @@
     "repoId": 1486713524,
     "firstSeen": "2026-12-17T17:10:32.736Z"
   },
+  "wangsiyuan0215.multi-repo-git@1.1.1": {
+    "commit": "952fc0e871ecc65eb8daeec96b07d9c62ea761f4",
+    "contentHash": "6377baba035afe6ffa2bc36c0f5713749b25772419d6ddc02ee8085c9acbe4ce",
+    "repoId": 1506776388,
+    "firstSeen": "2026-12-22T10:09:09.465Z"
+  },
   "wds980312.dingtalk-personal-copilot@0.1.0": {
     "commit": "1f032f975b38c6da42b8ee00112259e55436f493",
     "contentHash": "a7074155b86d9c9c82bb289fba49c5b96056f6fa6c15407cb011e6d65e6b70f2",
@@ -28738,6 +28768,12 @@
     "contentHash": "a6d74cdab348be5f9d087b8d5a9385b1091236078ab2c959c6b26e7c6b5d2c4e",
     "repoId": 1506550233,
     "firstSeen": "2026-12-22T07:42:46.888Z"
+  },
+  "xiaosenho.db-studio@0.6.1": {
+    "commit": "ffe71c70c1672fa464b761bc27112c1f21d1b932",
+    "contentHash": "c6d26fb4a1329b9b7bfc70ef9901045791958cf88b4cea7a3bdeb6b50f885f47",
+    "repoId": 1506550233,
+    "firstSeen": "2026-12-22T10:09:09.465Z"
   },
   "xixian42.workinone@1.0.0": {
     "commit": "a59a93855b22b14fe5f4ed05c230e26efc2a7ed2",
