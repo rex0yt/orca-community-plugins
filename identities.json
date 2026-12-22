@@ -611,6 +611,12 @@
     "repository": "anthony-fp/orca-agent-inbox",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "antlordgit.antlord-commands": {
+    "repoId": 1506754099,
+    "ownerId": 39512032,
+    "repository": "antlordGit/antlord-commands",
+    "firstSeen": "2026-12-22T07:42:46.888Z"
+  },
   "antsht.phosphor-amber": {
     "repoId": 1475890578,
     "ownerId": 5156432,
