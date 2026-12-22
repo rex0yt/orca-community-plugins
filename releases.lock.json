@@ -16043,6 +16043,12 @@
     "repoId": 1503727398,
     "firstSeen": "2026-12-22T00:33:20.465Z"
   },
+  "lyh20073.intelligent-ui@4.8.1": {
+    "commit": "c18ac59621c1dcf178d79a21b8de83fe4b7386f6",
+    "contentHash": "43206f4f83a470d1341dad676cc4cf6c5bf2300b9576e2df75232d5207e53984",
+    "repoId": 1503727398,
+    "firstSeen": "2026-12-22T06:45:34.051Z"
+  },
   "m-krasikov.remote-stats@0.2.0": {
     "commit": "74f444ab6f358a6da4cb21514a76545d8240194f",
     "contentHash": "b24e24fc3c40203bdcedffe959bfa6cf8929b24c27aaef48b3f342b32b1da7f9",
@@ -17152,6 +17158,12 @@
     "contentHash": "1834f2c37cb1251e453b63173b1dd81c251c5a79586ee5f603e6c99fe6989f08",
     "repoId": 1497301997,
     "firstSeen": "2026-12-19T08:42:27.526Z"
+  },
+  "maxichao.feature-hub@0.2.7": {
+    "commit": "da0777bd5c7a170df3def726864081831b24df9b",
+    "contentHash": "4c33d02e7d09419043274e7afa9724710bfa72ca4e273b9dbf0d40b5717eccc9",
+    "repoId": 1497301997,
+    "firstSeen": "2026-12-22T06:45:34.051Z"
   },
   "maxichao.issue-investigation@0.1.0": {
     "commit": "e858251979ee63958a2d45cdeb897fa0bbdfa1e7",
@@ -23711,6 +23723,12 @@
     "repoId": 1500770450,
     "firstSeen": "2026-12-21T14:16:56.358Z"
   },
+  "sergionius.flutter-toolkit@1.5.0": {
+    "commit": "606050d37ddf5dba0e045afa2bc56b018c99a61d",
+    "contentHash": "d123b108ae66cd211f254b533b170950a1f708c9165cbace4262d03421b7fde8",
+    "repoId": 1500770450,
+    "firstSeen": "2026-12-22T06:45:34.051Z"
+  },
   "serhii-f8.docker@0.1.2": {
     "commit": "0595e85a29b82189908213294ee0674798a52319",
     "contentHash": "f152094757185144424f802ac2e1b61abe627685d78db17c91c313f523468865",
@@ -28295,6 +28313,12 @@
     "repoId": 1506550233,
     "firstSeen": "2026-12-22T05:08:32.548Z"
   },
+  "xiaosenho.db-studio@0.2.6": {
+    "commit": "9e181756a28491b2193373ea3e502662c1806fd7",
+    "contentHash": "85d313d5067d228eb07b498e4fd7a5a2aca37841a7d5c7c98b47cae76a4558b7",
+    "repoId": 1506550233,
+    "firstSeen": "2026-12-22T06:45:34.051Z"
+  },
   "xixian42.workinone@1.0.0": {
     "commit": "a59a93855b22b14fe5f4ed05c230e26efc2a7ed2",
     "contentHash": "52e8e5db9882b93c84530d314530e0cf95024078ade50a94865090b9a7637d51",
@@ -28342,6 +28366,12 @@
     "contentHash": "46ddd53fa2459eb0eff263df62e2234c709a47bc463333061dee455eb1ea7633",
     "repoId": 1498617152,
     "firstSeen": "2026-12-21T10:42:46.964Z"
+  },
+  "xrchitron.berth@0.1.7": {
+    "commit": "984a18afbaf03a7ffc83879c7fd32c73b64ec6b3",
+    "contentHash": "b6e17d89b383be7a16de63dac31b8f16691ce9aa4b4255478478274c1ef30e84",
+    "repoId": 1498617152,
+    "firstSeen": "2026-12-22T06:45:34.051Z"
   },
   "xuan666-lab.artifact-workbench@0.1.0": {
     "commit": "b65369fa62075627ae0f65b69b2e71a977a9383c",
