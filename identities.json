@@ -8486,6 +8486,12 @@
     "repository": "Zhaoyikaiii/leaf-orca-plugin",
     "firstSeen": "2026-12-10T14:45:20.409Z"
   },
+  "zhiyzheng.wechat-bridge": {
+    "repoId": 1504026607,
+    "ownerId": 31123801,
+    "repository": "zhiyzheng/orca-wechat-bridge",
+    "firstSeen": "2026-12-22T08:42:54.856Z"
+  },
   "zhtguan.slurm-monitor": {
     "repoId": 1499541419,
     "ownerId": 49611282,

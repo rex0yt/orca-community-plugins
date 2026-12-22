@@ -11489,6 +11489,12 @@
     "repoId": 1501741176,
     "firstSeen": "2026-12-22T07:42:46.888Z"
   },
+  "hyperherox.fixly@0.21.0": {
+    "commit": "9d0ac36ae2961140c8b3dfae51f4649a5bee1b42",
+    "contentHash": "4385263e0f8d8a123c2506445a37ef8997a9adac5c5365e1ae4fb432cb1e9982",
+    "repoId": 1501741176,
+    "firstSeen": "2026-12-22T08:42:54.856Z"
+  },
   "i1eanch.obsidian-for-orca@0.15.0": {
     "commit": "091e8abdf6e8377f24d5685f1715627d3995c2d1",
     "contentHash": "72629b70108a26f407c4d73f2aaf97b790cbdef6c07855fab9720a72d751a04b",
@@ -16888,6 +16894,12 @@
     "contentHash": "bd4b57bd5d3e148f4871421147cc0b97633606638e21c87da07ae2189c707671",
     "repoId": 1486323744,
     "firstSeen": "2026-12-22T07:42:46.888Z"
+  },
+  "matrix7095.owlgate@5.1.2": {
+    "commit": "bce5c5ff3d8c78099ffbcd81ae69a5a2c803514c",
+    "contentHash": "f27a1e4fbf846496d4031575c8f269e73115bbbb90ba558f5e116311120b1124",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-22T08:42:54.856Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -23153,6 +23165,12 @@
     "repoId": 1453962022,
     "firstSeen": "2026-12-17T16:09:36.030Z"
   },
+  "samfaina.kickoff@0.8.3": {
+    "commit": "8260eb52d48542cd622f84e245d971c6f3e47152",
+    "contentHash": "62e7e9459be5aa1de4a466e50e1785d9a1d27066896f225efdd48b480b21d13c",
+    "repoId": 1453962022,
+    "firstSeen": "2026-12-22T08:42:54.856Z"
+  },
   "samwei12.laurel-theme@0.1.0": {
     "commit": "c90644e9fa2a67ef3dbcca66f69e35d699e223f7",
     "contentHash": "250b0f395974570a3620a6c104cf629f67001347fe6451edd58caaf87a7aa846",
@@ -23608,6 +23626,12 @@
     "contentHash": "8221b399ce148ee3df6552bb327522c7a93ad6e855b447b2d4895bc38046dabf",
     "repoId": 1501468882,
     "firstSeen": "2026-12-22T07:07:42.886Z"
+  },
+  "selenehyun.verdict@0.6.1": {
+    "commit": "880e2f71682da09e1b990cf9e4ae0cd16a4f3dcf",
+    "contentHash": "32cb9a7584e42877fbfe722fa049967c0e3db4eeb031ccdae970589dfdac8c05",
+    "repoId": 1501468882,
+    "firstSeen": "2026-12-22T08:42:54.856Z"
   },
   "senadaruc.grazr@0.11.0": {
     "commit": "bfbda265a1ded83195e44f81bdb3c272aa550287",
@@ -29578,6 +29602,12 @@
     "contentHash": "a7ce009eddde6ac8f7d8baf5949b9d55595c796aee836dd265ab754df8b15308",
     "repoId": 1491415115,
     "firstSeen": "2026-12-11T06:10:05.961Z"
+  },
+  "zhiyzheng.wechat-bridge@0.3.3": {
+    "commit": "8b79884a20587f7a7ac3fe2ceba681dd34f3730c",
+    "contentHash": "58d6bf972ae0fd6e2f21ca273da5359cee7138ef06e34e06baf255aa048e0af6",
+    "repoId": 1504026607,
+    "firstSeen": "2026-12-22T08:42:54.856Z"
   },
   "zhtguan.slurm-monitor@0.3.0": {
     "commit": "1d0cec690e97645dc95f567fff2a6253c8a6474a",
