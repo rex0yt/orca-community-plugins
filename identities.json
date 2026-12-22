@@ -311,6 +311,12 @@
     "repository": "AgiMaulana/orca-kotlin-lsp",
     "firstSeen": "2026-12-18T16:08:24.657Z"
   },
+  "agimaulana.logcat": {
+    "repoId": 1507231981,
+    "ownerId": 8645266,
+    "repository": "AgiMaulana/orca-logcat",
+    "firstSeen": "2026-12-22T14:22:52.698Z"
+  },
   "agimaulana.mobile-devices": {
     "repoId": 1505720630,
     "ownerId": 8645266,

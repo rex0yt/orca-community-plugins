@@ -1031,6 +1031,12 @@
     "repoId": 1502245813,
     "firstSeen": "2026-12-18T16:42:46.814Z"
   },
+  "agimaulana.logcat@0.1.0": {
+    "commit": "a4d01f775eac139ef4b8fde47d506e9335cf75c0",
+    "contentHash": "7ec0b74c584e4cc90e6ef07313871c4aec610e4ed56b0174bf83fea2eb685199",
+    "repoId": 1507231981,
+    "firstSeen": "2026-12-22T14:22:52.698Z"
+  },
   "agimaulana.mobile-devices@0.1.0": {
     "commit": "ad0368bae7d9ee6fd3f316675b8264048baa97d9",
     "contentHash": "87fbddccfc899ee794b20e283558a708fd18c109e536df5f9b847af11af82148",
@@ -29464,6 +29470,12 @@
     "contentHash": "d4a82e4f05bdbe2e7f51519169f5af5048026c7bb6e91311b032c08886b3369c",
     "repoId": 1499226125,
     "firstSeen": "2026-12-22T10:42:32.915Z"
+  },
+  "yekz.agent-tree@1.3.4": {
+    "commit": "250be9e2150ceec14faaec0f0bb29ae32fddbcfd",
+    "contentHash": "2583c0b6871412d72f50f0e07c9377efc17a4aeaba5165434bc5ec7536c2dd1b",
+    "repoId": 1499226125,
+    "firstSeen": "2026-12-22T14:22:52.698Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",
