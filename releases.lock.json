@@ -9671,6 +9671,12 @@
     "repoId": 1501584161,
     "firstSeen": "2026-12-20T12:42:39.042Z"
   },
+  "gengdy1545.texpane@0.2.1": {
+    "commit": "5a312c0f0384a2b611389c21a9f1778430b6df7c",
+    "contentHash": "45eb776603a758a7f9afdd1ddc238d9f506b7f1c2eb54a9657ab6e70ac9606cd",
+    "repoId": 1501584161,
+    "firstSeen": "2026-12-22T05:17:16.986Z"
+  },
   "gentilfp.post-it@0.1.0": {
     "commit": "a4c0a61e0b2a85d446141cac787e509199ca44e7",
     "contentHash": "5723d0fe04df2a08c36a6e02ce9d91a90c7e4c467a304daf810ca0c075c60b55",
@@ -22018,6 +22024,12 @@
     "contentHash": "37de41057a7998a337bb3446bdc23e7134cc5f62e476c79bf4a681bd57708e1f",
     "repoId": 1505681067,
     "firstSeen": "2026-12-21T13:42:25.640Z"
+  },
+  "real-stanyan.otto-faces@0.4.0": {
+    "commit": "333d01f39e6e91b1c882b691e4fb4e5924259946",
+    "contentHash": "73b59acdf48eb295d05e27e1cf6beb9062139f8a1877c41024c16d6adeb1fbcd",
+    "repoId": 1506611674,
+    "firstSeen": "2026-12-22T05:17:16.986Z"
   },
   "realcat1st.rojo-studio@0.1.0": {
     "commit": "1603fdbdd8379825e0775cf71e46febe167d0ca9",
