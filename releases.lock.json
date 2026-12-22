@@ -17915,6 +17915,12 @@
     "repoId": 1483065336,
     "firstSeen": "2026-12-19T07:08:31.074Z"
   },
+  "meteorpark.looknmedam@0.21.0": {
+    "commit": "5c4ad7d27365e5e19d99f8f5d8df0b3c52f445f2",
+    "contentHash": "1b55bda9901d94663397361f6c9bcb56235442b3f67bf9437f5fbd0d4a060558",
+    "repoId": 1483065336,
+    "firstSeen": "2026-12-22T13:28:40.417Z"
+  },
   "meteorpark.looknmedam@0.8.0": {
     "commit": "2e010e8f3a77e1a62adc8c963f8c55dce8f9c6bc",
     "contentHash": "184eb6931221100657634a3c4a0a2ce1337daff288bcea34c608cb45d88044e5",
@@ -20099,6 +20105,12 @@
     "repoId": 1477653669,
     "firstSeen": "2026-12-18T05:15:11.789Z"
   },
+  "ngoclinh93qt.bot-factory@0.4.0": {
+    "commit": "9f61619be6519b3115fc0aa280e7929a2bc2318d",
+    "contentHash": "1a1cdf4381efdb55595d19b2c3ffea92def3708b66964d7d728dd61606a72586",
+    "repoId": 1477653669,
+    "firstSeen": "2026-12-22T13:28:40.417Z"
+  },
   "ngoclinh93qt.bot-metrics@0.1.0": {
     "commit": "ea4d6cb75d950c50f367380347b94f5e13632fc1",
     "contentHash": "5f4543e6f3e026903562f4e962e6b4131966a5a73429eb9a3f0c53d5168f0f27",
@@ -20158,6 +20170,12 @@
     "contentHash": "aa40b5ddb70c4b25e5ff11680ba56a241e9e37de3407b301ff94261823c3c444",
     "repoId": 1477653813,
     "firstSeen": "2026-12-18T05:15:11.789Z"
+  },
+  "ngoclinh93qt.bot-metrics@0.9.0": {
+    "commit": "7b4c343ddc4a78710e2a4fa8d9053c5638d9f053",
+    "contentHash": "f1b2afc338eb5bd02c8af34bc415d988c9bace8f1a8a3f6ce82cd7534ddf9669",
+    "repoId": 1477653813,
+    "firstSeen": "2026-12-22T13:28:40.417Z"
   },
   "ngoohebi.auto-handoff@0.2.1": {
     "commit": "b6ab8776b2c164d6aafc28e14064d28524080d5e",
@@ -22595,6 +22613,12 @@
     "repoId": 1506876071,
     "firstSeen": "2026-12-22T09:42:49.162Z"
   },
+  "rasmusmaria26-cell.claudebridge@0.1.1": {
+    "commit": "7e424579d703c023641359c39e1434b98d1dabf1",
+    "contentHash": "5b52da1238d54899660aee689ae0aa1c862414b562f16063447c8130f70f8323",
+    "repoId": 1506876071,
+    "firstSeen": "2026-12-22T13:28:40.417Z"
+  },
   "real-stanyan.otto-faces@0.4.0": {
     "commit": "333d01f39e6e91b1c882b691e4fb4e5924259946",
     "contentHash": "73b59acdf48eb295d05e27e1cf6beb9062139f8a1877c41024c16d6adeb1fbcd",
@@ -24322,6 +24346,12 @@
     "contentHash": "d123b108ae66cd211f254b533b170950a1f708c9165cbace4262d03421b7fde8",
     "repoId": 1500770450,
     "firstSeen": "2026-12-22T06:45:34.051Z"
+  },
+  "sergionius.flutter-toolkit@1.6.0": {
+    "commit": "c9f085c43ed12d854f6fdd32417741b98b38d160",
+    "contentHash": "040ffa70f73f6e4cb2e5c1281e4fe9385b0a6d31a35c2644dba6a60c7f8ee843",
+    "repoId": 1500770450,
+    "firstSeen": "2026-12-22T13:28:40.417Z"
   },
   "serhii-f8.docker@0.1.2": {
     "commit": "0595e85a29b82189908213294ee0674798a52319",
@@ -29440,6 +29470,12 @@
     "contentHash": "88dc0e011deb8789442194256dbece350b2d98d283ec135b601a87f1fb6d7574",
     "repoId": 1432367082,
     "firstSeen": "2026-12-19T11:42:59.107Z"
+  },
+  "yeleup.agent-queue@0.3.15": {
+    "commit": "2a9fa18b42251e576609173d354420a4d28ab193",
+    "contentHash": "3cb0edf4168340121060df59eab0cd0a99c52928a80691d980ebf14a755127ca",
+    "repoId": 1432367082,
+    "firstSeen": "2026-12-22T13:28:40.417Z"
   },
   "yeleup.agent-queue@0.3.2": {
     "commit": "2d0db22757d38e582b7c1038160d5edf03bf62d8",
