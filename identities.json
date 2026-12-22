@@ -7868,6 +7868,12 @@
     "repository": "wallowbear/orca-pixel-office",
     "firstSeen": "2026-12-16T08:21:27.292Z"
   },
+  "wangbooth.reveal-local-copy": {
+    "repoId": 1506641354,
+    "ownerId": 18130585,
+    "repository": "wangbooth/orca-reveal-local-copy",
+    "firstSeen": "2026-12-22T06:24:19.762Z"
+  },
   "wangdf-x.usage-meter": {
     "repoId": 1486713524,
     "ownerId": 94797944,
@@ -8221,6 +8227,12 @@
     "ownerId": 195412331,
     "repository": "yakwu/orca-feishu-bots",
     "firstSeen": "2026-12-08T08:42:47.993Z"
+  },
+  "yangchenglin1023-lab.claude-switch": {
+    "repoId": 1505452543,
+    "ownerId": 240611016,
+    "repository": "yangchenglin1023-lab/orca-claude-switch",
+    "firstSeen": "2026-12-22T06:24:19.762Z"
   },
   "yanxz526.before-after-diff": {
     "repoId": 1503006834,
