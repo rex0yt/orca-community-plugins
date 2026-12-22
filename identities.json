@@ -161,6 +161,12 @@
     "repository": "aamonnaig4/orca-plugins",
     "firstSeen": "2026-11-06T21:51:41.101Z"
   },
+  "aarieffawwaz.token-usage-orca": {
+    "repoId": 1506731997,
+    "ownerId": 87800933,
+    "repository": "aarieffawwaz/orca-token-usage",
+    "firstSeen": "2026-12-22T08:09:31.080Z"
+  },
   "abdelrahmanaboegela.tilawa": {
     "repoId": 1470313821,
     "ownerId": 122409768,
@@ -4370,6 +4376,12 @@
     "repository": "kihongChoi/orca-tex-preview",
     "firstSeen": "2026-12-08T08:13:40.372Z"
   },
+  "kimhyeongjun95.blend-orbit": {
+    "repoId": 1506790497,
+    "ownerId": 86656921,
+    "repository": "kimhyeongjun95/blend-orbit",
+    "firstSeen": "2026-12-22T08:09:31.080Z"
+  },
   "kimnt93.ccusage-watch": {
     "repoId": 1489631740,
     "ownerId": 7200322,
@@ -7183,6 +7195,12 @@
     "ownerId": 53553483,
     "repository": "stuccw/orca-session-tokens",
     "firstSeen": "2026-12-09T12:10:52.833Z"
+  },
+  "suhan42.git-source-graph": {
+    "repoId": 1505551936,
+    "ownerId": 72542107,
+    "repository": "suhan42/orca-git-source-graph",
+    "firstSeen": "2026-12-22T08:09:31.080Z"
   },
   "sumonta056.better-markdown-preview": {
     "repoId": 1450274489,
