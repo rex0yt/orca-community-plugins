@@ -2015,6 +2015,12 @@
     "repository": "devopsfortunato/orca-auto-compact",
     "firstSeen": "2026-11-28T21:42:37.329Z"
   },
+  "devshekhawat.supermailos": {
+    "repoId": 1507057990,
+    "ownerId": 11770433,
+    "repository": "devshekhawat/orca-supermailos",
+    "firstSeen": "2026-12-22T12:10:12.729Z"
+  },
   "dflow-sh.dflow": {
     "repoId": 1486857929,
     "ownerId": 220517094,
@@ -4303,6 +4309,12 @@
     "ownerId": 133554451,
     "repository": "kaito4681/orca-open-in-vscode",
     "firstSeen": "2026-12-14T18:47:08.942Z"
+  },
+  "kajiczech.mission-control": {
+    "repoId": 1505917384,
+    "ownerId": 47105974,
+    "repository": "kajiczech/orca-mission-control",
+    "firstSeen": "2026-12-22T12:10:12.729Z"
   },
   "kakashisenpai-hi.macbook-antigravity-meter": {
     "repoId": 1492311337,
