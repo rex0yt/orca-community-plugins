@@ -17753,6 +17753,12 @@
     "repoId": 1505259435,
     "firstSeen": "2026-12-21T18:17:42.730Z"
   },
+  "max-two.project-launcher@1.0.1": {
+    "commit": "315ecde39141519379547da5949c0bc91800b482",
+    "contentHash": "470f5574797753e5b827e5b0ecf771c8fbf70d5db668c705dd625889fe866115",
+    "repoId": 1505259435,
+    "firstSeen": "2026-12-22T18:43:00.375Z"
+  },
   "maxfedorov.youtrack-for-orca@0.1.0": {
     "commit": "052ad9a3900fe666a7fed86b313fbd383194fe4e",
     "contentHash": "ba13c6d1f16d61ad6a645a6cfa83bf611cddefb9dc9f74e08a189f94b982fcad",
@@ -23968,6 +23974,12 @@
     "contentHash": "8b77840e4297ce35d04b45a7ef8b536bda80296d0d27e135479e7ebfd52d5b71",
     "repoId": 1462365548,
     "firstSeen": "2026-11-19T02:19:43.575Z"
+  },
+  "santii90.artifact-viewer@0.1.2": {
+    "commit": "6bea40ccbf0d150e5897803c2e6715573338f122",
+    "contentHash": "eed798bb861a3348b1c3175eef1ea186721e192a9754b90ed8e35d5529570b52",
+    "repoId": 1462365548,
+    "firstSeen": "2026-12-22T18:43:00.375Z"
   },
   "sartorijr92.mission-control@0.2.0": {
     "commit": "7c70fae67fd49cbe80c8449506b93bb3bf38acfb",
