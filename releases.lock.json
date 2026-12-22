@@ -20111,6 +20111,12 @@
     "repoId": 1477653669,
     "firstSeen": "2026-12-22T13:28:40.417Z"
   },
+  "ngoclinh93qt.bot-factory@0.5.0": {
+    "commit": "524b1906606678f94678b5917fae1e9369ccbae5",
+    "contentHash": "97cf2668f832dfe9221d8db1bbe2036e552ec9d7f5634ee0beb432a6bbb0128a",
+    "repoId": 1477653669,
+    "firstSeen": "2026-12-22T13:43:02.142Z"
+  },
   "ngoclinh93qt.bot-metrics@0.1.0": {
     "commit": "ea4d6cb75d950c50f367380347b94f5e13632fc1",
     "contentHash": "5f4543e6f3e026903562f4e962e6b4131966a5a73429eb9a3f0c53d5168f0f27",
@@ -23056,6 +23062,12 @@
     "contentHash": "89969cf00e4f4b7c0cf6285b37a0ad47e3e55f9edfd3e77ddb00543d373dc1a2",
     "repoId": 1500223674,
     "firstSeen": "2026-12-22T13:11:52.145Z"
+  },
+  "riondev.agentduck@0.0.14": {
+    "commit": "8e3a105babd87970ddb839a574f318d19d06a2cb",
+    "contentHash": "891faa97c66b1b00009190be7ef29adf6cc31ea5892a014b0c5a20630e430650",
+    "repoId": 1500223674,
+    "firstSeen": "2026-12-22T13:43:02.142Z"
   },
   "riondev.agentduck@0.0.9": {
     "commit": "45a0b5a3bca0d978b3274e996a4f4bd559eccdb8",
