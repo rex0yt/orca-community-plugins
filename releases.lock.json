@@ -23429,6 +23429,12 @@
     "repoId": 1496937955,
     "firstSeen": "2026-12-16T22:42:41.156Z"
   },
+  "rikopari.czech@0.2.0": {
+    "commit": "985fac3fabf8b959a54921e7fe00c208f431cd8a",
+    "contentHash": "e11f53155df067d479aed6d9df52daec5ff4ce93a567c16c7cfff2ce9f378cee",
+    "repoId": 1507801595,
+    "firstSeen": "2026-12-22T22:18:15.333Z"
+  },
   "riondev.agentduck@0.0.10": {
     "commit": "9c28e7c7e4c1e11cd9575d4c57e9e4ccc4e5c552",
     "contentHash": "4582a588cd899b9474fb78d4844846b7ff9d1cd9aef6736d06893301bc05b394",
