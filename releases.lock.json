@@ -8615,6 +8615,12 @@
     "repoId": 1496905710,
     "firstSeen": "2026-12-22T21:07:48.369Z"
   },
+  "emblema-ai.bot-trace@0.9.0": {
+    "commit": "6d5188081792f70097b01febbc24f726bb42231e",
+    "contentHash": "25125554582b976e0cc69ee3d527454af7e40f1672c215fe11093d1395513568",
+    "repoId": 1496905710,
+    "firstSeen": "2026-12-22T22:42:44.634Z"
+  },
   "emraher.academic-reader@0.1.6": {
     "commit": "451985e0fe3a3bcc5be40935a221f30c8d2a9052",
     "contentHash": "b566a218fd38fc3fd2d92fd5967328eea1bc109b1381516ce7ded5ac3c2020f7",
@@ -12634,6 +12640,12 @@
     "contentHash": "e605d89e0ddc5017f518ab6d864f91f24ea160ab36627b8db6085a6cbc34c291",
     "repoId": 1492885877,
     "firstSeen": "2026-12-19T16:15:06.373Z"
+  },
+  "impinethanku.speak-to-me@1.5.0": {
+    "commit": "a564b3200f0d21156520e433b8c5a5835b89baeb",
+    "contentHash": "681aedbacb133856f8fea5c14298cd8699d95d04fe6efa854d96b4c11e8d9454",
+    "repoId": 1492885877,
+    "firstSeen": "2026-12-22T22:42:44.634Z"
   },
   "imzhizi.wechat-dark@0.1.4": {
     "commit": "7ffede3355d7eff721d3551232a3d31542084c87",
@@ -23435,6 +23447,12 @@
     "repoId": 1507801595,
     "firstSeen": "2026-12-22T22:18:15.333Z"
   },
+  "rikopari.czech@0.2.2": {
+    "commit": "ca47cb725ec5bad7ffe3b6de79693b68366b3ace",
+    "contentHash": "04550c689822ef0a69a25c15e07301dedf09dfe81ccb5ea122c8debaa66974a2",
+    "repoId": 1507801595,
+    "firstSeen": "2026-12-22T22:42:44.634Z"
+  },
   "riondev.agentduck@0.0.10": {
     "commit": "9c28e7c7e4c1e11cd9575d4c57e9e4ccc4e5c552",
     "contentHash": "4582a588cd899b9474fb78d4844846b7ff9d1cd9aef6736d06893301bc05b394",
@@ -27076,6 +27094,12 @@
     "contentHash": "868055f9f84c699be9314f72457a41988e0f00efb758ef92f01a3cc22a7e9501",
     "repoId": 1466195106,
     "firstSeen": "2026-11-21T05:16:06.464Z"
+  },
+  "thuongtin.seatkeeper@0.1.0": {
+    "commit": "af6448bbad6862bf72a2d119ae55eea0dc6a3e8c",
+    "contentHash": "b10dffe300f60abc423e293a471f69bb7340cb159c026acc18751b17c0e8999d",
+    "repoId": 1507816135,
+    "firstSeen": "2026-12-22T22:42:44.634Z"
   },
   "thurue.chat-scheduler@0.1.0": {
     "commit": "dbe159b9216210bfb2638c577946c9c22a8f9220",
