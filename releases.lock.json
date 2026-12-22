@@ -2567,6 +2567,12 @@
     "repoId": 1488609728,
     "firstSeen": "2026-12-22T13:11:52.145Z"
   },
+  "aprilvkuo.kaggle-results-board@1.1.0": {
+    "commit": "3dd8876d9402d62b9ff956792670768703ec4b62",
+    "contentHash": "c9a2b8f3cad53a2387c0414e06084fd5f35676b613b18ab0db188b2b898f2c8e",
+    "repoId": 1488609728,
+    "firstSeen": "2026-12-22T17:42:23.407Z"
+  },
   "aprilvkuo.rsi-experiments-board@0.1.1": {
     "commit": "8be962050eb0f98bff00d8de911382c703be38d5",
     "contentHash": "aef4002fa03fff12f97e64cbf0956ce4d5b5873a0cb3fd1c4ffa6a9f6bccae60",
@@ -13625,6 +13631,12 @@
     "repoId": 1488775005,
     "firstSeen": "2026-12-22T13:11:52.145Z"
   },
+  "jonasbpa.messenger-relay@0.4.0": {
+    "commit": "988a1c35c336da3b4591841c2a960ee3a2939933",
+    "contentHash": "3e0dd85f055442c9be2183641bb39f6801320479af6df74a969d0e85d8a2a1d9",
+    "repoId": 1488775005,
+    "firstSeen": "2026-12-22T17:42:23.407Z"
+  },
   "jondmarien.discord-presence@1.0.1": {
     "commit": "0c79d117f8f7b3a2205703e45176a8e7ffbe2246",
     "contentHash": "6163296b0d09136e1202692cee374ab991f27ef345f246f2fb77c7571ae29442",
@@ -14014,6 +14026,12 @@
     "contentHash": "2a2676e95967d16be3676d1d34b1ccb16d75e9915ea24162b11bb40f2978d328",
     "repoId": 1505917384,
     "firstSeen": "2026-12-22T12:42:58.414Z"
+  },
+  "kajiczech.mission-control@0.1.2": {
+    "commit": "48498889cc37fc44ff55cd4b0a60083713d9cbd1",
+    "contentHash": "4c66c68afbefcb34142538c23dc9413dcc9445f0526f8e5b17634d5202c57f02",
+    "repoId": 1505917384,
+    "firstSeen": "2026-12-22T17:42:23.407Z"
   },
   "kakashisenpai-hi.macbook-antigravity-meter@1.0.2": {
     "commit": "53aed80b06f0c7df80b870251d57c82b9bf9fe8c",
