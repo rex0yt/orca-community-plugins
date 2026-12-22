@@ -329,6 +329,12 @@
     "repository": "AIAwake/orca-vietnamese",
     "firstSeen": "2026-11-24T09:43:30.392Z"
   },
+  "aimlapi.aimlapi": {
+    "repoId": 1462701687,
+    "ownerId": 158580330,
+    "repository": "aimlapi/mcp",
+    "firstSeen": "2026-12-22T11:08:40.616Z"
+  },
   "ainlee.zh-hant-full-patch": {
     "repoId": 1467246771,
     "ownerId": 18187208,
@@ -3776,6 +3782,12 @@
     "repository": "InsForge/orca-instabox-plugin",
     "firstSeen": "2026-11-02T05:39:32.817Z"
   },
+  "intelheartprime.todospace": {
+    "repoId": 1506950570,
+    "ownerId": 22171987,
+    "repository": "IntelHeartPrime/orcaplugins",
+    "firstSeen": "2026-12-22T11:08:40.616Z"
+  },
   "intelmib.voice": {
     "repoId": 1502611157,
     "ownerId": 3740896,
@@ -5509,6 +5521,12 @@
     "ownerId": 69442847,
     "repository": "namnameeroo/orca-pinboard",
     "firstSeen": "2026-11-20T08:30:48.708Z"
+  },
+  "namnhcntt.branchmd": {
+    "repoId": 1506950555,
+    "ownerId": 4961896,
+    "repository": "namnhcntt/branchmd",
+    "firstSeen": "2026-12-22T11:08:40.616Z"
   },
   "namnhcntt.markmap": {
     "repoId": 1506785586,
