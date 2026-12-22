@@ -15923,6 +15923,12 @@
     "repoId": 1486744954,
     "firstSeen": "2026-12-07T09:43:28.013Z"
   },
+  "liwiec.token-pulse@0.4.1": {
+    "commit": "7ced74d73e59cfa605d15cfce95888d8d63c33ca",
+    "contentHash": "4874a1980dc6cc033d1ba14394c6bfc1e55971753517c12f8294215793f35179",
+    "repoId": 1495987098,
+    "firstSeen": "2026-12-22T19:42:28.820Z"
+  },
   "lixeo.bots-context-hub@0.10.0": {
     "commit": "cd909ca6c1e196717e7edac1211795fbed65684b",
     "contentHash": "f6b3dfdd0af334c1cdb304dbc943f30d0a593e663fddd39f1fe43aa36abed452",
@@ -16282,6 +16288,12 @@
     "contentHash": "b78866455c5e75e4965985f902ba3ba577513c37a124379af0f14a521aa5aaa3",
     "repoId": 1492985306,
     "firstSeen": "2026-12-21T15:15:36.908Z"
+  },
+  "lucas-caribe.agent-kanban@0.14.0": {
+    "commit": "e01837d4eefd03ad53a6cdb89fd3645c47b5860a",
+    "contentHash": "2e021732ed495aad8cc226dc1e20e5596dd3f61cb0a7b6ff9239c0961d7a00f1",
+    "repoId": 1492985306,
+    "firstSeen": "2026-12-22T19:42:28.820Z"
   },
   "lucas-caribe.agent-kanban@0.4.0": {
     "commit": "bf07edf63f8a94f752905e232a1e57eb67553c65",
@@ -21202,6 +21214,12 @@
     "contentHash": "8eea410546fc012348cb01bc59bfc6cf373b11ab8df904e01afdda15ddff7434",
     "repoId": 1473995815,
     "firstSeen": "2026-12-21T19:42:31.273Z"
+  },
+  "olegoliyar-cmd.oliyar-uk@1.4.319": {
+    "commit": "b88309e13e921601b8fa623a41751e283ebe5c4a",
+    "contentHash": "b5287b1d99eca7e388623a3c57455484d338138f4212e88eec4b368502e9a70a",
+    "repoId": 1473995815,
+    "firstSeen": "2026-12-22T19:42:28.820Z"
   },
   "omar227.peon-ping@1.0.0": {
     "commit": "e639627eb4029d1b602cfe42689b0061a1a92915",
