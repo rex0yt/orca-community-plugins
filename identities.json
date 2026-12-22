@@ -2420,6 +2420,12 @@
     "repository": "emraher/orca-stata-syntax",
     "firstSeen": "2026-12-10T11:43:54.007Z"
   },
+  "enkifun.cloudflare-quota": {
+    "repoId": 1492362925,
+    "ownerId": 94294075,
+    "repository": "EnkiFun/enki-orca-cloudflare-usage",
+    "firstSeen": "2026-12-22T15:08:53.345Z"
+  },
   "enostech-inc.worklog": {
     "repoId": 1468201472,
     "ownerId": 164618298,

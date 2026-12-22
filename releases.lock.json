@@ -1361,6 +1361,12 @@
     "repoId": 1485561609,
     "firstSeen": "2026-12-17T08:42:49.198Z"
   },
+  "akitokunnn.crew-board@0.3.8": {
+    "commit": "9455b9e6ad1fb4715f2c52df84c60db11f40da57",
+    "contentHash": "263e4b1d339a8e8f76ff8f541e781f46dc25a9a186dc42cb00dd4cc070982da1",
+    "repoId": 1485561609,
+    "firstSeen": "2026-12-22T15:08:53.345Z"
+  },
   "alanguo.zed-one-theme-orca@0.1.3": {
     "commit": "ce82a0c88ba292cf0c497707b39ffbb765401dc2",
     "contentHash": "abfd0632ab91104f8dcec5fd2729071381cbfe571f6d1229515c7404a49475c3",
@@ -8501,6 +8507,12 @@
     "repoId": 1491210291,
     "firstSeen": "2026-12-10T11:43:54.007Z"
   },
+  "enkifun.cloudflare-quota@0.6.6": {
+    "commit": "f062c5505fba4477f05d61ff0a365c751a7d4e39",
+    "contentHash": "3fc8d6a2353fd64cf03fd89f0100595bc186a5fbf8742aa62771a7fbb93f6d73",
+    "repoId": 1492362925,
+    "firstSeen": "2026-12-22T15:08:53.345Z"
+  },
   "enostech-inc.worklog@0.1.0": {
     "commit": "9e41df8d3a5c597133b953f8d1e25d0abd7ef0ad",
     "contentHash": "333a9d41bdbb19592bece215bafc84c4f3546047148ae69b24a34485ee8706f6",
@@ -15275,6 +15287,12 @@
     "repoId": 1491643494,
     "firstSeen": "2026-12-20T13:27:30.106Z"
   },
+  "lifegood-acc.3d-modeler-precise@0.18.0": {
+    "commit": "d68b6c168eb78a52dfeee3bc15c16fa381ced307",
+    "contentHash": "800d57d5c3f42cfe9a890065d5f8178422a9a811c71c2c95e065c61c868ae929",
+    "repoId": 1491643494,
+    "firstSeen": "2026-12-22T15:08:53.345Z"
+  },
   "lifegood-acc.3d-modeler@0.13.0": {
     "commit": "f3a5f845acb9c6ad5312ae72eed38aef2f11e4dd",
     "contentHash": "b0a0bbc9fa70aa647f253d10ab9bda49a2467a2fa4ee5c0cfe7e79c466c8da76",
@@ -15322,6 +15340,12 @@
     "contentHash": "2bcf04a8f9b44d64fa422be6a098c31df87358be11d31536ea0b04cee8a88c98",
     "repoId": 1469140011,
     "firstSeen": "2026-12-20T13:27:30.106Z"
+  },
+  "lifegood-acc.3d-modeler@0.16.0": {
+    "commit": "5fca23b44627b569cd0657c71d32d0ea8b070b60",
+    "contentHash": "7ded5d7aa2b04c87fc432e33f7c409fe51242614d93e1ee499c4990f86a41b29",
+    "repoId": 1469140011,
+    "firstSeen": "2026-12-22T15:08:53.345Z"
   },
   "lifegood-acc.model-viewer-3d@0.37.0": {
     "commit": "e888500e27ac6337fa0f829b1b8a8b97d3b55c84",
@@ -23135,6 +23159,12 @@
     "repoId": 1500223674,
     "firstSeen": "2026-12-22T14:42:42.059Z"
   },
+  "riondev.agentduck@0.0.17": {
+    "commit": "36fa3a9c779df0060243f6e2ea51c27baa05a0df",
+    "contentHash": "e7a828dd9ce33c8b5e2a07a871ea7dc841bfbde9566e26e9c78fd0215ad1f410",
+    "repoId": 1500223674,
+    "firstSeen": "2026-12-22T15:08:53.345Z"
+  },
   "riondev.agentduck@0.0.9": {
     "commit": "45a0b5a3bca0d978b3274e996a4f4bd559eccdb8",
     "contentHash": "1f2aa7bd8f5820fa157dca98103e6762185587a2a0626157b889c8ec5676c82b",
@@ -24160,6 +24190,12 @@
     "contentHash": "32cb9a7584e42877fbfe722fa049967c0e3db4eeb031ccdae970589dfdac8c05",
     "repoId": 1501468882,
     "firstSeen": "2026-12-22T08:42:54.856Z"
+  },
+  "selenehyun.verdict@0.7.0": {
+    "commit": "8cc92aa20657df6e16e095ea4352e9dedada15b7",
+    "contentHash": "f5389a1f02a6d21c7d0658f0f400db13e73fe86f7e57ffb132644f6580125892",
+    "repoId": 1501468882,
+    "firstSeen": "2026-12-22T15:08:53.345Z"
   },
   "senadaruc.grazr@0.11.0": {
     "commit": "bfbda265a1ded83195e44f81bdb3c272aa550287",
