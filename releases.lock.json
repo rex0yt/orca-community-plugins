@@ -9365,6 +9365,12 @@
     "repoId": 1446473404,
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "felixwf.team-atlas@1.0.0": {
+    "commit": "56cc6407d7474d31eb13a02a74b285c8008caf06",
+    "contentHash": "714ac2edee2a641865015a94e04a11010e061440319a265216bcfdc698613078",
+    "repoId": 1507335671,
+    "firstSeen": "2026-12-22T15:42:18.364Z"
+  },
   "fernando24164.clippy-companion@0.1.0": {
     "commit": "6e966f2639336e61b856538bccac848e1d99d872",
     "contentHash": "01eebb5d9856d1f608af68edb7bb1112b29887f21abc23794f733616bcf4576d",

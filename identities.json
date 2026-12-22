@@ -2720,6 +2720,12 @@
     "repository": "felix-lj-ct/orca-agent-inbox",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "felixwf.team-atlas": {
+    "repoId": 1507335671,
+    "ownerId": 47515968,
+    "repository": "felixwf/orca-team-atlas",
+    "firstSeen": "2026-12-22T15:42:18.364Z"
+  },
   "fernando24164.clippy-companion": {
     "repoId": 1483379500,
     "ownerId": 9928476,
