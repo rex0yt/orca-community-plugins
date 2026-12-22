@@ -7505,17 +7505,35 @@
     "repoId": 1501532247,
     "firstSeen": "2026-12-22T09:08:46.108Z"
   },
+  "dosomethingplace.orkit-marks@0.4.1": {
+    "commit": "7fdc74e5eba1d9305a214c2a654aa40e3c7e9389",
+    "contentHash": "415e967fed41050f6a54eb78447a46011bf7bf6b88d34f964089ba4c3b76e722",
+    "repoId": 1501532247,
+    "firstSeen": "2026-12-22T09:42:49.162Z"
+  },
   "dosomethingplace.orkit-pod@0.13.0": {
     "commit": "741ab5389d448205a178cd4b846d508cd1da5590",
     "contentHash": "a81a91b8d9105234ef86747e976f3b5dc0b0b55a71dde225b3394f54e26f8bbd",
     "repoId": 1501532247,
     "firstSeen": "2026-12-22T09:08:46.108Z"
   },
+  "dosomethingplace.orkit-pod@0.13.1": {
+    "commit": "7fdc74e5eba1d9305a214c2a654aa40e3c7e9389",
+    "contentHash": "397885f472cc7b44c75e153b4591771a4da00f9bc4325cacaa093b4785ab5dab",
+    "repoId": 1501532247,
+    "firstSeen": "2026-12-22T09:42:49.162Z"
+  },
   "dosomethingplace.orkit-tide@0.4.0": {
     "commit": "741ab5389d448205a178cd4b846d508cd1da5590",
     "contentHash": "6a529dbbc753e911a9b65c12b09ca156edbff7b10ff35cacac65c566e369bfe6",
     "repoId": 1501532247,
     "firstSeen": "2026-12-22T09:08:46.108Z"
+  },
+  "dosomethingplace.orkit-tide@0.4.1": {
+    "commit": "7fdc74e5eba1d9305a214c2a654aa40e3c7e9389",
+    "contentHash": "9264f65e30946abc63913f319372b338bc88b9031b7d17c79fb3c19228ebe65f",
+    "repoId": 1501532247,
+    "firstSeen": "2026-12-22T09:42:49.162Z"
   },
   "dr-xjx.session-progress@0.1.0": {
     "commit": "c40c5912d9ba58e4983ba663810035361e8f359d",
@@ -12005,6 +12023,12 @@
     "repoId": 1496173157,
     "firstSeen": "2026-12-19T03:42:18.127Z"
   },
+  "iketomo.briefcard@0.2.4": {
+    "commit": "d0c8a74b6f4b9c3940fa44d31703e706fe80957d",
+    "contentHash": "c28cd0f261051ca0ae030965c830693de3f08d863b061e7a143aaa257f03c48f",
+    "repoId": 1496173157,
+    "firstSeen": "2026-12-22T09:42:49.162Z"
+  },
   "im-adarsh.herdr-style@1.0.0": {
     "commit": "32173964875ba3f395b04aa8ecb8e2d267cded7b",
     "contentHash": "f72d31fed1977dc5248bdcff7533d946886fee08597f09e2e14c5ad5abdb5041",
@@ -15796,6 +15820,12 @@
     "contentHash": "e2a7adde84f6478d411597157c4ab68c950e186d8e044566f8502c1deda77f11",
     "repoId": 1503406539,
     "firstSeen": "2026-12-22T04:17:21.334Z"
+  },
+  "lotiger.lotiger-wecom@0.6.50": {
+    "commit": "34d2fab608c5de5751356d92833762c83267107e",
+    "contentHash": "76d61688a44ef531dc634b4aaa0c75af863034d8005dc17565a517384ae219ee",
+    "repoId": 1503406539,
+    "firstSeen": "2026-12-22T09:42:49.162Z"
   },
   "lucas-caribe.agent-kanban@0.10.0": {
     "commit": "57107fcf571a69ec2e1da4be2e21cf9429cd38e4",
@@ -19643,6 +19673,12 @@
     "repoId": 1506785586,
     "firstSeen": "2026-12-22T09:08:46.108Z"
   },
+  "namnhcntt.markmap@0.2.1": {
+    "commit": "a98386726c1206196de77a931eb02314abd7d9e2",
+    "contentHash": "c2659bf8220c532768b0c4bea98e497c347334e64170f128f627e4ef7f2d17d2",
+    "repoId": 1506785586,
+    "firstSeen": "2026-12-22T09:42:49.162Z"
+  },
   "nanangprasetya.ascii-themes@1.1.0": {
     "commit": "908df83a7431f4570642bbaff0cbf52ec26fa498",
     "contentHash": "14f9d9c4b9c522a9ee01d48b72c9f6e99119c926057a4180fc0eaa4ce0d88d99",
@@ -21785,6 +21821,12 @@
     "repoId": 1488081547,
     "firstSeen": "2026-12-14T06:08:30.869Z"
   },
+  "posaune0423.pstack-orca@0.1.6": {
+    "commit": "a05d0561c37f52fa5060b24096fc155639454670",
+    "contentHash": "df20e382540f3e3d8e4ee16c6ba48c8dce16d9deb84fda8caeb5483431a0fa34",
+    "repoId": 1488081547,
+    "firstSeen": "2026-12-22T09:42:49.162Z"
+  },
   "pr1p.inky@1.0.0": {
     "commit": "83be43007d3c6eb8fdaf665ea7aa74d2625cfc76",
     "contentHash": "347b7c8e6688a16efd97ed435de405c4c7b49522dc2f3a5b94de7238364197d0",
@@ -22301,6 +22343,12 @@
     "repoId": 1505681067,
     "firstSeen": "2026-12-21T13:42:25.640Z"
   },
+  "rasmusmaria26-cell.claudebridge@0.1.0": {
+    "commit": "d08628c1f16b2b09834b4e82ce52fe6447beb116",
+    "contentHash": "2cabcf2fd355ec9b11f44561a81aebf478d73f1812715097568fd281ad07d86f",
+    "repoId": 1506876071,
+    "firstSeen": "2026-12-22T09:42:49.162Z"
+  },
   "real-stanyan.otto-faces@0.4.0": {
     "commit": "333d01f39e6e91b1c882b691e4fb4e5924259946",
     "contentHash": "73b59acdf48eb295d05e27e1cf6beb9062139f8a1877c41024c16d6adeb1fbcd",
@@ -22726,6 +22774,12 @@
     "contentHash": "bd66a3f87098fff1bce4878253abd2c5c5d5a93b71ab400e5d1cd5954fb286f0",
     "repoId": 1500223674,
     "firstSeen": "2026-12-22T08:23:20.787Z"
+  },
+  "riondev.agentduck@0.0.12": {
+    "commit": "fc9f7ae5a7b3352b8982fd0bd662db9731f804f1",
+    "contentHash": "ce4cb1fad6fe5a13285cb579a2a012f1be03070f9d2d594dd9ef431b44865cfb",
+    "repoId": 1500223674,
+    "firstSeen": "2026-12-22T09:42:49.162Z"
   },
   "riondev.agentduck@0.0.9": {
     "commit": "45a0b5a3bca0d978b3274e996a4f4bd559eccdb8",
