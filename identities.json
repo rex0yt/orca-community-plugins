@@ -2333,6 +2333,12 @@
     "repository": "eddiejaoude/orca-plugin-oss-health",
     "firstSeen": "2026-12-03T20:47:57.566Z"
   },
+  "ego1star.vercel-dark-theme": {
+    "repoId": 1498664823,
+    "ownerId": 52040214,
+    "repository": "ego1star/orca-vercel-theme",
+    "firstSeen": "2026-12-22T16:42:57.787Z"
+  },
   "ehart004.monokai-theme": {
     "repoId": 1449636544,
     "ownerId": 7690156,
@@ -8161,6 +8167,12 @@
     "ownerId": 86989629,
     "repository": "wizhelp/orca-voice",
     "firstSeen": "2026-12-18T20:14:50.882Z"
+  },
+  "wmym.fleet-console": {
+    "repoId": 1507398306,
+    "ownerId": 18483237,
+    "repository": "wmym/orca-fleet-console",
+    "firstSeen": "2026-12-22T16:42:57.787Z"
   },
   "woodfishhhh.better-project-tree": {
     "repoId": 1450923793,
