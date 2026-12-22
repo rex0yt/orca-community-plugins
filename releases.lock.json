@@ -2801,6 +2801,12 @@
     "repoId": 1490280102,
     "firstSeen": "2026-12-22T11:08:40.616Z"
   },
+  "askripe.run-and-notify-block@0.6.5": {
+    "commit": "57e2973542b62503ea131cd58f86ef4b909e5bc1",
+    "contentHash": "2d484e74f200f8ac1250bcda86d6fa5d1c2cf029d82897037c1798e10880927b",
+    "repoId": 1490280102,
+    "firstSeen": "2026-12-22T21:07:48.369Z"
+  },
   "asobi-kobo.zundamon-voice@0.3.5": {
     "commit": "a414c01127742cff66f521f6186b7574b438af38",
     "contentHash": "e12f86b15da4ddad5984a19e30ceb4d7797722b18c2f1a275862b1d52e4a0dc1",
@@ -7115,6 +7121,12 @@
     "repoId": 1504859519,
     "firstSeen": "2026-12-22T20:07:34.312Z"
   },
+  "dennysan7.task-overview@0.2.3": {
+    "commit": "777adc53e8c7ada0d5d1ff7a93850f832ba2d2c5",
+    "contentHash": "20d7a563791d723600b5a9dad55d5b417462d27f47dd076dc2c2868e58c38004",
+    "repoId": 1504859519,
+    "firstSeen": "2026-12-22T21:07:48.369Z"
+  },
   "desk36hq.quotamax@0.1.0": {
     "commit": "e31ce8952092bc8ea356cda1973366c87032000c",
     "contentHash": "a0bd4328e5437dff9da26bf4ae15a860b2b3bbdafb24b55bc858848e79a6c47a",
@@ -8584,6 +8596,12 @@
     "contentHash": "69f6781b15bb045f9c86df7316d86d9cdb8774c04c157d70c2dd79083404d73a",
     "repoId": 1496905710,
     "firstSeen": "2026-12-22T12:10:12.729Z"
+  },
+  "emblema-ai.bot-trace@0.8.0": {
+    "commit": "c60550521ac5cd206602f1ddeee3cddfa4d0fb56",
+    "contentHash": "aa364805e447cb279bb88d07725e19acb18cd16bded697f438ec023d46e4144d",
+    "repoId": 1496905710,
+    "firstSeen": "2026-12-22T21:07:48.369Z"
   },
   "emraher.academic-reader@0.1.6": {
     "commit": "451985e0fe3a3bcc5be40935a221f30c8d2a9052",
@@ -24928,6 +24946,12 @@
     "contentHash": "c2c2e91e60ee4614af11a4810111119e06f95652e29d8c428b2385ab179e7cb5",
     "repoId": 1451239680,
     "firstSeen": "2026-12-22T08:09:31.080Z"
+  },
+  "shaurgon.conport-orca@0.12.0": {
+    "commit": "721fefdc82191844c55601dc2fe98ce81729c233",
+    "contentHash": "a5fb46f498283f7057576d9dd09c11a1fed0a9d5a70670c41ae98f8bff75f1f9",
+    "repoId": 1451239680,
+    "firstSeen": "2026-12-22T21:07:48.369Z"
   },
   "shaurgon.conport-orca@0.2.0": {
     "commit": "4d2cd9f9d21974de62cc36639bb5b9153880721c",
