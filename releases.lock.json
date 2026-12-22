@@ -7073,6 +7073,12 @@
     "repoId": 1506200818,
     "firstSeen": "2026-12-22T10:21:35.134Z"
   },
+  "digi-lab-io.coder-remote@0.3.2": {
+    "commit": "5dac9e25a671f1b387226cc7d24f144ac77e8fc8",
+    "contentHash": "848098e43068e93b0df6e4464f9f058fbd156ff7121901b83e6d379d582c0bfc",
+    "repoId": 1506200818,
+    "firstSeen": "2026-12-22T10:42:32.915Z"
+  },
   "dimsedra.borderless-mono@0.1.6": {
     "commit": "1f0dc3eb4a194554b1a6cb5eecd316c3b5e2c500",
     "contentHash": "67817f39274fcb9e8fd948532d4329a5e2e9f4d02374c4ebf6c25e9c7592a13e",
@@ -15695,6 +15701,12 @@
     "repoId": 1448274479,
     "firstSeen": "2026-12-22T00:33:20.465Z"
   },
+  "llima.craftar@0.4.2": {
+    "commit": "d79a1997ba0135e97a6bfa97a195b6972db08cc1",
+    "contentHash": "f3213acac939edf323f9dd60a9eb42254a192a595bf696aa8d36f79fb7918120",
+    "repoId": 1448274479,
+    "firstSeen": "2026-12-22T10:42:32.915Z"
+  },
   "lnqdev.material-oceanic@1.0.0": {
     "commit": "909af4bebc33f34be470c29d8a27ceee0b34c21b",
     "contentHash": "c58327921cef5237d5bda4e6a99894766d2a809c17544889a62938a8fb11af83",
@@ -17392,6 +17404,12 @@
     "contentHash": "a309de6db5bdda1d7f4b9091c41f4015e37bbffd4dfeae6bc2b47384c12ee200",
     "repoId": 1502114470,
     "firstSeen": "2026-12-19T13:42:39.708Z"
+  },
+  "maxichao.issue-investigation@0.1.2": {
+    "commit": "764da70a1d40801201ea0bdeacc44347bb67cf9e",
+    "contentHash": "679e8ff0d3463f80a5732431138ecd7fc8e557198baa1338f54ba460cd250010",
+    "repoId": 1502114470,
+    "firstSeen": "2026-12-22T10:42:32.915Z"
   },
   "maximeberetvas.dbt-syntax@0.1.0": {
     "commit": "0362066292e63eb6df8b3bbe99f48480b1d36bb4",
@@ -29116,6 +29134,12 @@
     "contentHash": "d6e51aaf042f8c4027ef5046e9a66268dba1880841c29e17cf04b7afd697778d",
     "repoId": 1499226125,
     "firstSeen": "2026-12-22T08:09:31.080Z"
+  },
+  "yekz.agent-tree@1.3.3": {
+    "commit": "7de2a4ee2f846a57bf44036f081444d31f7c2a56",
+    "contentHash": "d4a82e4f05bdbe2e7f51519169f5af5048026c7bb6e91311b032c08886b3369c",
+    "repoId": 1499226125,
+    "firstSeen": "2026-12-22T10:42:32.915Z"
   },
   "yeleup.agent-queue-kit-probe@0.0.1": {
     "commit": "c0e52482587db9fe103068a3672eb178f7c3f97f",
