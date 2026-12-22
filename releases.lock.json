@@ -6761,6 +6761,12 @@
     "repoId": 1504607369,
     "firstSeen": "2026-12-22T13:11:52.145Z"
   },
+  "ddki.mise@1.6.1": {
+    "commit": "7f1c9fb994653fa9a41084eb00bfbeb0e6bd745e",
+    "contentHash": "ea046e50909be084dda8162c1085f00d306f1e7b95fbb8a757d13de4bdb858bc",
+    "repoId": 1504607369,
+    "firstSeen": "2026-12-22T15:19:23.312Z"
+  },
   "ddki.mobile@1.0.1": {
     "commit": "37b464a1712fecc374777068adca17b2cbd3bb22",
     "contentHash": "7141ec4a7b94b4895700485341e5096bff39b4b0c547b684af9b4dc75a9a1282",
@@ -17608,6 +17614,12 @@
     "contentHash": "3b72dcf2ea8a4a08f2aa6f771817d3b133f6863e35d706e2f83198741bd1e719",
     "repoId": 1497796060,
     "firstSeen": "2026-12-17T06:10:11.602Z"
+  },
+  "maxichao.feature-hub@0.2.10": {
+    "commit": "2e7fea7a6395418a6c956c27bb5567efb6b76986",
+    "contentHash": "fdb81747607e24ec3baa6bd889c177f0f2fab9fc6fb4a5ccaddbac1a20a1c7c5",
+    "repoId": 1497301997,
+    "firstSeen": "2026-12-22T15:19:23.312Z"
   },
   "maxichao.feature-hub@0.2.4": {
     "commit": "a8d1a30dd6952da2ab5c4a8754d7df6dea091dfc",
@@ -29014,6 +29026,12 @@
     "contentHash": "1f6bbe9e58bee2b1361586efc93752f5c538254420f0078a679598d0cd875b44",
     "repoId": 1475175914,
     "firstSeen": "2026-12-21T11:15:17.180Z"
+  },
+  "x-taqu.japanese@0.2.15": {
+    "commit": "586f25cd66d5206f0d894a520c70ac912d5b3e68",
+    "contentHash": "996ba552a017829c604c6d698216bb86889b24bb0d64acb36b9ab0dfadb4c3f1",
+    "repoId": 1475175914,
+    "firstSeen": "2026-12-22T15:19:23.312Z"
   },
   "x-taqu.japanese@0.2.2": {
     "commit": "2c8c438b05f2263fcdd59354c8d7d56f37fb9035",
