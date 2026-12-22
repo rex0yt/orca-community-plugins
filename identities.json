@@ -2159,6 +2159,24 @@
     "repository": "Dos2Locos/openspec-pulse",
     "firstSeen": "2026-11-30T00:07:01.693Z"
   },
+  "dosomethingplace.orkit-marks": {
+    "repoId": 1501532247,
+    "ownerId": 372205987,
+    "repository": "dosomethingplace/orkit",
+    "firstSeen": "2026-12-22T09:08:46.108Z"
+  },
+  "dosomethingplace.orkit-pod": {
+    "repoId": 1501532247,
+    "ownerId": 372205987,
+    "repository": "dosomethingplace/orkit",
+    "firstSeen": "2026-12-22T09:08:46.108Z"
+  },
+  "dosomethingplace.orkit-tide": {
+    "repoId": 1501532247,
+    "ownerId": 372205987,
+    "repository": "dosomethingplace/orkit",
+    "firstSeen": "2026-12-22T09:08:46.108Z"
+  },
   "dr-xjx.session-progress": {
     "repoId": 1461364184,
     "ownerId": 208565774,
@@ -6152,24 +6170,6 @@
     "repository": "QOBYN/s-git-extension",
     "firstSeen": "2026-11-23T10:18:13.648Z"
   },
-  "qpwoei0123.orkit-marks": {
-    "repoId": 1501532247,
-    "ownerId": 85989215,
-    "repository": "qpwoei0123/orkit",
-    "firstSeen": "2026-12-18T05:15:11.789Z"
-  },
-  "qpwoei0123.orkit-pod": {
-    "repoId": 1501532247,
-    "ownerId": 85989215,
-    "repository": "qpwoei0123/orkit",
-    "firstSeen": "2026-12-18T05:15:11.789Z"
-  },
-  "qpwoei0123.orkit-tide": {
-    "repoId": 1501532247,
-    "ownerId": 85989215,
-    "repository": "qpwoei0123/orkit",
-    "firstSeen": "2026-12-18T05:15:11.789Z"
-  },
   "qtssuisz.bot-timeline": {
     "repoId": 1494858678,
     "ownerId": 87359471,
@@ -8485,6 +8485,12 @@
     "ownerId": 119084655,
     "repository": "Zhaoyikaiii/leaf-orca-plugin",
     "firstSeen": "2026-12-10T14:45:20.409Z"
+  },
+  "zhiyzheng.task-center-panel": {
+    "repoId": 1506851926,
+    "ownerId": 31123801,
+    "repository": "zhiyzheng/orca-task-center",
+    "firstSeen": "2026-12-22T09:08:46.108Z"
   },
   "zhiyzheng.wechat-bridge": {
     "repoId": 1504026607,

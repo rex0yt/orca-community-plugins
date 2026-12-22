@@ -7475,6 +7475,24 @@
     "repoId": 1474159820,
     "firstSeen": "2026-12-14T13:45:15.917Z"
   },
+  "dosomethingplace.orkit-marks@0.4.0": {
+    "commit": "741ab5389d448205a178cd4b846d508cd1da5590",
+    "contentHash": "032ca4548b479fdf205423f0a5ce3123946b5936ddb2a01abffcd3f69d57af01",
+    "repoId": 1501532247,
+    "firstSeen": "2026-12-22T09:08:46.108Z"
+  },
+  "dosomethingplace.orkit-pod@0.13.0": {
+    "commit": "741ab5389d448205a178cd4b846d508cd1da5590",
+    "contentHash": "a81a91b8d9105234ef86747e976f3b5dc0b0b55a71dde225b3394f54e26f8bbd",
+    "repoId": 1501532247,
+    "firstSeen": "2026-12-22T09:08:46.108Z"
+  },
+  "dosomethingplace.orkit-tide@0.4.0": {
+    "commit": "741ab5389d448205a178cd4b846d508cd1da5590",
+    "contentHash": "6a529dbbc753e911a9b65c12b09ca156edbff7b10ff35cacac65c566e369bfe6",
+    "repoId": 1501532247,
+    "firstSeen": "2026-12-22T09:08:46.108Z"
+  },
   "dr-xjx.session-progress@0.1.0": {
     "commit": "c40c5912d9ba58e4983ba663810035361e8f359d",
     "contentHash": "eaa087f21f66b3f31e7ead180dd43a4a74c8d2d06226c61194c5930946e8fc73",
@@ -13061,6 +13079,12 @@
     "repoId": 1450899416,
     "firstSeen": "2026-12-02T03:03:56.442Z"
   },
+  "jiangwanyutao.claude-theme@1.6.0": {
+    "commit": "d51b84fec242deedd1154fc750e7ee788ada15d3",
+    "contentHash": "44e9770c8fb9e436aa6ff10a443a5c4429285cfd0eb8ab2c227d308a24f21341",
+    "repoId": 1450899416,
+    "firstSeen": "2026-12-22T09:08:46.108Z"
+  },
   "jianhongsheng.bot-team-dashboard@0.2.1": {
     "commit": "a28229441e7ebde45de01a3704f44d7b96dd682e",
     "contentHash": "42cde4a553379da84558f38d02cb2ff3c75133f8a1f7ee415729ef29e683da5b",
@@ -16901,6 +16925,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-22T08:42:54.856Z"
   },
+  "matrix7095.owlgate@5.1.3": {
+    "commit": "075d0b3ea7f9fcb3d34a6ba1b06f8ca11268dcfd",
+    "contentHash": "06788d8421f29818edb0cfe15e6b2b06a3312ee6cb548e26b4a9e9e5c11d9f2c",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-22T09:08:46.108Z"
+  },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
     "contentHash": "b6b04ce92b1fffef84999fa35aa016d4dd0b4220ce6191bd36ed79b3d664b779",
@@ -18167,6 +18197,12 @@
     "repoId": 1446885777,
     "firstSeen": "2026-12-20T23:16:51.738Z"
   },
+  "miragon.business-model-canvas-modeler@0.2.0": {
+    "commit": "9039d5b252bcc85042c5b8f8dffd5149622fec51",
+    "contentHash": "05df6f312a8c83a497f1f7db639edf6be816820b7dda99e29af6175bbedb07b4",
+    "repoId": 1446885777,
+    "firstSeen": "2026-12-22T09:08:46.108Z"
+  },
   "miragon.context-maps-modeler@0.1.2": {
     "commit": "2a6986ab54cc3963131f7975dd8efaaf75cc87de",
     "contentHash": "81d79e27da80b7145fdb2b27c2d8ae8363e7630eba4777274cbd4edc5d4214cb",
@@ -18226,6 +18262,12 @@
     "contentHash": "c6ff4180c8f2694a8a60de00aacf225e1cd58cb3de558cf18e66207a0ec73d72",
     "repoId": 1446885777,
     "firstSeen": "2026-12-20T23:16:51.738Z"
+  },
+  "miragon.context-maps-modeler@0.5.0": {
+    "commit": "9039d5b252bcc85042c5b8f8dffd5149622fec51",
+    "contentHash": "fe0bafbc5f49a796d305a1e8248a6477dc4a91f68e022e7f573e88e1f1d69278",
+    "repoId": 1446885777,
+    "firstSeen": "2026-12-22T09:08:46.108Z"
   },
   "miragon.event-storming-modeler@0.1.2": {
     "commit": "2a6986ab54cc3963131f7975dd8efaaf75cc87de",
@@ -18287,6 +18329,12 @@
     "repoId": 1446885777,
     "firstSeen": "2026-12-20T23:16:51.738Z"
   },
+  "miragon.event-storming-modeler@0.5.0": {
+    "commit": "9039d5b252bcc85042c5b8f8dffd5149622fec51",
+    "contentHash": "62a094e2a6af0d6e16cf364d74b76f04da9d2ed55dc62ac554b5699e3f3a8bc8",
+    "repoId": 1446885777,
+    "firstSeen": "2026-12-22T09:08:46.108Z"
+  },
   "miragon.team-topologies-modeler@0.18.2": {
     "commit": "2a6986ab54cc3963131f7975dd8efaaf75cc87de",
     "contentHash": "16687aaab100e7d73164f1b96efe3a17e5247b4b67c218ea6fd0004248cefd15",
@@ -18346,6 +18394,12 @@
     "contentHash": "260e30ae3d47f5ffcad853aee2e62d0a29c623a9d40202b7141bdf488b0d10d2",
     "repoId": 1446885777,
     "firstSeen": "2026-12-20T23:16:51.738Z"
+  },
+  "miragon.team-topologies-modeler@0.26.0": {
+    "commit": "9039d5b252bcc85042c5b8f8dffd5149622fec51",
+    "contentHash": "c303db069b491a1d1fdca805f923f23c115818ee40db5297de02c89b11eb57f9",
+    "repoId": 1446885777,
+    "firstSeen": "2026-12-22T09:08:46.108Z"
   },
   "miragon.value-chain-modeler@0.1.2": {
     "commit": "2a6986ab54cc3963131f7975dd8efaaf75cc87de",
@@ -18407,6 +18461,12 @@
     "repoId": 1446885777,
     "firstSeen": "2026-12-20T23:16:51.738Z"
   },
+  "miragon.value-chain-modeler@0.5.0": {
+    "commit": "9039d5b252bcc85042c5b8f8dffd5149622fec51",
+    "contentHash": "14179ccac6e346511968c9a7488ff730ca8e50c313a47479fb3328dd1849841e",
+    "repoId": 1446885777,
+    "firstSeen": "2026-12-22T09:08:46.108Z"
+  },
   "miragon.wardley-maps-modeler@0.1.2": {
     "commit": "2a6986ab54cc3963131f7975dd8efaaf75cc87de",
     "contentHash": "61eebb23a5234901e505c566358ac384054251dd551661fd1c50b094b9b2073f",
@@ -18466,6 +18526,12 @@
     "contentHash": "5ff63f413afb8acaf99a022c814eab8f5e0d7732c0e1045e0d3578d493078c8b",
     "repoId": 1446885777,
     "firstSeen": "2026-12-20T23:16:51.738Z"
+  },
+  "miragon.wardley-maps-modeler@0.5.0": {
+    "commit": "9039d5b252bcc85042c5b8f8dffd5149622fec51",
+    "contentHash": "193a2d9a48c64d69548ccb0cc066adf9c47de07fcf08b810262f3fdbb296f66a",
+    "repoId": 1446885777,
+    "firstSeen": "2026-12-22T09:08:46.108Z"
   },
   "mironowdw.deploy-status@0.1.1": {
     "commit": "38d55090077e67d53eee3c6014f168383cccad95",
@@ -19534,6 +19600,12 @@
     "contentHash": "7ea109d8ab0d9380849df350e9485dc0a91564ce42a3d2ec923c7925c5bfa086",
     "repoId": 1506785586,
     "firstSeen": "2026-12-22T08:23:20.787Z"
+  },
+  "namnhcntt.markmap@0.1.1": {
+    "commit": "1fe05ef6561d768df3e22dfb9d4d3c71a775235d",
+    "contentHash": "734608dc1b79f230f93b413aba1d41427a7e54a0a2deb93766c9f7ccf63f0243",
+    "repoId": 1506785586,
+    "firstSeen": "2026-12-22T09:08:46.108Z"
   },
   "nanangprasetya.ascii-themes@1.1.0": {
     "commit": "908df83a7431f4570642bbaff0cbf52ec26fa498",
@@ -25475,6 +25547,12 @@
     "repoId": 1506677282,
     "firstSeen": "2026-12-22T07:42:46.888Z"
   },
+  "t7r5fz7848-lab.multi-repo-review@0.1.2": {
+    "commit": "f8bbd829f7efc50efe6c25c015ccb467cfe67512",
+    "contentHash": "eaef6b4e32288679bf1a20c88d460e82f7cf41ad45b72b0750471870b1cd6011",
+    "repoId": 1506677282,
+    "firstSeen": "2026-12-22T09:08:46.108Z"
+  },
   "tagliatti.openapi-preview@0.1.0": {
     "commit": "ef949604d1513e1c49a9406d5a843d04dbbb278c",
     "contentHash": "6c918d8b13388dc518fd6412572f44b6ff80b89c81814fedb9d069814ef14419",
@@ -29603,11 +29681,23 @@
     "repoId": 1491415115,
     "firstSeen": "2026-12-11T06:10:05.961Z"
   },
+  "zhiyzheng.task-center-panel@0.2.0": {
+    "commit": "41809f45c90f1aecf5f33290a745962dc81b0709",
+    "contentHash": "392dbb936a4a3a16d5836f241ba7efd765e4ec589178f1001f6ff9c0605e0735",
+    "repoId": 1506851926,
+    "firstSeen": "2026-12-22T09:08:46.108Z"
+  },
   "zhiyzheng.wechat-bridge@0.3.3": {
     "commit": "8b79884a20587f7a7ac3fe2ceba681dd34f3730c",
     "contentHash": "58d6bf972ae0fd6e2f21ca273da5359cee7138ef06e34e06baf255aa048e0af6",
     "repoId": 1504026607,
     "firstSeen": "2026-12-22T08:42:54.856Z"
+  },
+  "zhiyzheng.wechat-bridge@0.3.4": {
+    "commit": "d3041bf6065e7e2a59a7e71f238adc1935d9f796",
+    "contentHash": "b80c0c123fc053baea4a0ac9a4b0940a5c84ef58dce7d476ee53c269828b3fdb",
+    "repoId": 1504026607,
+    "firstSeen": "2026-12-22T09:08:46.108Z"
   },
   "zhtguan.slurm-monitor@0.3.0": {
     "commit": "1d0cec690e97645dc95f567fff2a6253c8a6474a",
