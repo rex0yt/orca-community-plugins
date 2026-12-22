@@ -293,6 +293,12 @@
     "repoId": 1507164394,
     "firstSeen": "2026-12-22T14:10:35.194Z"
   },
+  "37chengshan.load-swarm@0.2.2": {
+    "commit": "863a2d6eb5ac1506dc436581312748e05b7492f8",
+    "contentHash": "1844d0a25ce7fcac8c8f8b6d2fbc249de5e0885a98082b70af93ddbd5720e797",
+    "repoId": 1507164394,
+    "firstSeen": "2026-12-22T14:42:42.059Z"
+  },
   "394481125.news-feeds@0.3.0": {
     "commit": "1540d989e8c38f6536689ba96aa9cc222f53dc50",
     "contentHash": "c5252af672d511f59293cb5653f39c8f38da2e439b08c9ccdf183dd459e48635",
@@ -9401,6 +9407,12 @@
     "repoId": 1501704041,
     "firstSeen": "2026-12-22T02:20:15.312Z"
   },
+  "fhat-dev.latex-workshop@0.2.7": {
+    "commit": "1fc6d92ffec71b338582c1172a54930bf578de3e",
+    "contentHash": "2497abfb832747893b8701cadca43eabb10e72d19d289633c92262d6f9763dfb",
+    "repoId": 1501704041,
+    "firstSeen": "2026-12-22T14:42:42.059Z"
+  },
   "fhat-dev.openpbs-toolkit@0.1.1": {
     "commit": "18c9990c963a7c65288eb9a23d1b2e8f786361c1",
     "contentHash": "d938b2adfbce0164db0f4b779a97df3ea4b3dcac3ba524758ceb49e6f0ff4fa4",
@@ -17603,6 +17615,12 @@
     "repoId": 1497301997,
     "firstSeen": "2026-12-22T10:21:35.134Z"
   },
+  "maxichao.feature-hub@0.2.9": {
+    "commit": "f0208e0f1fcdd4757069dd02e4b6968fc1b0016f",
+    "contentHash": "439bdf125cd4000cda5687792803b6f5f71512f08b8244ccdf31f8a5036e61e7",
+    "repoId": 1497301997,
+    "firstSeen": "2026-12-22T14:42:42.059Z"
+  },
   "maxichao.issue-investigation@0.1.0": {
     "commit": "e858251979ee63958a2d45cdeb897fa0bbdfa1e7",
     "contentHash": "98e1b79238b290f84ae75d97a89e53171d771bc574367cf527fb4176cf8885a2",
@@ -23111,6 +23129,12 @@
     "repoId": 1500223674,
     "firstSeen": "2026-12-22T14:10:35.194Z"
   },
+  "riondev.agentduck@0.0.16": {
+    "commit": "88fac41c468db85417dc87e8c8048081da259035",
+    "contentHash": "79843d011f4e0009e0b66f7bd5698a12e41c9000c8781676a435d45abe49f1c8",
+    "repoId": 1500223674,
+    "firstSeen": "2026-12-22T14:42:42.059Z"
+  },
   "riondev.agentduck@0.0.9": {
     "commit": "45a0b5a3bca0d978b3274e996a4f4bd559eccdb8",
     "contentHash": "1f2aa7bd8f5820fa157dca98103e6762185587a2a0626157b889c8ec5676c82b",
@@ -26225,6 +26249,12 @@
     "repoId": 1443463783,
     "firstSeen": "2026-11-13T14:15:07.626Z"
   },
+  "tboydar.trello-cards@0.1.0": {
+    "commit": "0f0747e74291eca7a210e742a3399782f420dd7e",
+    "contentHash": "ee9161475206ac330f67fa4b94d90dc9f9b4240d8d83e6bd45e647a7bde6f351",
+    "repoId": 1507255362,
+    "firstSeen": "2026-12-22T14:42:42.059Z"
+  },
   "tesser-sh.tesser@0.1.0": {
     "commit": "3af6073fe857e74f0e91db6b854b4539fcfb5ae1",
     "contentHash": "e1232e34abea80027bdcf54382cd38c971e62ed9c511cf2fa25ca9669b68c222",
@@ -26500,6 +26530,12 @@
     "contentHash": "59281d233eb723b36dc2a23fc2cf40c7bcbacde60178ea784423c1dad43468c8",
     "repoId": 1181952751,
     "firstSeen": "2026-12-22T14:10:35.194Z"
+  },
+  "the0807.git-graph-plus@1.1.1": {
+    "commit": "f5b19be6d5c4e1d4a14487c8c89cbdd58973be9e",
+    "contentHash": "ce70f361883d4c61da42a01401206e51e900e61d0e30dd63a503096f2a168186",
+    "repoId": 1181952751,
+    "firstSeen": "2026-12-22T14:42:42.059Z"
   },
   "thegram-one.thegram@5.19.0": {
     "commit": "4db3f0f6bd507ef1d95d2ba8d34cfd1ed9451c3d",

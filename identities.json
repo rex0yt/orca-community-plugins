@@ -7454,6 +7454,12 @@
     "repository": "TAZAQ/jb-like-docker-service",
     "firstSeen": "2026-11-13T14:15:07.626Z"
   },
+  "tboydar.trello-cards": {
+    "repoId": 1507255362,
+    "ownerId": 169805,
+    "repository": "tboydar/orca-trello-cards",
+    "firstSeen": "2026-12-22T14:42:42.059Z"
+  },
   "tesser-sh.tesser": {
     "repoId": 1464775734,
     "ownerId": 319273144,
