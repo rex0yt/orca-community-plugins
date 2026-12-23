@@ -3359,6 +3359,12 @@
     "repoId": 1499447948,
     "firstSeen": "2026-12-16T16:08:21.141Z"
   },
+  "bbookki.git-lines@0.10.0": {
+    "commit": "20b6f3364899787f31df8972e6e8ae1d6c5bcc1f",
+    "contentHash": "55ad45273960a86030a6ba3821c8bfb741f7c8724e5608ee2708c35609da37bc",
+    "repoId": 1508115938,
+    "firstSeen": "2026-12-23T07:42:25.425Z"
+  },
   "bbookki.git-lines@0.9.0": {
     "commit": "a4a204de8a69cc36146abf8fd3870ce5b95a12ae",
     "contentHash": "9cd9035a8424b54392b10d5f083aa5b4f51b9708858fc3eac09ad9ee35d68aa9",
@@ -17879,6 +17885,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-23T06:45:59.121Z"
   },
+  "matrix7095.owlgate@5.2.2": {
+    "commit": "dd39f78f9a0a8c91f552b1aef841fd4367c42e17",
+    "contentHash": "051662c126d277ab4d890271fcb1971685591b77c398de74867f42bb8818dfb0",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-23T07:42:25.425Z"
+  },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
     "contentHash": "b6b04ce92b1fffef84999fa35aa016d4dd0b4220ce6191bd36ed79b3d664b779",
@@ -23146,6 +23158,12 @@
     "contentHash": "6a529dbbc753e911a9b65c12b09ca156edbff7b10ff35cacac65c566e369bfe6",
     "repoId": 1501532247,
     "firstSeen": "2026-12-22T08:09:31.080Z"
+  },
+  "qqeasonchen.wecom-bot-bridge@0.3.5": {
+    "commit": "fec1a403a00ddb8f2c0e007be1efa52b5371737f",
+    "contentHash": "f7d52a48491282d5931febba7e1d28c44f827c30467a50da1a0f954dcb2c81e5",
+    "repoId": 1506749516,
+    "firstSeen": "2026-12-23T07:42:25.425Z"
   },
   "qtssuisz.bot-timeline@0.1.1": {
     "commit": "dc1c5942409dc089e52221e5898b2b2b27272ce2",
@@ -28865,6 +28883,12 @@
     "repoId": 1498921703,
     "firstSeen": "2026-12-23T07:16:54.931Z"
   },
+  "wallowbear.pixel-office@0.2.21": {
+    "commit": "9f64895e0a4cdbb77a3a66e0d7af3bed6851bf82",
+    "contentHash": "bc1c6664d033b4066ae906c2c95ea80878e0b9ee526c56e69ae402819238155e",
+    "repoId": 1498921703,
+    "firstSeen": "2026-12-23T07:42:25.425Z"
+  },
   "wallowbear.pixel-office@0.2.3": {
     "commit": "26ddbb818fe59bf826a7682fa986df70a1da97f5",
     "contentHash": "0bb7e7ac0c99da71cf0dbded7109734a1406c42cdd585490afcc4fa37bb4f08d",
@@ -28918,6 +28942,12 @@
     "contentHash": "e061dea009297e40acd8f1e4e0a4dd02c24e0b9bddbd981c39e280eff6ff4aaf",
     "repoId": 1506776388,
     "firstSeen": "2026-12-23T07:16:54.931Z"
+  },
+  "wangwenxiang.bot-work-folder@2.0.0": {
+    "commit": "d5916a7a8fb809356f22591caea7ceb78e6da865",
+    "contentHash": "c5f8d1b63f96600d9a5f33ca38e8819d574c6a68a01908ce098d725df9d0b3c3",
+    "repoId": 1508300046,
+    "firstSeen": "2026-12-23T07:42:25.425Z"
   },
   "wds980312.dingtalk-personal-copilot@0.1.0": {
     "commit": "1f032f975b38c6da42b8ee00112259e55436f493",
