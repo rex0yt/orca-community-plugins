@@ -3371,6 +3371,12 @@
     "repoId": 1508115938,
     "firstSeen": "2026-12-23T07:42:25.425Z"
   },
+  "bbookki.git-lines@0.11.0": {
+    "commit": "3dac061ed497bc6aa1a1f624a278a12daff2e813",
+    "contentHash": "0a959dd756138ae9eb55794ea311f533f60d926120962f97f03c201e2e62ca9e",
+    "repoId": 1508115938,
+    "firstSeen": "2026-12-23T08:42:24.997Z"
+  },
   "bbookki.git-lines@0.9.0": {
     "commit": "a4a204de8a69cc36146abf8fd3870ce5b95a12ae",
     "contentHash": "9cd9035a8424b54392b10d5f083aa5b4f51b9708858fc3eac09ad9ee35d68aa9",
@@ -14105,6 +14111,12 @@
     "repoId": 1446615741,
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "joneszeng.orchestra@0.3.0": {
+    "commit": "dce7ce55e684e0a456be5ec8bb2c7a4c89656415",
+    "contentHash": "16cd75a0957ec485336d980d139e243b373c82723910ff68b117c15b7e51b98b",
+    "repoId": 1446615741,
+    "firstSeen": "2026-12-23T08:42:24.997Z"
+  },
   "joneszeng.swarm-radar@1.0.1": {
     "commit": "b3482cc74bd3686499217378536d01e6a464122d",
     "contentHash": "24f560566762f83a1ac56f57f16cf8dc36d4b03635cbd646c94143f88b19b8c5",
@@ -15622,6 +15634,12 @@
     "contentHash": "67d5eb3ca716c2b256f95edc1043e4322119337b7301fd991f82a4b00ac64d38",
     "repoId": 1489751132,
     "firstSeen": "2026-12-11T11:12:24.716Z"
+  },
+  "lenychang.codex-account-rotator@0.1.0": {
+    "commit": "135a7e63be2b36a8236959f91217726adc961a19",
+    "contentHash": "1d8950b3f88c5363fb19cdd5471ebdf507072c2b08862c8ef7df48bed79a9bdd",
+    "repoId": 1508356717,
+    "firstSeen": "2026-12-23T08:42:24.997Z"
   },
   "leo-ni88.agent-island@1.0.2": {
     "commit": "899142839e93180848d7a5f8dac88f7b269e4169",
@@ -17327,6 +17345,12 @@
     "repoId": 1477402530,
     "firstSeen": "2026-12-16T05:08:43.476Z"
   },
+  "maolouis.doubao-acp@0.4.3": {
+    "commit": "236b58032f8f7ab0a4db2f2201aff1b748a54df5",
+    "contentHash": "6a561054c8c6d94c30f5150f08e52293e98625d6bc368912941fb849a4877f90",
+    "repoId": 1477402530,
+    "firstSeen": "2026-12-23T08:42:24.997Z"
+  },
   "marcelofrau.confluence@0.1.0": {
     "commit": "2b2afd2c8d51c5f0fc576fe3772eacd2b320b342",
     "contentHash": "d4cbce2393223a9e5284926d5491bfe69f57642ae23476859d561a5845f4aa2c",
@@ -17938,6 +17962,12 @@
     "contentHash": "051662c126d277ab4d890271fcb1971685591b77c398de74867f42bb8818dfb0",
     "repoId": 1486323744,
     "firstSeen": "2026-12-23T07:42:25.425Z"
+  },
+  "matrix7095.owlgate@5.2.3": {
+    "commit": "1a6534f4ddf2221c409c6f16e830e54478c74e17",
+    "contentHash": "214d16d2ee07629d4405dd4db43e889382a7f5f2ff9247302f4dedf9463e520b",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-23T08:42:24.997Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -28954,6 +28984,12 @@
     "contentHash": "bc1c6664d033b4066ae906c2c95ea80878e0b9ee526c56e69ae402819238155e",
     "repoId": 1498921703,
     "firstSeen": "2026-12-23T07:42:25.425Z"
+  },
+  "wallowbear.pixel-office@0.2.22": {
+    "commit": "90de228065389efa5b33d023609a80897392f9e8",
+    "contentHash": "3a64a521bd751a2c3a5cc87ec514dd881ecd630c52108e57247345d3edde6377",
+    "repoId": 1498921703,
+    "firstSeen": "2026-12-23T08:42:24.997Z"
   },
   "wallowbear.pixel-office@0.2.3": {
     "commit": "26ddbb818fe59bf826a7682fa986df70a1da97f5",
