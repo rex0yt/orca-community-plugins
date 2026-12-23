@@ -5663,6 +5663,12 @@
     "repoId": 1501511666,
     "firstSeen": "2026-12-23T02:08:25.058Z"
   },
+  "chuccv.agent-map@0.2.9": {
+    "commit": "94d75f288607e942c7530cd9a2519b09417a352b",
+    "contentHash": "2675df219e2b0e9700f10e67392680246cc7605a545c88fac01b45a617d4ad9b",
+    "repoId": 1501511666,
+    "firstSeen": "2026-12-23T03:42:53.721Z"
+  },
   "chuccv.vietnamese@0.1.0": {
     "commit": "fbcbf1b9f0686e36a10e3a9c710c602cb4e6daa6",
     "contentHash": "5d7a32429e072f09b32bd930b3f88e717e04474e97ded9904f83dd2741c0aa17",
@@ -8182,6 +8188,12 @@
     "contentHash": "38970d4e964e8851058c2ee2e96e6cb527b86d1eff10d56eac42747cade3c46a",
     "repoId": 1473911070,
     "firstSeen": "2026-12-16T05:08:43.476Z"
+  },
+  "dungnt95.mermaid-studio@0.3.0": {
+    "commit": "f3bb3123bf07f3748a8b4867d8cc38c28060f7a9",
+    "contentHash": "0424cfd4a04ca4955c3a03156a1488b7aa4e3db426d89cde45e9ccda566f8103",
+    "repoId": 1473911070,
+    "firstSeen": "2026-12-23T03:42:53.721Z"
   },
   "dureclaw.dureclaw@0.1.0": {
     "commit": "618f38b96b2b663aa102cec659b4e72cd523447c",
@@ -14501,6 +14513,12 @@
     "repoId": 1498790344,
     "firstSeen": "2026-12-16T07:42:25.539Z"
   },
+  "kevinchu1110.driftnet@1.0.1": {
+    "commit": "d083e44c509ed08904f7a6bb8218d2bd4e05b21c",
+    "contentHash": "d63eb27381b097d6044ed5c9112b0b4946411da541a74944e6d616a439c7c1fe",
+    "repoId": 1498790344,
+    "firstSeen": "2026-12-23T03:42:53.721Z"
+  },
   "khaaleoo.orchard@0.1.0": {
     "commit": "247f067a6a5b98b6935ec358efbb357cdc54a381",
     "contentHash": "731c4f0c4c3eb3ca1a5a93b7becea13d447dcbd1c2ad41c97e9d5f44249c1678",
@@ -16000,6 +16018,12 @@
     "contentHash": "d20eb7b1706b43712d11a72f0287092bd5b41b5098d2bab4b0e2c07cc6d919ee",
     "repoId": 1487280331,
     "firstSeen": "2026-12-15T07:16:21.690Z"
+  },
+  "lincq-cn.ttft-tps@0.3.1": {
+    "commit": "6075a9180544ee7c9d34ef040447cf66a886f5d7",
+    "contentHash": "1a3aa9df55d9db9bcc1a2b61f1bed9498c5a9692ee6e982c345c8dc2a97f84c8",
+    "repoId": 1487280331,
+    "firstSeen": "2026-12-23T03:42:53.721Z"
   },
   "lindoo67.drawio@0.1.5": {
     "commit": "4ca1f4e301b149f06d0252111406611c74947116",
@@ -27401,6 +27425,12 @@
     "repoId": 1507816135,
     "firstSeen": "2026-12-23T00:32:52.224Z"
   },
+  "thuongtin.seatkeeper@0.4.1": {
+    "commit": "df9e4cad16806d365d0bfb15f829672ce3177d1f",
+    "contentHash": "a9fed438a9d1b9402ba0aca032efbd15afe7780237848b03b65b51cefb11e989",
+    "repoId": 1507816135,
+    "firstSeen": "2026-12-23T03:42:53.721Z"
+  },
   "thurue.chat-scheduler@0.1.0": {
     "commit": "dbe159b9216210bfb2638c577946c9c22a8f9220",
     "contentHash": "1beefd838b7962a0dc91b7247173076f61e0f4cfef2db3e61599fa0f898283c2",
@@ -30886,6 +30916,12 @@
     "contentHash": "522d2aa920359ac3ea3d1f0e44df3571225577cdbe7ffb3d48975d5c05bb96aa",
     "repoId": 1495312085,
     "firstSeen": "2026-12-23T00:32:52.224Z"
+  },
+  "zdraveski.dandori@1.6.0": {
+    "commit": "8e2a41b31cc8b255cde744d3fe69cf655aad94b8",
+    "contentHash": "0592ceb56492532d67dce0b529ca71895177064078a4bd18f8cf9a48bd533fc4",
+    "repoId": 1495312085,
+    "firstSeen": "2026-12-23T03:42:53.721Z"
   },
   "zdraveski.mission-control@0.18.0": {
     "commit": "8ce9bd6e773b6bd3eb1bde5018fe649f521cae8d",
