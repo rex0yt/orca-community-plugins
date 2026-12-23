@@ -4193,6 +4193,12 @@
     "repoId": 1492197033,
     "firstSeen": "2026-12-22T07:16:32.901Z"
   },
+  "byron1st.diagrampad@0.3.1": {
+    "commit": "95bd92dad4ad77d90fa2135c68d4c17ee388ddd3",
+    "contentHash": "9445291b56120565140e30fc746262c4052dc24fc375dea33066a2b3cbdbcaa4",
+    "repoId": 1492197033,
+    "firstSeen": "2026-12-23T01:16:28.858Z"
+  },
   "bzenky.yotei-theme@1.3.0": {
     "commit": "305e1e9dc8333788765713faaa73742addbd6ea8",
     "contentHash": "579cd6caabb2f00031222bec537c290120d91844604e0374584747e4d2faf41c",
@@ -4732,6 +4738,12 @@
     "contentHash": "f617d055ae45d35049555becab76bdba27bc1015c03b856d9aa1bfbf2c6120c9",
     "repoId": 1496493708,
     "firstSeen": "2026-12-23T00:32:52.224Z"
+  },
+  "cemvegas.pencere@1.3.3": {
+    "commit": "e339a4c164e93de8cc43664b3af088cf1620eee7",
+    "contentHash": "e20762715a1648f5a877c73f5864a03d9329c744cfa1aafb3a12f8869b65e4d2",
+    "repoId": 1496493708,
+    "firstSeen": "2026-12-23T01:16:28.858Z"
   },
   "cfmleditor.cfml@0.1.1": {
     "commit": "e2b53932eaca45fc3447cb53512d6363652a2b7e",
@@ -7996,6 +8008,12 @@
     "contentHash": "a731a2f462885d727125d23c1d580368212b66d1920d706a2f10304f8d1dde04",
     "repoId": 1459957480,
     "firstSeen": "2026-12-22T01:18:18.126Z"
+  },
+  "duegin.ensemble@0.5.32": {
+    "commit": "5cab6c0ec32a0aa951b1450406daca82bbe50743",
+    "contentHash": "8cb85898fc0fc1a0ce86b6c9b579ecd129aa321647d0a1671f7a3ba6bca345db",
+    "repoId": 1459957480,
+    "firstSeen": "2026-12-23T01:16:28.858Z"
   },
   "duegin.ensemble@0.5.4": {
     "commit": "1cfe81e57b780ebc0b3f44859a653e1464d99f91",
@@ -26669,6 +26687,12 @@
     "repoId": 1492177479,
     "firstSeen": "2026-12-22T10:21:35.134Z"
   },
+  "tayduynguyen.encoding-explorer@1.10.6": {
+    "commit": "e3cf010240a4ee172af64781927b95f64caae34a",
+    "contentHash": "8625b8b4adac13149b714b8058ad620567c43abbe1c3d1377bd3109c590ec225",
+    "repoId": 1492177479,
+    "firstSeen": "2026-12-23T01:16:28.858Z"
+  },
   "tayduynguyen.encoding-explorer@1.6.0": {
     "commit": "c31be1c3d485e12ab36e15bae56c39e755d13995",
     "contentHash": "bc7124201570f78716924c4b4526029c2cebc778f5a9c631d6609f9bfe26f61d",
@@ -30389,6 +30413,12 @@
     "repoId": 1506405452,
     "firstSeen": "2026-12-23T00:50:34.581Z"
   },
+  "yorinki.daily-calendar@1.2.0": {
+    "commit": "effd72089c7107f0aa8f6fa7b0539e6fbfd1621a",
+    "contentHash": "abbb9cb8a89165b3cd204cae8f8b186193f233b772a8127896a5d42787e3a420",
+    "repoId": 1506405452,
+    "firstSeen": "2026-12-23T01:16:28.858Z"
+  },
   "yoshhiide.codex-session-inspector@0.1.1": {
     "commit": "70d5297f380d88864eaaeaae38d66c5733ddc299",
     "contentHash": "9251c46cf58586389b2fcce06e77139cb5068cd1a8b2fda164fb887c9e2587de",
@@ -30856,6 +30886,12 @@
     "contentHash": "35f0b6902bd07b2777297152f2213e09a88e8953b4aab57d8668f5a02166dc9c",
     "repoId": 1482954506,
     "firstSeen": "2026-12-22T23:08:25.675Z"
+  },
+  "zhucl1006.needs-you-inbox@0.6.1": {
+    "commit": "319a6c30598daaaad7c5d455378dc37a6bbfcf1e",
+    "contentHash": "83fa0db9b256ba8dfa4721e5451f258fb434b2295398df6ad7e23efdec3ee7b5",
+    "repoId": 1482954506,
+    "firstSeen": "2026-12-23T01:16:28.858Z"
   },
   "zifengjiang.workspace-namer@0.1.2": {
     "commit": "17236b68aaadab479027b656403aa23b3813a535",
