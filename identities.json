@@ -3500,6 +3500,12 @@
     "repository": "Heisenberg1159/Orca-GPU-Monitor",
     "firstSeen": "2026-12-15T08:47:50.811Z"
   },
+  "heitorm50.painel-runs": {
+    "repoId": 1508862583,
+    "ownerId": 172512774,
+    "repository": "HeitorM50/orca-painel-runs",
+    "firstSeen": "2026-12-23T16:13:09.775Z"
+  },
   "henriquefps.agent-board": {
     "repoId": 1473197490,
     "ownerId": 20628087,
@@ -5762,6 +5768,12 @@
     "repository": "Nagell/toml-rich-syntax",
     "firstSeen": "2026-12-15T00:42:22.005Z"
   },
+  "nahumlitvin.prismantis": {
+    "repoId": 1401738352,
+    "ownerId": 14837912,
+    "repository": "NahumLitvin/prismantis",
+    "firstSeen": "2026-12-23T16:13:09.775Z"
+  },
   "naitsric.claude-procesos": {
     "repoId": 1456855616,
     "ownerId": 1311370,
@@ -7945,6 +7957,12 @@
     "ownerId": 244070248,
     "repository": "tomasmarik-sys/orca-czech",
     "firstSeen": "2026-11-18T13:19:47.159Z"
+  },
+  "tomdashen.ollama-quota": {
+    "repoId": 1508895073,
+    "ownerId": 16598636,
+    "repository": "TomDaShen/orca-ollama-quota",
+    "firstSeen": "2026-12-23T16:13:09.775Z"
   },
   "toniim.quick-notes": {
     "repoId": 1484302587,
