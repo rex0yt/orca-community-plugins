@@ -21119,6 +21119,12 @@
     "repoId": 1504576533,
     "firstSeen": "2026-12-22T03:17:22.665Z"
   },
+  "octavioserpe.pr-review@0.6.2": {
+    "commit": "8fa1e4d98033100fbbd175c2860c6cde88ed4bb9",
+    "contentHash": "c9cce369c6eeac419e63b87afb2e9bdd1a64338511cff82a41a8238b1d827a14",
+    "repoId": 1504576533,
+    "firstSeen": "2026-12-23T00:50:34.581Z"
+  },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
     "contentHash": "6013213ee5e60a0dd747ed459b364c713a3df996c5656d9c7e2c85ca73b31439",
@@ -30376,6 +30382,12 @@
     "contentHash": "bfc1eebd95ae22fb8cbf95fa2c52bceba31c9aeb9cb02261242df440c8a560cc",
     "repoId": 1506405452,
     "firstSeen": "2026-12-22T01:18:18.126Z"
+  },
+  "yorinki.daily-calendar@1.1.0": {
+    "commit": "17279e041632c0de138df12c7c53f0a4289dcdd5",
+    "contentHash": "83cbf436ac0b54baf61ee560587caf4890ac585833e32596cc0830986783da3d",
+    "repoId": 1506405452,
+    "firstSeen": "2026-12-23T00:50:34.581Z"
   },
   "yoshhiide.codex-session-inspector@0.1.1": {
     "commit": "70d5297f380d88864eaaeaae38d66c5733ddc299",
