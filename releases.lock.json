@@ -17765,6 +17765,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-22T09:08:46.108Z"
   },
+  "matrix7095.owlgate@5.1.4": {
+    "commit": "3419d8e4645eac8e0e63a10c71847c5dc6c8d15d",
+    "contentHash": "9ad2bd789721fda32926f4748079c3830717ff727de93ee65a22e7cf5cdb017c",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-23T04:46:24.214Z"
+  },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
     "contentHash": "b6b04ce92b1fffef84999fa35aa016d4dd0b4220ce6191bd36ed79b3d664b779",
@@ -23801,6 +23807,12 @@
     "repoId": 1500223674,
     "firstSeen": "2026-12-23T03:17:08.725Z"
   },
+  "riondev.agentduck@0.0.22": {
+    "commit": "bc478345debbfd26856607ef332b14a315f48722",
+    "contentHash": "de128bbb5369144c2abebb878d757a52ea5a56d0b9488058f100fb2ea36ea2ec",
+    "repoId": 1500223674,
+    "firstSeen": "2026-12-23T04:46:24.214Z"
+  },
   "riondev.agentduck@0.0.9": {
     "commit": "45a0b5a3bca0d978b3274e996a4f4bd559eccdb8",
     "contentHash": "1f2aa7bd8f5820fa157dca98103e6762185587a2a0626157b889c8ec5676c82b",
@@ -29092,6 +29104,12 @@
     "contentHash": "db62583dcd50c1439ae8af6245ad3ef99c4eafd2cde3890efa226f61fba2bded",
     "repoId": 1500074142,
     "firstSeen": "2026-12-23T02:42:27.829Z"
+  },
+  "wilsonliu123.bot-fleet@0.4.2": {
+    "commit": "6be1fc73471fd493bca813c8848839f68ab44502",
+    "contentHash": "209a6eb020d7ca783611ce000e111524d8c52ec334956353fe87d9b2fc9b0c1a",
+    "repoId": 1500074142,
+    "firstSeen": "2026-12-23T04:46:24.214Z"
   },
   "wilsonliu123.token-pulse@0.1.1": {
     "commit": "6c3938114aadbc0ffa383c19dfe5a99df0b0148d",
