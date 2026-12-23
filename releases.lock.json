@@ -8693,6 +8693,12 @@
     "repoId": 1448741097,
     "firstSeen": "2026-12-23T04:18:28.541Z"
   },
+  "ebbop.italiano@1.4.321": {
+    "commit": "b56ea6034375b038907948cccde5048bda470412",
+    "contentHash": "b4c482f00a4f907364f7fe53fa20cce14591f6995cb337125c0f4438b7428e15",
+    "repoId": 1448741097,
+    "firstSeen": "2026-12-23T12:10:13.297Z"
+  },
   "ebrgr.backlog-md@0.1.0": {
     "commit": "4054862a86a7eb50e36020d17b4394d30cdc120e",
     "contentHash": "f4671de67f80f4c986af4b844b76a605aca80c2b3bc848f0a26e6b01914c08e8",
@@ -12395,6 +12401,12 @@
     "repoId": 1507278416,
     "firstSeen": "2026-12-23T06:45:59.121Z"
   },
+  "iamroma.running-thread-board@0.2.0": {
+    "commit": "7446630cfffc6c0353164d003e9551ef706d8b6a",
+    "contentHash": "e0f27f5da5e5f446b6e20f6fef8f559bf26a7c543c537ee6a6ae7f143201de97",
+    "repoId": 1507278416,
+    "firstSeen": "2026-12-23T12:10:13.297Z"
+  },
   "ianluo.orange-robot@0.2.0": {
     "commit": "9d56ca2615763a15e22ff55c52f7987c7fa8d1fb",
     "contentHash": "32af7f33442781e9be8071848707add12bd93a0cd2205f83992e1bba50bd0e79",
@@ -13378,6 +13390,12 @@
     "contentHash": "3377d7ca14acc11e8043322715c6ce6db1b4713ef608f8b524e0e6b78cf3723a",
     "repoId": 1493332040,
     "firstSeen": "2026-12-21T00:09:11.245Z"
+  },
+  "iret77.sftp-commander@0.9.4": {
+    "commit": "4fd1c334e7ce49551e3cba6fa77afed694d944ae",
+    "contentHash": "9b381b606a05f7cdb2bdd4590c8967c4998cd6d3965e4699267c68a548475c82",
+    "repoId": 1493332040,
+    "firstSeen": "2026-12-23T12:10:13.297Z"
   },
   "irozuku.backdrop@1.0.1": {
     "commit": "bc3debba7226ebc07f76151ed7d55a018b92de0e",
@@ -30508,6 +30526,12 @@
     "contentHash": "537384b21a747880de64d43fec744ab2176a0aa047a02ac095f3279fb2b09cfe",
     "repoId": 1499615835,
     "firstSeen": "2026-12-23T10:09:31.960Z"
+  },
+  "x7peeps.bot-world-cn@1.7.2": {
+    "commit": "6b2732c7e37a73032035996ea2aa36a33413ee98",
+    "contentHash": "036d8a46574b1d09dd1b2379bb4fd7ac0df824f7671a0e2146a2d540138f2263",
+    "repoId": 1499615835,
+    "firstSeen": "2026-12-23T12:10:13.297Z"
   },
   "xbsheng.agentvault@0.1.1": {
     "commit": "bff24237e719f77be08ae613876b2c058a69f0ee",
