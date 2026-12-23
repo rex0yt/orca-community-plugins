@@ -8999,6 +8999,12 @@
     "repoId": 1444427278,
     "firstSeen": "2026-11-16T14:50:35.550Z"
   },
+  "emblema-ai.bot-trace@0.11.0": {
+    "commit": "b51a79d7959e3f2bf89f0a108772c15033ca3294",
+    "contentHash": "ff9a0d003f834e696132e6e79843d09018a66977df47f5b899063b837ac96236",
+    "repoId": 1496905710,
+    "firstSeen": "2026-12-23T13:24:01.387Z"
+  },
   "emblema-ai.bot-trace@0.6.0": {
     "commit": "b6838903877a1d20a2326c5c070c796d6a78cd43",
     "contentHash": "baf07e50e8e9adf08408394f1f054841be17158b077a0e30177e630d29b01c11",
@@ -18959,6 +18965,12 @@
     "repoId": 1483065336,
     "firstSeen": "2026-12-22T14:10:35.194Z"
   },
+  "meteorpark.looknmedam@0.22.0": {
+    "commit": "1716a6cd8a726d7bef9a09e5705881d04e6e21f5",
+    "contentHash": "f8de03c977769c31b9b16c5e1aed4e59117ca7bd58611cfb293295388d9be325",
+    "repoId": 1483065336,
+    "firstSeen": "2026-12-23T13:24:01.387Z"
+  },
   "meteorpark.looknmedam@0.8.0": {
     "commit": "2e010e8f3a77e1a62adc8c963f8c55dce8f9c6bc",
     "contentHash": "184eb6931221100657634a3c4a0a2ce1337daff288bcea34c608cb45d88044e5",
@@ -21592,6 +21604,12 @@
     "contentHash": "e2b841ed3b85a128c37543ed50ae5685259ffa9e79ffe7c3308a6ca741be2f34",
     "repoId": 1472732560,
     "firstSeen": "2026-12-22T02:20:15.312Z"
+  },
+  "noppu-labs.phpantom@0.8.3": {
+    "commit": "dfa747a67ca2064d7d8e53df8d903821aea188d8",
+    "contentHash": "79a2f1ecf164052547b460b9bb8d586790274ce6b65d94d31bef8c8705acc2e3",
+    "repoId": 1472732560,
+    "firstSeen": "2026-12-23T13:24:01.387Z"
   },
   "noripi10.expo-themes@1.0.0": {
     "commit": "692eb4d00b3f25891c5ff89916fd864077fe4558",
