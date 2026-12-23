@@ -4484,6 +4484,12 @@
     "repository": "jvm-builds/orca-jvm-build-runner",
     "firstSeen": "2026-12-10T23:19:02.355Z"
   },
+  "jvn321.flat-black-theme": {
+    "repoId": 1509009077,
+    "ownerId": 67957285,
+    "repository": "JVN321/flat-black-theme",
+    "firstSeen": "2026-12-23T17:42:42.821Z"
+  },
   "jxd-ltd.hcl": {
     "repoId": 1487540263,
     "ownerId": 366179971,

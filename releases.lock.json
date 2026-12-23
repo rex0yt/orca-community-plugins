@@ -14627,6 +14627,12 @@
     "repoId": 1491805490,
     "firstSeen": "2026-12-17T18:15:38.917Z"
   },
+  "jvn321.flat-black-theme@1.1.0": {
+    "commit": "4ec4dd00566345fd84e4e021321216a510532009",
+    "contentHash": "cf179f195f4ee1cb6af0b6ba1af5ba70041d66467436e458cec3d310572e55f5",
+    "repoId": 1509009077,
+    "firstSeen": "2026-12-23T17:42:42.821Z"
+  },
   "jxd-ltd.hcl@1.0.0": {
     "commit": "9a8a0d7328d42bcf09a08bc7ff42d149305f664d",
     "contentHash": "d1e3fa339ca9ec1da235b54dc6ceace2f5ddc938d2c3e436a179e5aa698289b1",
@@ -14980,6 +14986,12 @@
     "contentHash": "ca34fb8944499d74b3cea699e8ab64b7c0cea0fcfd86824b01a351ed9c78b1be",
     "repoId": 1505292556,
     "firstSeen": "2026-12-23T08:19:59.869Z"
+  },
+  "khaaleoo.orchard@0.3.0": {
+    "commit": "e295654bf30271fb5711734e2a6fdbce96bec0f3",
+    "contentHash": "ef6c7ca888243842532f6ea2293ade636c5cbf215c5803a1bae25658bb6bffe8",
+    "repoId": 1505292556,
+    "firstSeen": "2026-12-23T17:42:42.821Z"
   },
   "kianxm.luau-syntax@1.0.2": {
     "commit": "de2bdd778acb3925b2e024f8a0465ca429697e0f",
@@ -23944,6 +23956,12 @@
     "contentHash": "79bccf904ce0a1db34f8e7ab9feeddda156f2c72971de95583d17ae0678bfc91",
     "repoId": 1508255335,
     "firstSeen": "2026-12-23T15:42:40.465Z"
+  },
+  "rafarusso.team-panel@1.2.1": {
+    "commit": "d370ff45f27dea724834c027f6f6c05b96b42534",
+    "contentHash": "9b6da8735c5c9eedada08ee1c081dc10f51a7580c2e72d6af8c893f4bca14ffa",
+    "repoId": 1508255335,
+    "firstSeen": "2026-12-23T17:42:42.821Z"
   },
   "rainintowine.songlv-xuanzhi@1.0.0": {
     "commit": "552a65364a2b4043c86cd5b78babea5e91c19702",
