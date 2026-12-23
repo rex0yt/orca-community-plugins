@@ -545,6 +545,12 @@
     "repository": "AncletoCEO/orca-ancleto",
     "firstSeen": "2026-11-30T03:44:21.287Z"
   },
+  "and2loop.frutiger-aero": {
+    "repoId": 1507955030,
+    "ownerId": 342425099,
+    "repository": "and2loop/orca-frutiger-aero",
+    "firstSeen": "2026-12-23T01:42:56.828Z"
+  },
   "and3r817.codegraph": {
     "repoId": 1461559720,
     "ownerId": 29005602,
@@ -1475,6 +1481,12 @@
     "repository": "CherryLover/orca-usage-panel",
     "firstSeen": "2026-12-21T06:10:07.369Z"
   },
+  "chibarie.obsidian-prism-themes": {
+    "repoId": 1507963741,
+    "ownerId": 65458437,
+    "repository": "ChibaRie/obsidian-prism-themes-orca",
+    "firstSeen": "2026-12-23T01:42:56.828Z"
+  },
   "chiduk.project-canvas": {
     "repoId": 1480439235,
     "ownerId": 6385430,
@@ -2350,6 +2362,12 @@
     "ownerId": 624760,
     "repository": "eddiejaoude/orca-plugin-oss-health",
     "firstSeen": "2026-12-03T20:47:57.566Z"
+  },
+  "edisonpplai-hub.devin-usage": {
+    "repoId": 1507956160,
+    "ownerId": 293263477,
+    "repository": "edisonpplai-hub/orca-devin-usage",
+    "firstSeen": "2026-12-23T01:42:56.828Z"
   },
   "ego1star.vercel-dark-theme": {
     "repoId": 1498664823,
@@ -6811,6 +6829,12 @@
     "ownerId": 123102920,
     "repository": "SatangBudsai/orca-git-extension",
     "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "satriachandrayw.dokploy-sandbox": {
+    "repoId": 1507922564,
+    "ownerId": 31718886,
+    "repository": "satriachandrayw/orca-dokploy-sandbox",
+    "firstSeen": "2026-12-23T01:42:56.828Z"
   },
   "savenkosy.buttons": {
     "repoId": 1446708900,
