@@ -7523,6 +7523,12 @@
     "repoId": 1507380549,
     "firstSeen": "2026-12-22T18:10:17.057Z"
   },
+  "dgies1.opensearch@0.1.0": {
+    "commit": "0d9e6ab32b389f279b749bd7f6a6d89bd1a64f5d",
+    "contentHash": "5e874d2bdaee9ebc9a6a3a6f21904a11481b2d2e10473fa960bff4f70a45562f",
+    "repoId": 1508763573,
+    "firstSeen": "2026-12-23T14:42:46.021Z"
+  },
   "diegohonorio.painel-trabalho@0.3.0": {
     "commit": "37904fe3f0c41719f09185ed2f77728b62816903",
     "contentHash": "2b9733e9f8426f9a10403b29a250779fbf04987c709e628217385235c24f240d",
@@ -23867,6 +23873,12 @@
     "repoId": 1508255335,
     "firstSeen": "2026-12-23T14:09:43.331Z"
   },
+  "rafarusso.team-panel@1.1.1": {
+    "commit": "5915874eb8e8d09f539a53b769393f8fc56e31bb",
+    "contentHash": "73e28b6fcd4f46e71c7c02fda5b89d68e10b667ff812a1b91665c67cc2ee4e95",
+    "repoId": 1508255335,
+    "firstSeen": "2026-12-23T14:42:46.021Z"
+  },
   "rainintowine.songlv-xuanzhi@1.0.0": {
     "commit": "552a65364a2b4043c86cd5b78babea5e91c19702",
     "contentHash": "37de41057a7998a337bb3446bdc23e7134cc5f62e476c79bf4a681bd57708e1f",
@@ -32068,6 +32080,12 @@
     "contentHash": "ffda2f574f88a22a8902f9708a4f54cbe456ba90e4509191109d4b535e45fe29",
     "repoId": 1482954506,
     "firstSeen": "2026-12-23T11:42:40.149Z"
+  },
+  "zhucl1006.needs-you-inbox@0.7.1": {
+    "commit": "eba11c1ed9514ffc2863f6f39ab75b156f27a8f0",
+    "contentHash": "f23dcd9722bcddb4d357fd7159f12cb8e450a222e84f23fc3f429740cdb524a5",
+    "repoId": 1482954506,
+    "firstSeen": "2026-12-23T14:42:46.021Z"
   },
   "zifengjiang.workspace-namer@0.1.2": {
     "commit": "17236b68aaadab479027b656403aa23b3813a535",
