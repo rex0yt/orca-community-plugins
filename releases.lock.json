@@ -16385,6 +16385,12 @@
     "repoId": 1483624256,
     "firstSeen": "2026-12-16T00:35:51.034Z"
   },
+  "lilykos.fishbone-design@1.0.0": {
+    "commit": "5eb82416ff8c2aa89d54fe9df0d61f7a628a5073",
+    "contentHash": "9013c70375242ff97d91fc296357df81d7f0271a03c9c440295864cac849df68",
+    "repoId": 1472450433,
+    "firstSeen": "2026-12-23T20:07:17.326Z"
+  },
   "lilykos.fishbone-progress@1.0.7": {
     "commit": "f11a6e013a3c5207afbbfb5750b506ba4851650a",
     "contentHash": "248a61cb945bd52fcc89608786264c2ee3fd8d248bf528a8431e3ba69d86d3cb",
@@ -18328,6 +18334,12 @@
     "contentHash": "edaf57914f554d598c9f9639f0738b047d664fc3c7dad5c4e33331e4b4ae8bb0",
     "repoId": 1486323744,
     "firstSeen": "2026-12-23T16:13:09.775Z"
+  },
+  "matrix7095.owlgate@5.2.7": {
+    "commit": "dacde4b304f474c93bab0bf15dd0b87b183d1484",
+    "contentHash": "f835ac13e3a7d4bfb3551437cb149a715d577e6fb3c0a78add5f809f7ca5d209",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-23T20:07:17.326Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
@@ -20675,6 +20687,12 @@
     "repoId": 1501197963,
     "firstSeen": "2026-12-18T01:42:45.225Z"
   },
+  "mugiwarafx.iam@0.3.4": {
+    "commit": "c72ce03383269d7c31bd55e3f86e71dfc729751e",
+    "contentHash": "6c75b9e30a4b2e9a79acfb3e7b84532592355d0f0aba60958a64b61879e4309e",
+    "repoId": 1501197963,
+    "firstSeen": "2026-12-23T20:07:17.326Z"
+  },
   "mustafakylmz.git-workbench@1.0.0": {
     "commit": "7f961bc612d30c3bdbdb016994fff4ea671db27d",
     "contentHash": "2e7bf6ef805878c0e88fb0ecc8e3e8c0f0451fdcec796d8d5e0e0c738392aca6",
@@ -22961,6 +22979,12 @@
     "repoId": 1442213979,
     "firstSeen": "2026-12-23T19:42:44.747Z"
   },
+  "petercr.entire@0.2.2": {
+    "commit": "1a9b32eac685a70f7ee35b742e250e0c5b195318",
+    "contentHash": "00df1e19fa6ebeb2916125ccdefb4cf8004d6597e8ac165241b77b5116038919",
+    "repoId": 1442213979,
+    "firstSeen": "2026-12-23T20:07:17.326Z"
+  },
   "petercr.holiday-theme@0.1.1": {
     "commit": "4aaca019dd159fe82290d80bd9d7017483b2fb1c",
     "contentHash": "86405362c9f74dbd29e5ecef52c727ef9758560d3516ecfb0e04781c17feb35d",
@@ -24610,6 +24634,12 @@
     "contentHash": "14d990ddec5108802abcebea5050f4847923e4b1ced14a236edec083312cf8ca",
     "repoId": 1508633607,
     "firstSeen": "2026-12-23T19:42:44.747Z"
+  },
+  "robinkit.agy-quota@0.5.5": {
+    "commit": "56ed714034aadd961d1e88943d4e28223ae0f15a",
+    "contentHash": "b319d265f7e475657804acefc589478afc4a14af43f02a86bf2a5e3d1d94c420",
+    "repoId": 1508633607,
+    "firstSeen": "2026-12-23T20:07:17.326Z"
   },
   "robinkit.mihomo-deck@0.1.0": {
     "commit": "d452e1545e3e9ef1db71bab05d46bc923726f0cc",
@@ -27838,6 +27868,12 @@
     "contentHash": "ee9161475206ac330f67fa4b94d90dc9f9b4240d8d83e6bd45e647a7bde6f351",
     "repoId": 1507255362,
     "firstSeen": "2026-12-22T14:42:42.059Z"
+  },
+  "teancom.synthetic-usage@0.1.0": {
+    "commit": "4fcd6cbac66b57293aac8b3d90881d4d6e81496a",
+    "contentHash": "ed0e27f0b960b160f3b2cfaff40323bc5e13391956eadc59caa63e4e0fb522bb",
+    "repoId": 1509149880,
+    "firstSeen": "2026-12-23T20:07:17.326Z"
   },
   "tesser-sh.tesser@0.1.0": {
     "commit": "3af6073fe857e74f0e91db6b854b4539fcfb5ae1",
