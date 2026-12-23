@@ -15719,6 +15719,12 @@
     "repoId": 1496075477,
     "firstSeen": "2026-12-23T03:17:08.725Z"
   },
+  "leekh4232.hossam-orcaboard@0.9.42": {
+    "commit": "e7e022624220514ce133e31d5e9e9df8bbbcc52a",
+    "contentHash": "dafa8152caf5a5448ddfeab212da09d348dba336267bccc7af63402acc99db59",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-23T14:09:43.331Z"
+  },
   "leekh4232.hossam-orcaboard@0.9.5": {
     "commit": "4734f3488283b6b2c68ab78abc3a596f857ea762",
     "contentHash": "0947148661a6c1b5cf58ebb0b03924480a6246ef0a4680c9881d2fc24ae9ab60",
@@ -17590,6 +17596,12 @@
     "contentHash": "3bbf8caceccb14a01c27c637e5a0d5fdfa5cf2e8fd285a8caf34d23e2698ca51",
     "repoId": 1477402530,
     "firstSeen": "2026-12-23T09:42:53.815Z"
+  },
+  "maolouis.doubao-acp@0.4.6": {
+    "commit": "fcc85352f0b949efcb5d543b75bc24142782fd9a",
+    "contentHash": "4fbe2b610563b1ba3c82f62ba639a3d03fd73c2c49a33bdd45b69f177bccda48",
+    "repoId": 1477402530,
+    "firstSeen": "2026-12-23T14:09:43.331Z"
   },
   "marcelofrau.confluence@0.1.0": {
     "commit": "2b2afd2c8d51c5f0fc576fe3772eacd2b320b342",
@@ -23831,6 +23843,12 @@
     "repoId": 1508255335,
     "firstSeen": "2026-12-23T07:16:54.931Z"
   },
+  "rafarusso.team-panel@1.1.0": {
+    "commit": "f81837606a37af62e093813480cb272ae52691d1",
+    "contentHash": "5e0abc1e375b80fc47034a3c01a1b0a059c13a188818db2f01a5f98d06a01191",
+    "repoId": 1508255335,
+    "firstSeen": "2026-12-23T14:09:43.331Z"
+  },
   "rainintowine.songlv-xuanzhi@1.0.0": {
     "commit": "552a65364a2b4043c86cd5b78babea5e91c19702",
     "contentHash": "37de41057a7998a337bb3446bdc23e7134cc5f62e476c79bf4a681bd57708e1f",
@@ -24742,6 +24760,12 @@
     "contentHash": "d6d5f84b5789a4e53c5ca52b338c195272779ac16076c163a3beae5d642286dc",
     "repoId": 1475605572,
     "firstSeen": "2026-12-15T13:44:48.173Z"
+  },
+  "rsedano.spotify-cd@2.5.0": {
+    "commit": "2af81ae60be8e505d183c4de3caee0f602136df8",
+    "contentHash": "cd94e32462b372f194157384ff3417482b42f1bff7d3f03377e8af384c675416",
+    "repoId": 1475605572,
+    "firstSeen": "2026-12-23T14:09:43.331Z"
   },
   "ruchkung.textile@0.1.0": {
     "commit": "5e6607beafdb99f6859669276c7c2224ae1d2f71",
@@ -32062,6 +32086,12 @@
     "contentHash": "c983f9e2903272b7146300906243efbf47ecf5ba7c83a88e68394702e9a5c277",
     "repoId": 1452608039,
     "firstSeen": "2026-12-22T17:14:09.433Z"
+  },
+  "ziptie-soft.local-decider@1.4.1": {
+    "commit": "75acc89c39b43c56cdccadf4f5aa7f1709390935",
+    "contentHash": "5725b88562bf9b1ce4015153f6050c487ab20294d46d707644732168d90c1bce",
+    "repoId": 1452608039,
+    "firstSeen": "2026-12-23T14:09:43.331Z"
   },
   "zjarlin.agent-wrap-up@0.1.0": {
     "commit": "2e0dd79e58dc83909e6031d5d77c2c9e28e6e364",
