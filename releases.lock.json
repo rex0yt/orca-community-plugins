@@ -28451,6 +28451,12 @@
     "repoId": 1507816135,
     "firstSeen": "2026-12-23T10:09:31.960Z"
   },
+  "thuongtin.seatkeeper@0.5.1": {
+    "commit": "9b719f057f9b5ed92bdb2368016be1315de28fc1",
+    "contentHash": "6dfcd8e495eb26de586dd6673c6e5a580e80991adf01d02cbb4d3f96683e8056",
+    "repoId": 1507816135,
+    "firstSeen": "2026-12-23T23:16:19.657Z"
+  },
   "thurue.chat-scheduler@0.1.0": {
     "commit": "dbe159b9216210bfb2638c577946c9c22a8f9220",
     "contentHash": "1beefd838b7962a0dc91b7247173076f61e0f4cfef2db3e61599fa0f898283c2",
