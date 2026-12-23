@@ -8957,6 +8957,12 @@
     "repoId": 1497977916,
     "firstSeen": "2026-12-22T03:42:30.499Z"
   },
+  "elourenco.legion@1.0.13": {
+    "commit": "0a8a5ba85ce2a45a94b3aa520d36253d01a86c18",
+    "contentHash": "fd1ba179dbabb2d06ca30d38ef01fc01413d78470bcc865203f8bebb54c61e8f",
+    "repoId": 1497977916,
+    "firstSeen": "2026-12-23T21:42:37.916Z"
+  },
   "elourenco.legion@1.0.3": {
     "commit": "b7834c263e5902844727afd1c5fb31570ba6f9f1",
     "contentHash": "5e48a2f5e6c1c0865dc0333ae0c5f9dee60fb71c88c888ad98eaf12f725c564a",
@@ -25246,6 +25252,12 @@
     "contentHash": "eed798bb861a3348b1c3175eef1ea186721e192a9754b90ed8e35d5529570b52",
     "repoId": 1462365548,
     "firstSeen": "2026-12-22T18:43:00.375Z"
+  },
+  "santii90.artifact-viewer@0.2.0": {
+    "commit": "1f685a259ae521cd885d59514eae354995cb78b2",
+    "contentHash": "6ab21dfc547a1ed2ddc6ae5f66b6c479fcef3c5ec390ac8d1b2647bed98b1a69",
+    "repoId": 1462365548,
+    "firstSeen": "2026-12-23T21:42:37.916Z"
   },
   "sartorijr92.mission-control@0.2.0": {
     "commit": "7c70fae67fd49cbe80c8449506b93bb3bf38acfb",
