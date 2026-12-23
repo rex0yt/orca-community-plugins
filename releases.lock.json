@@ -563,6 +563,12 @@
     "repoId": 1473773585,
     "firstSeen": "2026-12-22T21:42:54.086Z"
   },
+  "ablause.bot-inbox@0.3.0": {
+    "commit": "934eb3ae45c19469b3097fb00cd45daab9d2f8be",
+    "contentHash": "01274e41d039d2961956b1b70266fd7a8841a2387f801c04811a0c7678e2a78e",
+    "repoId": 1473773585,
+    "firstSeen": "2026-12-23T02:19:26.324Z"
+  },
   "ablause.github-pull-requests@0.1.0": {
     "commit": "7937ed74269dcb09f053a31c91118ca9eda5cb0a",
     "contentHash": "7e6c1313cbefed1a9b133c44cb106dd83caab2b7c5de9dfbc591573333b1a257",
@@ -23686,6 +23692,12 @@
     "contentHash": "7cf81055065cfaae0939f8fa7ca157697cf7ac621944f996c441405d595d02ca",
     "repoId": 1500223674,
     "firstSeen": "2026-12-23T00:32:52.224Z"
+  },
+  "riondev.agentduck@0.0.19": {
+    "commit": "21853eed8a04a3d578f5f2b15ac3bdf243c254b5",
+    "contentHash": "f1a99eea076d40a3c87f9dc5c1145a1c30a495a72b6248e2a27fedfa0e49b377",
+    "repoId": 1500223674,
+    "firstSeen": "2026-12-23T02:19:26.324Z"
   },
   "riondev.agentduck@0.0.9": {
     "commit": "45a0b5a3bca0d978b3274e996a4f4bd559eccdb8",
