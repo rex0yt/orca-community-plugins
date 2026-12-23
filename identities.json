@@ -2756,6 +2756,12 @@
     "repository": "fang2hou/orca-gruvbox-material-theme",
     "firstSeen": "2026-11-24T15:17:26.118Z"
   },
+  "fangsinan.feedback-inbox": {
+    "repoId": 1508521411,
+    "ownerId": 19908240,
+    "repository": "fangsinan/feedback-inbox",
+    "firstSeen": "2026-12-23T11:09:44.624Z"
+  },
   "fantding.wecom-bot-bridge": {
     "repoId": 1487809602,
     "ownerId": 21337200,
@@ -3409,6 +3415,12 @@
     "ownerId": 19601123,
     "repository": "harlan1012/milestone-timeline",
     "firstSeen": "2026-12-18T03:09:08.280Z"
+  },
+  "harrisiirak.workspace-metrics": {
+    "repoId": 1508420335,
+    "ownerId": 185315,
+    "repository": "harrisiirak/orca-metrics-plugin",
+    "firstSeen": "2026-12-23T11:09:44.624Z"
   },
   "harsh97.agent-awake-display-off": {
     "repoId": 1459206358,
