@@ -22721,6 +22721,12 @@
     "repoId": 1502433189,
     "firstSeen": "2026-12-21T13:18:24.987Z"
   },
+  "owenleee.context-viewer@0.2.0": {
+    "commit": "14711762cb2c8ed5b3976b1c6918c3f957d5a863",
+    "contentHash": "72175e91862c901a28a2f11d7bad6fe3538c0c601634a3d34b55703a440c385a",
+    "repoId": 1509374276,
+    "firstSeen": "2026-12-23T23:42:50.703Z"
+  },
   "oya-browser.oya-browser@0.1.0": {
     "commit": "a204ed82f647d76323507044f70fe186e6688479",
     "contentHash": "cfb54108ebbd7a1bfd0fb0848c4863ceae13793f2f26326b589447399d1de7df",
@@ -23056,6 +23062,12 @@
     "contentHash": "00df1e19fa6ebeb2916125ccdefb4cf8004d6597e8ac165241b77b5116038919",
     "repoId": 1442213979,
     "firstSeen": "2026-12-23T20:07:17.326Z"
+  },
+  "petercr.entire@0.2.3": {
+    "commit": "47411ee4da2a1a167c666739d856b589454317bc",
+    "contentHash": "ce6d6dabba6721ba4d7022586c2456ebff8dd04a8da2899637be0328bbe934be",
+    "repoId": 1442213979,
+    "firstSeen": "2026-12-23T23:42:50.703Z"
   },
   "petercr.holiday-theme@0.1.1": {
     "commit": "4aaca019dd159fe82290d80bd9d7017483b2fb1c",
