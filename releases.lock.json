@@ -1445,6 +1445,12 @@
     "repoId": 1485561609,
     "firstSeen": "2026-12-23T10:42:40.879Z"
   },
+  "akitokunnn.crew-board@0.4.6": {
+    "commit": "ae8a8d74f7cbb2777576649f275f106403461658",
+    "contentHash": "5ab3a60e88612741c64486f916c282fde4b0b34946321a1357cb7c3da2acc503",
+    "repoId": 1485561609,
+    "firstSeen": "2026-12-23T11:42:40.149Z"
+  },
   "alanguo.zed-one-theme-orca@0.1.3": {
     "commit": "ce82a0c88ba292cf0c497707b39ffbb765401dc2",
     "contentHash": "abfd0632ab91104f8dcec5fd2729071381cbfe571f6d1229515c7404a49475c3",
@@ -11650,6 +11656,12 @@
     "contentHash": "89f33a77fcc8616ab8e4293df03821542be9d514d8c209523c958541616a671e",
     "repoId": 1508420335,
     "firstSeen": "2026-12-23T11:17:45.009Z"
+  },
+  "harrisiirak.workspace-metrics@0.4.2": {
+    "commit": "b825332bc90ecfd593c61592bfbe44653689fd77",
+    "contentHash": "197155162061987676945e8c472168cb29c1015ac90f882d49e95d48d23393dc",
+    "repoId": 1508420335,
+    "firstSeen": "2026-12-23T11:42:40.149Z"
   },
   "harsh97.agent-awake-display-off@1.1.0": {
     "commit": "40ff8d4cb869bbc1a60128144898f5ce9823c59c",
@@ -27803,6 +27815,12 @@
     "repoId": 1505390489,
     "firstSeen": "2026-12-21T11:15:17.180Z"
   },
+  "thegram-one.thegram@5.19.3": {
+    "commit": "0ed42f035bd0246ed67ecf5a756ee6991319227e",
+    "contentHash": "ecde56da7b38fb2a7be24dddf1c1814786879cc5026898c834b0486c32b0c169",
+    "repoId": 1505390489,
+    "firstSeen": "2026-12-23T11:42:40.149Z"
+  },
   "themountaintree.agy-codex-powertools@0.1.0": {
     "commit": "0772e9c04c9ea1402c84e88bf78cf1d56967898c",
     "contentHash": "f0367c504cde09e57e64aef9d108eec242e76186d2d376c42825449f479982b7",
@@ -31840,6 +31858,12 @@
     "contentHash": "2f6a56c4a66a0b71e3d2eb6aebe2f8a926033e10ef14337a815aa4ffd0b72466",
     "repoId": 1482954506,
     "firstSeen": "2026-12-23T09:16:46.418Z"
+  },
+  "zhucl1006.needs-you-inbox@0.7.0": {
+    "commit": "794d60d728fce8636ce20c29a85d3ff5491c3ff0",
+    "contentHash": "ffda2f574f88a22a8902f9708a4f54cbe456ba90e4509191109d4b535e45fe29",
+    "repoId": 1482954506,
+    "firstSeen": "2026-12-23T11:42:40.149Z"
   },
   "zifengjiang.workspace-namer@0.1.2": {
     "commit": "17236b68aaadab479027b656403aa23b3813a535",
