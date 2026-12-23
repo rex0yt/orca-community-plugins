@@ -6932,6 +6932,12 @@
     "repository": "schowave/orca-asciidoc-diagrams",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "sciencemj.task-docs": {
+    "repoId": 1508095536,
+    "ownerId": 37952084,
+    "repository": "sciencemj/orca-task-docs",
+    "firstSeen": "2026-12-23T10:09:31.960Z"
+  },
   "scroobius-pip.fudge": {
     "repoId": 1312892569,
     "ownerId": 11554364,
@@ -8605,6 +8611,12 @@
     "ownerId": 144904149,
     "repository": "XueZhengyu2005/orca-cot-zh",
     "firstSeen": "2026-12-07T18:57:31.041Z"
+  },
+  "xuny-2718.document-review": {
+    "repoId": 1508454499,
+    "ownerId": 182128489,
+    "repository": "xuny-2718/orca-document-review",
+    "firstSeen": "2026-12-23T10:09:31.960Z"
   },
   "yakwu.feishu-bots": {
     "repoId": 1488134976,
