@@ -13463,6 +13463,12 @@
     "repoId": 1498241137,
     "firstSeen": "2026-12-22T18:10:17.057Z"
   },
+  "itamar-avitan.lumen-tex@1.2.5": {
+    "commit": "0a35fc28083e2fcca53bf490e5514d4e9d05860b",
+    "contentHash": "c9ae2a293480512d9801b9e8ca6b811779f7bed8d8d8683c16f4cd4c9412f53c",
+    "repoId": 1498241137,
+    "firstSeen": "2026-12-23T12:39:31.946Z"
+  },
   "iteradahq.iterada@0.1.0": {
     "commit": "c5226f39ee1f148435650e8b37c5be8ee22497d0",
     "contentHash": "3c789a16b579f624d02cb403739f8da038f788226af2eef3cd5d9aee17ae3efc",
@@ -30940,6 +30946,12 @@
     "contentHash": "816d6c37dbcace20e676e8ebfae34faff4a17616c173312809446995dad87a1e",
     "repoId": 1503006834,
     "firstSeen": "2026-12-19T08:07:41.121Z"
+  },
+  "ybwelysia.zotero@1.0.0": {
+    "commit": "435488685a4c6392f5eed6db8ecb4c878a26ad52",
+    "contentHash": "564cea423ed1d741020aa4e192646675bd776fde81bdd6c4d3a7d4af6554349b",
+    "repoId": 1506876165,
+    "firstSeen": "2026-12-23T12:39:31.946Z"
   },
   "yekz.agent-tree@1.0.1": {
     "commit": "4fe133aad5596c6d8e9182b4aab3df58d016f7dd",
