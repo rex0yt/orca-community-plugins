@@ -22589,6 +22589,12 @@
     "repoId": 1505086990,
     "firstSeen": "2026-12-22T03:17:22.665Z"
   },
+  "otherwow.bot-attendance@1.5.0": {
+    "commit": "970eb999af8755e4d232d241501cea6786b961d8",
+    "contentHash": "dd27552a46465b85ddb95a5b9d8b1d9818ff33f12178c4084d0fe4fcf64cec31",
+    "repoId": 1505086990,
+    "firstSeen": "2026-12-23T19:18:57.524Z"
+  },
   "othmanadi.md-audio-speech@1.1.0": {
     "commit": "3bac66e9b8248b20786edea7386352136a06215b",
     "contentHash": "d6840ef3b3cc41aca36c0658748131f6f44647676e7871eba49e865a8ce3d03d",
@@ -29236,6 +29242,12 @@
     "contentHash": "2d363f9f92d1e538aa90ab37a1eb14b3e40cc5f35e40438d7009056acb2cc4a5",
     "repoId": 1443550013,
     "firstSeen": "2026-12-23T18:18:27.190Z"
+  },
+  "victorstochero.agent-pool@1.0.23": {
+    "commit": "ca3aa511db8fe8905b441958e0e3f190e6837261",
+    "contentHash": "f11ffef6474693ec9cf5533b82e8c47f2dcd34303e16f26c558666e44eb023ab",
+    "repoId": 1443550013,
+    "firstSeen": "2026-12-23T19:18:57.524Z"
   },
   "vidosen.unity-tools@0.1.0": {
     "commit": "84ce35319740336e42c876fd2fe783e71e02ef51",
