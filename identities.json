@@ -4418,6 +4418,12 @@
     "repository": "Jozoko/orca-plugin-agy",
     "firstSeen": "2026-11-27T23:15:19.804Z"
   },
+  "jrbaggins.orc-model-fingerprint": {
+    "repoId": 1508905892,
+    "ownerId": 45261448,
+    "repository": "JRBaggins/orc-model-fingerprint",
+    "firstSeen": "2026-12-23T17:09:48.251Z"
+  },
   "jrbaggins.orc-session-dashboard": {
     "repoId": 1504009899,
     "ownerId": 45261448,
@@ -8821,6 +8827,12 @@
     "ownerId": 8830451,
     "repository": "yoshhiide/orca-plugin-session-board",
     "firstSeen": "2026-11-27T00:54:03.791Z"
+  },
+  "youxufkhan.agency-bots": {
+    "repoId": 1508446952,
+    "ownerId": 32437099,
+    "repository": "youxufkhan/orca-agency-bots",
+    "firstSeen": "2026-12-23T17:09:48.251Z"
   },
   "ysydhc.multi-repo-diff": {
     "repoId": 1505442674,

@@ -14417,6 +14417,12 @@
     "repoId": 1474899615,
     "firstSeen": "2026-11-27T23:15:19.804Z"
   },
+  "jrbaggins.orc-model-fingerprint@0.2.1": {
+    "commit": "11172758db64e62330eb0af968b8780b67290c23",
+    "contentHash": "32d2b50be9a6d3f8aa1423082a77589044a80ea89d2e8b958f75c210c5521751",
+    "repoId": 1508905892,
+    "firstSeen": "2026-12-23T17:09:48.251Z"
+  },
   "jrbaggins.orc-session-dashboard@0.1.0": {
     "commit": "488313c5850a1ffb1bbf8140c740291c41be3cfc",
     "contentHash": "d01dc7c147bbede9bd59449b60ea2732f85322b03d2f8805c03efa32abb58337",
@@ -26825,6 +26831,12 @@
     "repoId": 1502387225,
     "firstSeen": "2026-12-20T06:08:59.025Z"
   },
+  "sotamachine.roundtable@0.1.9": {
+    "commit": "8454314212e77add59f173f67f2b8a0a2cf8cbe8",
+    "contentHash": "83b6de3026f01a265d663b1954bf38e6c5ec99d2eeef7995ec7e5ec5d74f45c7",
+    "repoId": 1502387225,
+    "firstSeen": "2026-12-23T17:09:48.251Z"
+  },
   "sotoru.designmd@0.1.0": {
     "commit": "fe2533b38e0dfeaea6fc2e3d6a9255bf7a3b10a4",
     "contentHash": "4a7d7316b9bceeeabc0f2d5ed248a6db1fa2f1fd279846fe60e30cbfb224decf",
@@ -30773,6 +30785,12 @@
     "repoId": 1499615835,
     "firstSeen": "2026-12-23T16:26:39.007Z"
   },
+  "x7peeps.bot-world-cn@1.7.16": {
+    "commit": "884c907fd519cba9be645faa78eb9a0733f7cbd9",
+    "contentHash": "ea14b7802db9e5686d2dbee017d38a786c40cf7aeb69a2cc8c73da6a82e4e7a4",
+    "repoId": 1499615835,
+    "firstSeen": "2026-12-23T17:09:48.251Z"
+  },
   "x7peeps.bot-world-cn@1.7.2": {
     "commit": "6b2732c7e37a73032035996ea2aa36a33413ee98",
     "contentHash": "036d8a46574b1d09dd1b2379bb4fd7ac0df824f7671a0e2146a2d540138f2263",
@@ -31756,6 +31774,12 @@
     "contentHash": "e624ed34bc4d227395ab651d57cf7fa31ce73437b063d6a4a51e505c0378488c",
     "repoId": 1473811939,
     "firstSeen": "2026-11-27T02:42:49.049Z"
+  },
+  "youxufkhan.agency-bots@0.1.0": {
+    "commit": "86488585cfff5860087d6bc044f3b5bed607c336",
+    "contentHash": "0731eb9eff84df18150f43d7cc50ec7594164dbbe928166821002c9463567fee",
+    "repoId": 1508446952,
+    "firstSeen": "2026-12-23T17:09:48.251Z"
   },
   "ysydhc.multi-repo-diff@0.1.0": {
     "commit": "46d216726012e140027568f34078af305bfd227f",
