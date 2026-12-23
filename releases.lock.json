@@ -24545,6 +24545,12 @@
     "repoId": 1508633607,
     "firstSeen": "2026-12-23T16:42:17.897Z"
   },
+  "robinkit.agy-quota@0.5.1": {
+    "commit": "d967ef9463ee5c75ca6611f81ac27190566a3dd0",
+    "contentHash": "d7d2e4e70a8171bba3f16eb0795677f23cdb50363cb573f59fd7d06211fb89ee",
+    "repoId": 1508633607,
+    "firstSeen": "2026-12-23T18:18:27.190Z"
+  },
   "robinkit.mihomo-deck@0.1.0": {
     "commit": "d452e1545e3e9ef1db71bab05d46bc923726f0cc",
     "contentHash": "6604d7d6ba4a8214bc7d4259e87001545b7ea5e78e7b70b8bf389e31a39e804e",
@@ -29195,6 +29201,12 @@
     "repoId": 1443550013,
     "firstSeen": "2026-12-17T16:42:56.010Z"
   },
+  "victorstochero.agent-pool@1.0.22": {
+    "commit": "66c5f8cdc708e964edeff428515c76f0667fadb2",
+    "contentHash": "2d363f9f92d1e538aa90ab37a1eb14b3e40cc5f35e40438d7009056acb2cc4a5",
+    "repoId": 1443550013,
+    "firstSeen": "2026-12-23T18:18:27.190Z"
+  },
   "vidosen.unity-tools@0.1.0": {
     "commit": "84ce35319740336e42c876fd2fe783e71e02ef51",
     "contentHash": "e9285c1c8b542f21cdab36b0dff4a7af2cf7b132909898205425473f68b13830",
@@ -31534,6 +31546,12 @@
     "contentHash": "43f685b5a0583804d5224195215a4063b5c5ec3760ceefab89db6cd4835815cd",
     "repoId": 1492585629,
     "firstSeen": "2026-12-11T15:20:10.248Z"
+  },
+  "yohaneowo.grill-me-orca-sync@0.1.1": {
+    "commit": "5eed717185cf9c1ec8966b544284381e70c36209",
+    "contentHash": "63d1c26554f9e400ddfd1d77391f983191ae9b82b9565a13cf0f02aaf79f4c73",
+    "repoId": 1492585629,
+    "firstSeen": "2026-12-23T18:18:27.190Z"
   },
   "yohaneowo.pstack-orca-sync@0.1.0": {
     "commit": "c80a8f8d095c10b2f46782f37a70687b1567aed9",
