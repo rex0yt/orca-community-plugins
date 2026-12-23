@@ -2942,6 +2942,12 @@
     "repository": "fmcardoso/orca-pomodoro",
     "firstSeen": "2026-11-27T15:16:32.055Z"
   },
+  "fonchaves.prompt-coach": {
+    "repoId": 1508403210,
+    "ownerId": 7376414,
+    "repository": "fonchaves/orca-prompt-coach",
+    "firstSeen": "2026-12-23T10:22:41.069Z"
+  },
   "francisvega.claude-cache-panel": {
     "repoId": 1469988304,
     "ownerId": 906119,
@@ -4669,6 +4675,12 @@
     "ownerId": 24884175,
     "repository": "kolebayev/orca-md-layout",
     "firstSeen": "2026-10-31T00:27:00.334Z"
+  },
+  "krautdawg.vergabemeister": {
+    "repoId": 1444752803,
+    "ownerId": 55399177,
+    "repository": "krautdawg/vergabemeister-plugin",
+    "firstSeen": "2026-12-23T10:22:41.069Z"
   },
   "kslive.claude-limits": {
     "repoId": 1495363346,

@@ -1301,6 +1301,12 @@
     "repoId": 1485914768,
     "firstSeen": "2026-12-18T06:45:15.411Z"
   },
+  "aiurartanis.texzi-origami-orca@1.3.0": {
+    "commit": "e582de75dc06d21b6887b276ad6354151230d70e",
+    "contentHash": "48415f420c8baa5843cea1c0a295440097d4433894064319edc1e23db5a75580",
+    "repoId": 1485914768,
+    "firstSeen": "2026-12-23T10:22:41.069Z"
+  },
   "akaganeite.pdf-annotator@0.1.0": {
     "commit": "8ac999e531c677dd72b1bb3b7ff58617b11ab81e",
     "contentHash": "d0255fccd765ff94890689c19443d956d78f91049ef17e207816eac8e1117248",
@@ -2254,6 +2260,12 @@
     "contentHash": "d8d13ed625cf20fb3108de83926b51eef1059fafba353a6a74a8372ffb4fad2f",
     "repoId": 1488179846,
     "firstSeen": "2026-12-15T03:47:38.883Z"
+  },
+  "apple-ouyang.git-atlas@1.2.3": {
+    "commit": "58309a86a2ecaed6b63f12d4fa944bb3f19ac8ad",
+    "contentHash": "d42c8e4c8da2af2add6a656835431874a61a0118635da9f2acedfc75f8f5b1e3",
+    "repoId": 1488179846,
+    "firstSeen": "2026-12-23T10:22:41.069Z"
   },
   "apple-ouyang.live-usage@1.0.0": {
     "commit": "06bed07f49d910ac2a49e7f957231bce42a5cc4f",
@@ -10193,6 +10205,12 @@
     "repoId": 1474563564,
     "firstSeen": "2026-11-27T15:16:32.055Z"
   },
+  "fonchaves.prompt-coach@0.1.0": {
+    "commit": "ebd1cd628ba71a17d5dd07e25aa418618e9293a1",
+    "contentHash": "3890ec74bb5eaea108d6092c8ae0b541694ca9cf6b0079979f5505e326e36d68",
+    "repoId": 1508403210,
+    "firstSeen": "2026-12-23T10:22:41.069Z"
+  },
   "francisvega.claude-cache-panel@0.3.0": {
     "commit": "bb7cc3bb2e4b203f93ea877db8b25adc995af8ff",
     "contentHash": "3da5126e46fdd7b04cd88e282a64292b3bca202393f0b9484232ab4f32c068aa",
@@ -14944,6 +14962,12 @@
     "contentHash": "42176307b209ff525018068803bc6a55f2c71b8792ceb0b20cd770deb396b7fe",
     "repoId": 1440333829,
     "firstSeen": "2026-10-31T00:27:00.334Z"
+  },
+  "krautdawg.vergabemeister@1.0.0": {
+    "commit": "844886ba47900ebaf9fd3e74a1bc03def1c72938",
+    "contentHash": "4c842a8633ad5e3276563aba8e4dae23164f5d921f7d70526e89bf1f58018e22",
+    "repoId": 1444752803,
+    "firstSeen": "2026-12-23T10:22:41.069Z"
   },
   "kslive.claude-limits@1.1.0": {
     "commit": "e0089befef54c7720a6ab9c3e3a24eaec2f2703b",
@@ -26248,6 +26272,12 @@
     "contentHash": "e1cc628af673baa029ecffe6cc723dfadf4e3c4d0810f0ed634d2d6e0c9be358",
     "repoId": 1501755178,
     "firstSeen": "2026-12-23T09:42:53.815Z"
+  },
+  "snowloong.wecom-bridge@0.17.5": {
+    "commit": "e5ac1d80d63c04fd918f8a4435701d429c7b7b97",
+    "contentHash": "f8afe13b9657eb28af1c5c87efd4c7dffe3fd790ecd828d5076651ba5d6b9074",
+    "repoId": 1501755178,
+    "firstSeen": "2026-12-23T10:22:41.069Z"
   },
   "sofiacnm.inside-the-black-box@0.3.1": {
     "commit": "815b2bb6e5746431109bb298f16dd44c4751b9ae",
