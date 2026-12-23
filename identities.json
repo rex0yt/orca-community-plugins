@@ -1229,6 +1229,12 @@
     "repository": "brodesigns/orca-woodpecker-status",
     "firstSeen": "2026-11-08T17:11:16.481Z"
   },
+  "brorlandi.ai-pace": {
+    "repoId": 1508161042,
+    "ownerId": 1594658,
+    "repository": "BrOrlandi/orca-ai-pace",
+    "firstSeen": "2026-12-23T05:23:59.146Z"
+  },
   "brucecheung666.agent-trajectory": {
     "repoId": 1503572171,
     "ownerId": 13195648,

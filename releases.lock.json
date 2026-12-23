@@ -4115,6 +4115,12 @@
     "repoId": 1450467772,
     "firstSeen": "2026-11-18T15:14:57.661Z"
   },
+  "brorlandi.ai-pace@0.1.0": {
+    "commit": "a971b1b09b4dc4c3a8411a9a9f1d6d462be7775a",
+    "contentHash": "d398844d5f8a5f1d1b935c982002519ca31b9c2f7fcd8c1417de4d88bc006d0c",
+    "repoId": 1508161042,
+    "firstSeen": "2026-12-23T05:23:59.146Z"
+  },
   "brucecheung666.agent-trajectory@0.2.0": {
     "commit": "761258a4c403fb196934a49065068502b4ed8d17",
     "contentHash": "a46e8ca131499f67b03ab59d821644fb80359d22f3fd38ef4b2f37c1a640d3e4",
