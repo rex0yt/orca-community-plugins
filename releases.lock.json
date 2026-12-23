@@ -1403,6 +1403,12 @@
     "repoId": 1485561609,
     "firstSeen": "2026-12-22T16:42:57.787Z"
   },
+  "akitokunnn.crew-board@0.4.3": {
+    "commit": "f93433616d1475c434814e001218794d1f796839",
+    "contentHash": "934b7cb052622530a901e38c783ba487319a408d33ba93a90bc33eb3da97d218",
+    "repoId": 1485561609,
+    "firstSeen": "2026-12-23T03:17:08.725Z"
+  },
   "alanguo.zed-one-theme-orca@0.1.3": {
     "commit": "ce82a0c88ba292cf0c497707b39ffbb765401dc2",
     "contentHash": "abfd0632ab91104f8dcec5fd2729071381cbfe571f6d1229515c7404a49475c3",
@@ -4768,6 +4774,12 @@
     "contentHash": "e20762715a1648f5a877c73f5864a03d9329c744cfa1aafb3a12f8869b65e4d2",
     "repoId": 1496493708,
     "firstSeen": "2026-12-23T01:16:28.858Z"
+  },
+  "cemvegas.pencere@1.3.4": {
+    "commit": "e6e17f10d7917253826548b7b348a6e58803ae64",
+    "contentHash": "245b0ec0948dd932fb9cff625bebb04ac745b619bb18fe09d325a20aa7bd8194",
+    "repoId": 1496493708,
+    "firstSeen": "2026-12-23T03:17:08.725Z"
   },
   "cfmleditor.cfml@0.1.1": {
     "commit": "e2b53932eaca45fc3447cb53512d6363652a2b7e",
@@ -15275,6 +15287,12 @@
     "repoId": 1496075477,
     "firstSeen": "2026-12-23T02:08:25.058Z"
   },
+  "leekh4232.hossam-orcaboard@0.9.41": {
+    "commit": "4ff5b874bd7c85a05925ffd14689fcb5b823855b",
+    "contentHash": "6ff7395b046df7f12bee52123f6384e92695c3bd0afaa8546890990b3e71c232",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-23T03:17:08.725Z"
+  },
   "leekh4232.hossam-orcaboard@0.9.5": {
     "commit": "4734f3488283b6b2c68ab78abc3a596f857ea762",
     "contentHash": "0947148661a6c1b5cf58ebb0b03924480a6246ef0a4680c9881d2fc24ae9ab60",
@@ -18893,6 +18911,12 @@
     "repoId": 1501476737,
     "firstSeen": "2026-12-22T17:14:09.433Z"
   },
+  "ming-log.codebuddy-credits@0.4.1": {
+    "commit": "5e21d380770b08b43d27260adecbf3e06c398754",
+    "contentHash": "96fc7b8399350afca35ee7b459b3e992aa34bf040cce476fc6af335879faefa0",
+    "repoId": 1501476737,
+    "firstSeen": "2026-12-23T03:17:08.725Z"
+  },
   "mingi6292.emulator-panel@0.3.0": {
     "commit": "7038e0928f1336977fa1189aa3b6be8870a29bd9",
     "contentHash": "0eea9215b70f9c26eb2f24b23eb97d1361bdc989694f677f5c2bc57a6caa0f1b",
@@ -21256,6 +21280,12 @@
     "contentHash": "c9cce369c6eeac419e63b87afb2e9bdd1a64338511cff82a41a8238b1d827a14",
     "repoId": 1504576533,
     "firstSeen": "2026-12-23T00:50:34.581Z"
+  },
+  "octavioserpe.pr-review@0.6.3": {
+    "commit": "215e3eca49f1ece38b31cb440930a9afe00b1377",
+    "contentHash": "39d3e1f9b4a8dba603799f1ac5c7b155bf57d517bf358af19abac244aa4e5f16",
+    "repoId": 1504576533,
+    "firstSeen": "2026-12-23T03:17:08.725Z"
   },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
@@ -23710,6 +23740,12 @@
     "contentHash": "f1a99eea076d40a3c87f9dc5c1145a1c30a495a72b6248e2a27fedfa0e49b377",
     "repoId": 1500223674,
     "firstSeen": "2026-12-23T02:19:26.324Z"
+  },
+  "riondev.agentduck@0.0.21": {
+    "commit": "7d0559140c1a2c238eafaf61ff1bca037f8ff9bf",
+    "contentHash": "c311f86a503d2a2aced223c6f75c548ae018eb5311b78d9b5fbc948d7e4c4a09",
+    "repoId": 1500223674,
+    "firstSeen": "2026-12-23T03:17:08.725Z"
   },
   "riondev.agentduck@0.0.9": {
     "commit": "45a0b5a3bca0d978b3274e996a4f4bd559eccdb8",
@@ -28637,6 +28673,12 @@
     "repoId": 1506776388,
     "firstSeen": "2026-12-23T02:08:25.058Z"
   },
+  "wangsiyuan0215.multi-repo-git@1.3.0": {
+    "commit": "6890fb292f1c417bbdb22d9a402f19bc51f363d5",
+    "contentHash": "97d9faaa6f20cdb1698a769b2b9ddc5a0d98368d9c3b8def79f9a3ce817c7054",
+    "repoId": 1506776388,
+    "firstSeen": "2026-12-23T03:17:08.725Z"
+  },
   "wds980312.dingtalk-personal-copilot@0.1.0": {
     "commit": "1f032f975b38c6da42b8ee00112259e55436f493",
     "contentHash": "a7074155b86d9c9c82bb289fba49c5b96056f6fa6c15407cb011e6d65e6b70f2",
@@ -29758,6 +29800,12 @@
     "contentHash": "a42d1c21301723219f4f5343c32a989b4f485fe598c8f86af195316c7862c019",
     "repoId": 1499615835,
     "firstSeen": "2026-12-23T02:08:25.058Z"
+  },
+  "x7peeps.bot-world-cn@1.6.9": {
+    "commit": "9718d9e68b8304dea90048b42e834397cb0746cf",
+    "contentHash": "7a19d8dc7a52dc79d47bed155bed1d2c15cba7a3dacc456e78c5d243908584df",
+    "repoId": 1499615835,
+    "firstSeen": "2026-12-23T03:17:08.725Z"
   },
   "xbsheng.agentvault@0.1.1": {
     "commit": "bff24237e719f77be08ae613876b2c058a69f0ee",
