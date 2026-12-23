@@ -13565,6 +13565,12 @@
     "repoId": 1498241137,
     "firstSeen": "2026-12-23T13:42:45.452Z"
   },
+  "itamar-avitan.lumen-tex@1.3.0": {
+    "commit": "3b5729944d3f3dc05d6246ada2e9da903782eadf",
+    "contentHash": "a103b4f1041e4ac76ad05fd552438a5267031d46dcfe148049c9ac0e749414cb",
+    "repoId": 1498241137,
+    "firstSeen": "2026-12-23T20:42:53.710Z"
+  },
   "iteradahq.iterada@0.1.0": {
     "commit": "c5226f39ee1f148435650e8b37c5be8ee22497d0",
     "contentHash": "3c789a16b579f624d02cb403739f8da038f788226af2eef3cd5d9aee17ae3efc",
@@ -22630,6 +22636,12 @@
     "contentHash": "6207e0bffeb4b77d1d364db5ce93aff639d0a0fd77dd6a3d8ab9fba500bbaa3c",
     "repoId": 1505086990,
     "firstSeen": "2026-12-23T19:42:44.747Z"
+  },
+  "otherwow.bot-attendance@1.5.2": {
+    "commit": "2ba2669270c23d6b5af02a00d9af6562357f5b71",
+    "contentHash": "2069638f81d67375f3fa20b7835603721e2457daa3495dfcd83d6352b64a771e",
+    "repoId": 1505086990,
+    "firstSeen": "2026-12-23T20:42:53.710Z"
   },
   "othmanadi.md-audio-speech@1.1.0": {
     "commit": "3bac66e9b8248b20786edea7386352136a06215b",
