@@ -4793,6 +4793,12 @@
     "repoId": 1477785268,
     "firstSeen": "2026-12-21T22:18:33.968Z"
   },
+  "cedarloom.cedarloom@0.13.1": {
+    "commit": "d2e389fd2cf17ef4abed836e603836011ba36f21",
+    "contentHash": "c3c9a3ac97dfd00149f8df5058ca2035af03cf94ebcbddac40524604b29fe955",
+    "repoId": 1477785268,
+    "firstSeen": "2026-12-23T22:17:11.756Z"
+  },
   "cedarloom.cswap@0.2.0": {
     "commit": "f9b10dcc7ae0b1a49446baaac0d105b2431579da",
     "contentHash": "1e9e7c9cba03f09ddcb1ffcb7bfb61f864aaf0b0ba8f1dc996e048b3c6c775af",
