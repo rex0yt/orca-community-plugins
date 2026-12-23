@@ -30539,6 +30539,12 @@
     "repoId": 1499615835,
     "firstSeen": "2026-12-23T12:10:13.297Z"
   },
+  "x7peeps.bot-world-cn@1.7.7": {
+    "commit": "6851284a206eb77e0e6b837044f2763ced26b1b5",
+    "contentHash": "d8816cd77daf261faddb38b69a450a2437f9b1b9ca94393e67ccb8940671daf5",
+    "repoId": 1499615835,
+    "firstSeen": "2026-12-23T12:52:27.731Z"
+  },
   "xbsheng.agentvault@0.1.1": {
     "commit": "bff24237e719f77be08ae613876b2c058a69f0ee",
     "contentHash": "bdf0d1b866964fa0857c010cc9feb389c9d8f9f588320a4a9420d0d3587b896f",
@@ -30676,6 +30682,12 @@
     "contentHash": "c6d26fb4a1329b9b7bfc70ef9901045791958cf88b4cea7a3bdeb6b50f885f47",
     "repoId": 1506550233,
     "firstSeen": "2026-12-22T10:09:09.465Z"
+  },
+  "xiaosenho.db-studio@0.6.3": {
+    "commit": "44f861a4e3df4f39d76a221b5e42d260aaea73b4",
+    "contentHash": "a7357e6e7388aa6bcef35696cc299d78a0a6984aa751ce084a56dc34af623387",
+    "repoId": 1506550233,
+    "firstSeen": "2026-12-23T12:52:27.731Z"
   },
   "xixian42.workinone@1.0.0": {
     "commit": "a59a93855b22b14fe5f4ed05c230e26efc2a7ed2",
