@@ -17411,6 +17411,12 @@
     "repoId": 1503727398,
     "firstSeen": "2026-12-22T07:42:46.888Z"
   },
+  "lyousan.insighter@0.1.1": {
+    "commit": "0a193b8da757b8473fa543171631d67311729943",
+    "contentHash": "d2a6eec5777d8bb59ad0af841e87a04b0fb9db6c54f0c65a0a7f9a82f844fae8",
+    "repoId": 1508184212,
+    "firstSeen": "2026-12-23T15:42:40.465Z"
+  },
   "m-krasikov.remote-stats@0.2.0": {
     "commit": "74f444ab6f358a6da4cb21514a76545d8240194f",
     "contentHash": "b24e24fc3c40203bdcedffe959bfa6cf8929b24c27aaef48b3f342b32b1da7f9",
@@ -23891,6 +23897,12 @@
     "repoId": 1508255335,
     "firstSeen": "2026-12-23T14:42:46.021Z"
   },
+  "rafarusso.team-panel@1.2.0": {
+    "commit": "b54305c0b6cd4a04544c17b7cae65e6f4a557dee",
+    "contentHash": "79bccf904ce0a1db34f8e7ab9feeddda156f2c72971de95583d17ae0678bfc91",
+    "repoId": 1508255335,
+    "firstSeen": "2026-12-23T15:42:40.465Z"
+  },
   "rainintowine.songlv-xuanzhi@1.0.0": {
     "commit": "552a65364a2b4043c86cd5b78babea5e91c19702",
     "contentHash": "37de41057a7998a337bb3446bdc23e7134cc5f62e476c79bf4a681bd57708e1f",
@@ -26356,6 +26368,12 @@
     "contentHash": "717f6971e30368e251e9a90213ebef6b00bff2b3bb4cc15b1b453e7993686953",
     "repoId": 1476182109,
     "firstSeen": "2026-11-29T04:19:06.114Z"
+  },
+  "skillguild-ai.heyfleet@0.5.1": {
+    "commit": "81804ea9c2da3ef7392aacaf540283f330d133df",
+    "contentHash": "2958c9f8eef1f95d92a11d92188cedda59c37e39c33746a604d829b350c2a378",
+    "repoId": 1508734022,
+    "firstSeen": "2026-12-23T15:42:40.465Z"
   },
   "sks-other.dsh-web@0.5.0": {
     "commit": "421d4ffdc681def6f6b60af5caec41328bedad83",
@@ -32104,6 +32122,12 @@
     "contentHash": "f23dcd9722bcddb4d357fd7159f12cb8e450a222e84f23fc3f429740cdb524a5",
     "repoId": 1482954506,
     "firstSeen": "2026-12-23T14:42:46.021Z"
+  },
+  "zhucl1006.needs-you-inbox@0.7.2": {
+    "commit": "82dc89beebfdb15df6234e2a65f814e94979924a",
+    "contentHash": "679e842fd1bf68920be2409ad44ad508f2bb2f3d01568e6fd38fb65ff7bfff7e",
+    "repoId": 1482954506,
+    "firstSeen": "2026-12-23T15:42:40.465Z"
   },
   "zifengjiang.workspace-namer@0.1.2": {
     "commit": "17236b68aaadab479027b656403aa23b3813a535",

@@ -5126,6 +5126,12 @@
     "repository": "lyh20073/orca-intelligent-ui",
     "firstSeen": "2026-12-19T23:09:57.332Z"
   },
+  "lyousan.insighter": {
+    "repoId": 1508184212,
+    "ownerId": 57056964,
+    "repository": "lyousan/orca-insighter",
+    "firstSeen": "2026-12-23T15:42:40.465Z"
+  },
   "m-krasikov.remote-stats": {
     "repoId": 1501372478,
     "ownerId": 33429644,
@@ -7285,6 +7291,12 @@
     "ownerId": 198209872,
     "repository": "sjlee42/seasons",
     "firstSeen": "2026-11-29T02:42:30.766Z"
+  },
+  "skillguild-ai.heyfleet": {
+    "repoId": 1508734022,
+    "ownerId": 270405946,
+    "repository": "skillguild-ai/heyfleet",
+    "firstSeen": "2026-12-23T15:42:40.465Z"
   },
   "sks-other.dsh-web": {
     "repoId": 1451161422,
