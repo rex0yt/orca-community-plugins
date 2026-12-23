@@ -24587,6 +24587,12 @@
     "repoId": 1501468882,
     "firstSeen": "2026-12-22T15:08:53.345Z"
   },
+  "selenehyun.verdict@0.7.1": {
+    "commit": "7462073631ade34398e13651c3257689e60be1ba",
+    "contentHash": "869bb674f8cb6aeee89123f727b8709a8f63964547f0adccfe5b5db2795ca3c5",
+    "repoId": 1501468882,
+    "firstSeen": "2026-12-23T00:08:24.219Z"
+  },
   "senadaruc.grazr@0.11.0": {
     "commit": "bfbda265a1ded83195e44f81bdb3c272aa550287",
     "contentHash": "1a0e5ea71fa1ca7c7fe5a82bfdd3fe814d8558e1f422b5c8a9eb8734e6d7fa7c",
@@ -27154,6 +27160,12 @@
     "contentHash": "d2b581fcc380a0a34ba3d718c3515490a2d17c42943dfe734808d91efe472186",
     "repoId": 1507816135,
     "firstSeen": "2026-12-22T23:42:46.075Z"
+  },
+  "thuongtin.seatkeeper@0.2.3": {
+    "commit": "501b170495d6bdb5fff0bed0a70908592a88c23a",
+    "contentHash": "735f11a10c638af2061b2aecc03dc9e8ffe5e9ef8ff3ec6d34170f890ca04dab",
+    "repoId": 1507816135,
+    "firstSeen": "2026-12-23T00:08:24.219Z"
   },
   "thurue.chat-scheduler@0.1.0": {
     "commit": "dbe159b9216210bfb2638c577946c9c22a8f9220",
