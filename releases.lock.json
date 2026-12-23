@@ -5675,6 +5675,12 @@
     "repoId": 1500291401,
     "firstSeen": "2026-12-17T10:11:20.389Z"
   },
+  "chuccv.vietnamese@0.1.5": {
+    "commit": "035c3f7cb02f588474f7834f96e48e5b661e9596",
+    "contentHash": "9567638e82f695ef54b29d469e0176759d487dca3f12e474b23d254ffef4d6c4",
+    "repoId": 1500291401,
+    "firstSeen": "2026-12-23T02:42:27.829Z"
+  },
   "chulan-824.genui@0.1.0": {
     "commit": "9c0d615f78c208d2ee99181d68ba9b649e083ed1",
     "contentHash": "fe7e6995417e462117018983886ddc3c017ab3a1174703d044b66e4c89637752",
@@ -10276,6 +10282,12 @@
     "contentHash": "64cab931daa261f32e3b9e5c9501ec3b4816d6bf1e3119009f24d25ed96708ac",
     "repoId": 1505435079,
     "firstSeen": "2026-12-21T10:10:45.835Z"
+  },
+  "ghlcode.nvidia-gpu-scope@1.0.0": {
+    "commit": "022447a3ba84d20d9bd3f4cd0dda68a4536bc4be",
+    "contentHash": "b7c3f30736b4cb3d9ed13dbf0103f9a16487844fc9276b2044a022f1769131d5",
+    "repoId": 1505435079,
+    "firstSeen": "2026-12-23T02:42:27.829Z"
   },
   "ghoulghoulgo.muse-chat@0.4.15": {
     "commit": "b0a32646aad421b975ddeaaf9c9a8552c12d4bae",
@@ -26363,6 +26375,12 @@
     "repoId": 1446949999,
     "firstSeen": "2026-11-08T13:12:03.745Z"
   },
+  "sunkwibot.todo-plus@1.0.0": {
+    "commit": "612031d2c823548d5128e358019c9cc12b06a6e0",
+    "contentHash": "61c66908cedab2273ee8adfbf8e3ea078e0cdba80d9371f6d4f65def852df3e0",
+    "repoId": 1508012583,
+    "firstSeen": "2026-12-23T02:42:27.829Z"
+  },
   "sunm233.antigravity-usage-win@0.1.1": {
     "commit": "cf292299682ecf8c441d9493b3e1ba54dc89238d",
     "contentHash": "1ff55432ad88572c363eb01d7d2e6544eafb23e0891f18ad94ec1af45a02dc82",
@@ -28967,6 +28985,12 @@
     "repoId": 1500074142,
     "firstSeen": "2026-12-22T08:09:31.080Z"
   },
+  "wilsonliu123.bot-fleet@0.4.1": {
+    "commit": "1272625a84362c99365a7003d86507e011f7cc31",
+    "contentHash": "db62583dcd50c1439ae8af6245ad3ef99c4eafd2cde3890efa226f61fba2bded",
+    "repoId": 1500074142,
+    "firstSeen": "2026-12-23T02:42:27.829Z"
+  },
   "wilsonliu123.token-pulse@0.1.1": {
     "commit": "6c3938114aadbc0ffa383c19dfe5a99df0b0148d",
     "contentHash": "983e44f8bbe40b191c5f247491eeac6174b2de61964f208c070b03600e537719",
@@ -30551,6 +30575,12 @@
     "repoId": 1506405452,
     "firstSeen": "2026-12-23T01:16:28.858Z"
   },
+  "yorinki.market-translator@0.1.0": {
+    "commit": "ecb60104a6b18055c338479e27ddb81abb6906c6",
+    "contentHash": "d2a458d6b9c24577480be8cf4fe0731ec509564e3bf639e532f07062a83a2893",
+    "repoId": 1508016153,
+    "firstSeen": "2026-12-23T02:42:27.829Z"
+  },
   "yoshhiide.codex-session-inspector@0.1.1": {
     "commit": "70d5297f380d88864eaaeaae38d66c5733ddc299",
     "contentHash": "9251c46cf58586389b2fcce06e77139cb5068cd1a8b2fda164fb887c9e2587de",
@@ -31030,6 +31060,12 @@
     "contentHash": "83fa0db9b256ba8dfa4721e5451f258fb434b2295398df6ad7e23efdec3ee7b5",
     "repoId": 1482954506,
     "firstSeen": "2026-12-23T01:16:28.858Z"
+  },
+  "zhucl1006.needs-you-inbox@0.6.2": {
+    "commit": "d2947e1af83d19406e791dbf90810abaaf22704c",
+    "contentHash": "6ecf998d6f6a9fcd1ace63dfe4298beb41a2ccce944a0772725510b10664d5f0",
+    "repoId": 1482954506,
+    "firstSeen": "2026-12-23T02:42:27.829Z"
   },
   "zifengjiang.workspace-namer@0.1.2": {
     "commit": "17236b68aaadab479027b656403aa23b3813a535",

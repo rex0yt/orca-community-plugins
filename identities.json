@@ -7436,6 +7436,12 @@
     "repository": "Sumonta056/orca-midnight-dev",
     "firstSeen": "2026-11-05T12:21:07.976Z"
   },
+  "sunkwibot.todo-plus": {
+    "repoId": 1508012583,
+    "ownerId": 98567354,
+    "repository": "SunkwiBOT/orca-todo-plus",
+    "firstSeen": "2026-12-23T02:42:27.829Z"
+  },
   "sunm233.antigravity-usage-win": {
     "repoId": 1480766114,
     "ownerId": 107420736,
@@ -8623,6 +8629,12 @@
     "ownerId": 130062911,
     "repository": "yorinki/orca-daily-calendar",
     "firstSeen": "2026-12-22T01:18:18.126Z"
+  },
+  "yorinki.market-translator": {
+    "repoId": 1508016153,
+    "ownerId": 130062911,
+    "repository": "yorinki/orca-market-translator",
+    "firstSeen": "2026-12-23T02:42:27.829Z"
   },
   "yoshhiide.codex-session-inspector": {
     "repoId": 1475604805,
