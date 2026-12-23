@@ -30629,6 +30629,12 @@
     "repoId": 1475175914,
     "firstSeen": "2026-12-22T15:19:23.312Z"
   },
+  "x-taqu.japanese@0.2.16": {
+    "commit": "6c1bee3caf0033bfd4e7fb37597432f2a496ddf9",
+    "contentHash": "bfdffc06f5f4737597473aaac77cb8e751fc9dfdf1566c947421bbb661f03d03",
+    "repoId": 1475175914,
+    "firstSeen": "2026-12-23T16:26:39.007Z"
+  },
   "x-taqu.japanese@0.2.2": {
     "commit": "2c8c438b05f2263fcdd59354c8d7d56f37fb9035",
     "contentHash": "46eb7cc0e68496f5b0b39b508135ce20da75a0a4953eec805d29ac47638d4900",
@@ -30754,6 +30760,12 @@
     "contentHash": "e8cb9d8cd5f0652bd8b86331778e9d930dfcac5510753c90ad45d21020edb4df",
     "repoId": 1499615835,
     "firstSeen": "2026-12-23T16:13:09.775Z"
+  },
+  "x7peeps.bot-world-cn@1.7.15": {
+    "commit": "3895c7e4b55a27b9b8cee00caf86b13379fba8d0",
+    "contentHash": "9dfdb65a72b7f48d343cb8b4d10be3aecece82569719640f019bb074e9b9b71a",
+    "repoId": 1499615835,
+    "firstSeen": "2026-12-23T16:26:39.007Z"
   },
   "x7peeps.bot-world-cn@1.7.2": {
     "commit": "6b2732c7e37a73032035996ea2aa36a33413ee98",
