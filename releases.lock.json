@@ -9329,6 +9329,12 @@
     "repoId": 1464648239,
     "firstSeen": "2026-12-21T22:18:33.968Z"
   },
+  "eszetael.polski@1.4.321": {
+    "commit": "562c079c9576af7b156055d4a7996d23d56db52f",
+    "contentHash": "edf6e491e9373a1f8d1b3d030a5340a6bf92ef70e5693791ec48a532ffdee3e3",
+    "repoId": 1464648239,
+    "firstSeen": "2026-12-23T19:42:44.747Z"
+  },
   "etheranl.reviewdock@1.4.2": {
     "commit": "2c82336a333130cb1bfb54780e5084ed01601518",
     "contentHash": "93eccc66ef9c4899448348d580944993a4690b451115f42bcf8447d30c1a68c8",
@@ -22217,6 +22223,12 @@
     "repoId": 1473995815,
     "firstSeen": "2026-12-22T19:42:28.820Z"
   },
+  "olegoliyar-cmd.oliyar-uk@1.4.321": {
+    "commit": "cd703dc8990e1f8b18ff2dad8fe2576f0f8ed04a",
+    "contentHash": "ce4cdbca59744bb2e6c6461920eae8b53e37a667fcc4b1912b9507976873e559",
+    "repoId": 1473995815,
+    "firstSeen": "2026-12-23T19:42:44.747Z"
+  },
   "omar227.peon-ping@1.0.0": {
     "commit": "e639627eb4029d1b602cfe42689b0061a1a92915",
     "contentHash": "3bad935c43f87db5dbfaed3549238cadc9eef5213fb59fc6a784b080a5b67f47",
@@ -22595,6 +22607,12 @@
     "repoId": 1505086990,
     "firstSeen": "2026-12-23T19:18:57.524Z"
   },
+  "otherwow.bot-attendance@1.5.1": {
+    "commit": "0c775df78eab00b57b39397f246fd7ff373ed3f4",
+    "contentHash": "6207e0bffeb4b77d1d364db5ce93aff639d0a0fd77dd6a3d8ab9fba500bbaa3c",
+    "repoId": 1505086990,
+    "firstSeen": "2026-12-23T19:42:44.747Z"
+  },
   "othmanadi.md-audio-speech@1.1.0": {
     "commit": "3bac66e9b8248b20786edea7386352136a06215b",
     "contentHash": "d6840ef3b3cc41aca36c0658748131f6f44647676e7871eba49e865a8ce3d03d",
@@ -22936,6 +22954,12 @@
     "contentHash": "883283914c88165e4efdadb3e462886dd041f1e89b3993651c3e1bd4e20b4d46",
     "repoId": 1442213979,
     "firstSeen": "2026-12-09T19:43:30.360Z"
+  },
+  "petercr.entire@0.2.1": {
+    "commit": "681f7f2dd81ce33f98c12329255606a8fa85bedf",
+    "contentHash": "c51b0598ed2c5667a5d7bb24662d0ec30bc9d1082f3860cf09b68ef797d052d6",
+    "repoId": 1442213979,
+    "firstSeen": "2026-12-23T19:42:44.747Z"
   },
   "petercr.holiday-theme@0.1.1": {
     "commit": "4aaca019dd159fe82290d80bd9d7017483b2fb1c",
@@ -24580,6 +24604,12 @@
     "contentHash": "411358ac7cea98ed189d467c9364fc6ed1a13a1f426242d907bb620208dce65b",
     "repoId": 1508633607,
     "firstSeen": "2026-12-23T19:10:03.308Z"
+  },
+  "robinkit.agy-quota@0.5.4": {
+    "commit": "7afcc33336aae69d4a17afad64489537ca58bff1",
+    "contentHash": "14d990ddec5108802abcebea5050f4847923e4b1ced14a236edec083312cf8ca",
+    "repoId": 1508633607,
+    "firstSeen": "2026-12-23T19:42:44.747Z"
   },
   "robinkit.mihomo-deck@0.1.0": {
     "commit": "d452e1545e3e9ef1db71bab05d46bc923726f0cc",
@@ -30874,6 +30904,12 @@
     "contentHash": "70e82082035f7fd429c018c721297ff8f7911c225b0f2fd9845762fb045bb37d",
     "repoId": 1499615835,
     "firstSeen": "2026-12-23T17:19:20.732Z"
+  },
+  "x7peeps.bot-world-cn@1.7.19": {
+    "commit": "6902c7a5dd2ae2fa6665f2d116e92f97dea9c602",
+    "contentHash": "7a9f07adf0846e8bacc648cb444d048a6b72ea57181f42cac90a9c4a9222d3e5",
+    "repoId": 1499615835,
+    "firstSeen": "2026-12-23T19:42:44.747Z"
   },
   "x7peeps.bot-world-cn@1.7.2": {
     "commit": "6b2732c7e37a73032035996ea2aa36a33413ee98",
