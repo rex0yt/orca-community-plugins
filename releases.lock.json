@@ -11057,6 +11057,12 @@
     "repoId": 1505361076,
     "firstSeen": "2026-12-22T09:20:01.865Z"
   },
+  "gritsenkoandrey.mini-ide@1.1.1": {
+    "commit": "4df555283b1af07a506e2eae0dba70476d4db086",
+    "contentHash": "31aa67d3737590e8d3dd7372599ced10c31cecb6eea3da43b4ecb7a76113abda",
+    "repoId": 1505361076,
+    "firstSeen": "2026-12-23T09:42:53.815Z"
+  },
   "ground-box.devboxes@0.1.0": {
     "commit": "c3b6d0dcf25b03dfca48c9154df5e57985435b41",
     "contentHash": "9e644742874adbb7df1af14c2f84f3d3aca632e2d4e885af045c486a24f30c29",
@@ -16451,6 +16457,12 @@
     "repoId": 1500469926,
     "firstSeen": "2026-12-21T07:42:39.068Z"
   },
+  "liyifei457435758-rgb.antigravity-theme@1.0.0": {
+    "commit": "2cd39ceec42eb0fe6d4360db08e662bce051106c",
+    "contentHash": "b53c6525c53d17a9ee002ece0a369efd2e1f93e99be9b5f09bd473256f5d9332",
+    "repoId": 1508412805,
+    "firstSeen": "2026-12-23T09:42:53.815Z"
+  },
   "liyuhan7.phone-mirror@0.1.4": {
     "commit": "9570182d03d8432ebd892f44c4825739418bad71",
     "contentHash": "432eee9e7e1f117b27b8ede5c07ac4e82d9985234accded18fbd80a39f006aa4",
@@ -17380,6 +17392,12 @@
     "contentHash": "f967ee9c6d776c226b7ac7c1e85311f4a5380d2ebef3650b180121b2fc25d842",
     "repoId": 1477402530,
     "firstSeen": "2026-12-23T09:16:46.418Z"
+  },
+  "maolouis.doubao-acp@0.4.5": {
+    "commit": "14ef7b70f4e901075c517347d9fd2e1f1f4e8028",
+    "contentHash": "3bbf8caceccb14a01c27c637e5a0d5fdfa5cf2e8fd285a8caf34d23e2698ca51",
+    "repoId": 1477402530,
+    "firstSeen": "2026-12-23T09:42:53.815Z"
   },
   "marcelofrau.confluence@0.1.0": {
     "commit": "2b2afd2c8d51c5f0fc576fe3772eacd2b320b342",
@@ -26183,6 +26201,12 @@
     "repoId": 1501755178,
     "firstSeen": "2026-12-22T05:42:22.612Z"
   },
+  "snowloong.wecom-bridge@0.17.4": {
+    "commit": "43b1c2a9dc00aed1fe975ac47ed92ff26301b00d",
+    "contentHash": "e1cc628af673baa029ecffe6cc723dfadf4e3c4d0810f0ed634d2d6e0c9be358",
+    "repoId": 1501755178,
+    "firstSeen": "2026-12-23T09:42:53.815Z"
+  },
   "sofiacnm.inside-the-black-box@0.3.1": {
     "commit": "815b2bb6e5746431109bb298f16dd44c4751b9ae",
     "contentHash": "d62f265adb4f8d18b7cba38cd48377e3b1f60a89040e3ef20fdf7d26323645ec",
@@ -27028,6 +27052,12 @@
     "contentHash": "8502fb44b17c2078ce5d0ca45e476ea6c2c225b2c32ff7c25add9d4302924dfc",
     "repoId": 1507766140,
     "firstSeen": "2026-12-23T09:16:46.418Z"
+  },
+  "svillebrun.claude-usage-live@0.1.4": {
+    "commit": "00cc4ce878c8b2a2ba037316326c026900cae9d2",
+    "contentHash": "ff016486393cc8b6417d9ebb8da37448054800fa90708675680d69ac99edb7b3",
+    "repoId": 1507766140,
+    "firstSeen": "2026-12-23T09:42:53.815Z"
   },
   "swak-inc.swak-markdown@1.0.0": {
     "commit": "891e4d9b70a4d409f8ad0b4aed21234536bbf4d1",
