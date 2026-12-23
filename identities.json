@@ -977,6 +977,12 @@
     "repository": "balakumardev/orca-worktree-kit-sync",
     "firstSeen": "2026-11-13T06:22:59.600Z"
   },
+  "bambooscroll.zh-cn": {
+    "repoId": 1508099377,
+    "ownerId": 57493663,
+    "repository": "bambooscroll/orca-cn",
+    "firstSeen": "2026-12-23T08:19:59.869Z"
+  },
   "bandersnatch0x.taskharbor": {
     "repoId": 1487733521,
     "ownerId": 13325067,
@@ -1138,6 +1144,12 @@
     "ownerId": 50710991,
     "repository": "bogdancstrike/orca-taiga",
     "firstSeen": "2026-12-22T22:08:03.410Z"
+  },
+  "boge-si.project-board": {
+    "repoId": 1508293905,
+    "ownerId": 340399735,
+    "repository": "boge-si/orca-project-board",
+    "firstSeen": "2026-12-23T08:19:59.869Z"
   },
   "bogusweb.project-brain": {
     "repoId": 1488385746,
@@ -1966,6 +1978,12 @@
     "ownerId": 217116569,
     "repository": "dbworkx/ticket-to-pr",
     "firstSeen": "2026-12-15T12:26:57.630Z"
+  },
+  "ddantran.catppuccin-espresso": {
+    "repoId": 1508304435,
+    "ownerId": 351825985,
+    "repository": "ddantran/orca-catppuccin-espresso",
+    "firstSeen": "2026-12-23T08:19:59.869Z"
   },
   "ddantran.rails-syntax": {
     "repoId": 1443894440,
@@ -3151,6 +3169,12 @@
     "ownerId": 6063899,
     "repository": "gokul-kulkarni/objectlens",
     "firstSeen": "2026-11-22T13:43:14.217Z"
+  },
+  "goluter.prober": {
+    "repoId": 1508301207,
+    "ownerId": 35182238,
+    "repository": "goluter/orca-prober",
+    "firstSeen": "2026-12-23T08:19:59.869Z"
   },
   "gongxliang.claude-paper": {
     "repoId": 1450372557,
