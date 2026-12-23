@@ -6833,6 +6833,12 @@
     "repoId": 1500897629,
     "firstSeen": "2026-12-23T16:13:09.775Z"
   },
+  "danceiny.harness@0.2.7": {
+    "commit": "7c7c43a01d86f2e5274c38792a59dd1950b357b6",
+    "contentHash": "680c4f834ef5a7e4d62d8e49c85fd58d31f54c72d7c9798f50593770adf66784",
+    "repoId": 1500897629,
+    "firstSeen": "2026-12-23T22:08:01.584Z"
+  },
   "danielcech.jira-branch-link@1.2.0": {
     "commit": "019e421b92e55e097b8c6a6858f396fd08e31fc0",
     "contentHash": "47692561719d361223df1fca8af2da8bb8e3c4e7a4c4e7a2c97e91e9b3a5e56b",
@@ -16439,6 +16445,12 @@
     "repoId": 1484184293,
     "firstSeen": "2026-12-08T02:21:58.020Z"
   },
+  "lilykos.fishbone-themes@0.3.0": {
+    "commit": "8851f58f46ad3e6d2ab10361c7f2e31b10383a3b",
+    "contentHash": "c553e2e5a0f66d091992b5223d522fcd8a0d4217b12864942e620d2ae433cbeb",
+    "repoId": 1484184293,
+    "firstSeen": "2026-12-23T22:08:01.584Z"
+  },
   "lilykos.openrouter-usage@0.1.0": {
     "commit": "7a3d8bb0f987227fc0bd8b645ae2ef82cc45bd4f",
     "contentHash": "ce532635568f36b33770e2dacdc688c6331cc4a725eaaf802ffed2995ae96d46",
@@ -20800,6 +20812,12 @@
     "contentHash": "fa640e31f5782908fa5259659c8f7f875db0bef35f89805b7509b7d013fd4c58",
     "repoId": 1502889745,
     "firstSeen": "2026-12-20T04:42:45.504Z"
+  },
+  "mwg-logan.change-lens@0.4.0": {
+    "commit": "ba5c93f561d9048c8ceee3db0fb045a78219f4d3",
+    "contentHash": "68116bae264cf15687b9f703112a12f4f1889ac9493d78e0959170e122b92fc4",
+    "repoId": 1502889745,
+    "firstSeen": "2026-12-23T22:08:01.584Z"
   },
   "mwg-logan.cw-ticket-status@0.1.0": {
     "commit": "bff2a793d39da1df2bef5735819333843b961d23",
