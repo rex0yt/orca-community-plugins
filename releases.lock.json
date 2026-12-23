@@ -11645,6 +11645,12 @@
     "repoId": 1508420335,
     "firstSeen": "2026-12-23T11:09:44.624Z"
   },
+  "harrisiirak.workspace-metrics@0.4.1": {
+    "commit": "76ea2641bc61350879f646569fb8c9f8625086ab",
+    "contentHash": "89f33a77fcc8616ab8e4293df03821542be9d514d8c209523c958541616a671e",
+    "repoId": 1508420335,
+    "firstSeen": "2026-12-23T11:17:45.009Z"
+  },
   "harsh97.agent-awake-display-off@1.1.0": {
     "commit": "40ff8d4cb869bbc1a60128144898f5ce9823c59c",
     "contentHash": "df5582506b95aa965ca25c71b674e2ca768c81a45cc26e1123544347f60976d3",
@@ -13018,6 +13024,12 @@
     "contentHash": "c96bcca30852c5a1027e67b3468a20fd33e1f20f3e0c626540bcae3ed7434de3",
     "repoId": 1497120322,
     "firstSeen": "2026-12-19T16:15:06.373Z"
+  },
+  "impinethanku.ask-popup@1.0.6": {
+    "commit": "e853c1fca54eee641190e4fce363cb98d59c987a",
+    "contentHash": "1c62badcb549b3ddf11b189f15d1e02db63f7bb61be6ee5ab2e444f0c65cac7c",
+    "repoId": 1497120322,
+    "firstSeen": "2026-12-23T11:17:45.009Z"
   },
   "impinethanku.cot-panel@1.0.1": {
     "commit": "539222f6f6715d63df1c387b624d1ef0ea128f16",
