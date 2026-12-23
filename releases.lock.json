@@ -21815,6 +21815,12 @@
     "repoId": 1507621333,
     "firstSeen": "2026-12-23T02:08:25.058Z"
   },
+  "notice-cx.ntasks@0.3.2": {
+    "commit": "b6dc7abaefdf6734b2244c73d608ece30733f37d",
+    "contentHash": "4ce2bf2ca503ab4db7bd62918d6d76a9d4eebd77dd8596a55c8fac921bd8a26a",
+    "repoId": 1507621333,
+    "firstSeen": "2026-12-23T21:13:44.500Z"
+  },
   "novarave.model-router@1.0.0": {
     "commit": "6adb7bd48cfeed6a78ddf66961ef9386bdef58ac",
     "contentHash": "36884e860a0937bef04ddf97e813a7e937dd9969e984757ef966d1282dad0664",
@@ -22642,6 +22648,12 @@
     "contentHash": "2069638f81d67375f3fa20b7835603721e2457daa3495dfcd83d6352b64a771e",
     "repoId": 1505086990,
     "firstSeen": "2026-12-23T20:42:53.710Z"
+  },
+  "otherwow.bot-attendance@1.5.3": {
+    "commit": "c7470b16bc25aa7c41024d242a5c38e029edc1ae",
+    "contentHash": "8dd9dbdd69501c565b07d0c6ac468f8cde68e71bde47cd0312a0c75018c824b3",
+    "repoId": 1505086990,
+    "firstSeen": "2026-12-23T21:13:44.500Z"
   },
   "othmanadi.md-audio-speech@1.1.0": {
     "commit": "3bac66e9b8248b20786edea7386352136a06215b",
@@ -27887,6 +27899,12 @@
     "repoId": 1509149880,
     "firstSeen": "2026-12-23T20:07:17.326Z"
   },
+  "teancom.umans-usage@0.1.0": {
+    "commit": "61c519aaa0bd904343741447d211f474ab2158ec",
+    "contentHash": "04185f9c0910cc58deb456a50031aac3727397da79c50a69e86d8fa72b15eb51",
+    "repoId": 1509243657,
+    "firstSeen": "2026-12-23T21:13:44.500Z"
+  },
   "tesser-sh.tesser@0.1.0": {
     "commit": "3af6073fe857e74f0e91db6b854b4539fcfb5ae1",
     "contentHash": "e1232e34abea80027bdcf54382cd38c971e62ed9c511cf2fa25ca9669b68c222",
@@ -32404,6 +32422,12 @@
     "contentHash": "679e842fd1bf68920be2409ad44ad508f2bb2f3d01568e6fd38fb65ff7bfff7e",
     "repoId": 1482954506,
     "firstSeen": "2026-12-23T15:42:40.465Z"
+  },
+  "zhucl1006.needs-you-inbox@0.7.3": {
+    "commit": "5aecf3bae8adf26c916d6da1f015ff734b83827c",
+    "contentHash": "e2ce292805c3b1a6075b452a30911a7aa3cb6643c6b432fed4b1d84a741141bf",
+    "repoId": 1482954506,
+    "firstSeen": "2026-12-23T21:13:44.500Z"
   },
   "zifengjiang.workspace-namer@0.1.2": {
     "commit": "17236b68aaadab479027b656403aa23b3813a535",

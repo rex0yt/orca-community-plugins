@@ -7778,6 +7778,12 @@
     "repository": "teancom/orca-synthetic-usage",
     "firstSeen": "2026-12-23T20:07:17.326Z"
   },
+  "teancom.umans-usage": {
+    "repoId": 1509243657,
+    "ownerId": 609527,
+    "repository": "teancom/orca-umans-usage",
+    "firstSeen": "2026-12-23T21:13:44.500Z"
+  },
   "tesser-sh.tesser": {
     "repoId": 1464775734,
     "ownerId": 319273144,
