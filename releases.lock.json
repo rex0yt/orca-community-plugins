@@ -3299,6 +3299,12 @@
     "repoId": 1487733521,
     "firstSeen": "2026-12-16T13:42:59.439Z"
   },
+  "bandersnatch0x.taskharbor@0.0.6": {
+    "commit": "62e041f0fbbd8577b9c139a79458ffae6c849ab2",
+    "contentHash": "f5cf052623697dcb8fc7b74e5064b0675572ac5cf35837df641c31e1eeb613a8",
+    "repoId": 1487733521,
+    "firstSeen": "2026-12-23T14:22:47.417Z"
+  },
   "baroned1707.claude-accounts@0.13.0": {
     "commit": "de49b04d1bbeeb9bb60355e76594b3af20b818af",
     "contentHash": "8add27194c4c6438f3ccca7b828d435382db36d222c21697b0f16087b98c062a",
@@ -14537,6 +14543,12 @@
     "repoId": 1491805490,
     "firstSeen": "2026-12-21T19:08:09.669Z"
   },
+  "jvm-builds.runner@0.12.0": {
+    "commit": "769148ac23c653e32289243fea1739997b17cc56",
+    "contentHash": "740078b7f131e165bf9753a84fa4690029ee451a0670e2ce8bf9544ca22d72a5",
+    "repoId": 1491805490,
+    "firstSeen": "2026-12-23T14:22:47.417Z"
+  },
   "jvm-builds.runner@0.3.0": {
     "commit": "c59cd82487ab42352d7eb35f6a6789268172116f",
     "contentHash": "ae0a442aa0f1cdba6e3f8dea4ffbd0ddc052691e8cda0b4078ae50850d0adcaa",
@@ -20890,6 +20902,12 @@
     "contentHash": "4869900fbc2b0cfdd9a979e98470e450f2d4f6fd33dea2bba1b373a06e48af60",
     "repoId": 1487428674,
     "firstSeen": "2026-12-23T10:09:31.960Z"
+  },
+  "n9896027.doctor@1.8.5": {
+    "commit": "d2c7b31562601348c1994b49bf9cd872db24322a",
+    "contentHash": "97a8534347c882fd2b4c49ed2f84c08c37e2ba49867a58fac4bc78112665be08",
+    "repoId": 1487428674,
+    "firstSeen": "2026-12-23T14:22:47.417Z"
   },
   "nagell.dimmed-graphite@1.0.0": {
     "commit": "63f5c2403c8312f01fc9132641672b9e661ffd12",
@@ -30916,6 +30934,12 @@
     "contentHash": "170067c1651dd86052743224bbb9eb647b6e4ea1fd2660c9cce2557ff62c59ab",
     "repoId": 1508454499,
     "firstSeen": "2026-12-23T10:09:31.960Z"
+  },
+  "xuny-2718.document-review@0.9.0": {
+    "commit": "90e8e20af141ec5321573416406f1117690f45b0",
+    "contentHash": "0853beae25ebcc7fc96005a69b5d01dd03bc09320b7ad1939d9748a04e23b2c9",
+    "repoId": 1508454499,
+    "firstSeen": "2026-12-23T14:22:47.417Z"
   },
   "yakwu.feishu-bots@0.1.0": {
     "commit": "eb57d7c815a66208fc39991c67aa694765739363",
