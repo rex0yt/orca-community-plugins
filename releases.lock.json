@@ -23,6 +23,12 @@
     "repoId": 1510124724,
     "firstSeen": "2026-12-24T16:16:53.961Z"
   },
+  "0xgsvs.aeri-remote@0.5.0": {
+    "commit": "3955eedb6a11d1f85cef4ea4f200b68c6bf17715",
+    "contentHash": "04456f86cfc5a7c7a339c10ca9b2563ab42b538e635a9704fa356f1096660bc6",
+    "repoId": 1510124724,
+    "firstSeen": "2026-12-24T17:14:30.926Z"
+  },
   "0xnicholasy.agent-board@0.1.0": {
     "commit": "c153beb08a097139dd9b57266631c9aa243ec6d5",
     "contentHash": "88fe373ae3acb0a3d84cfcf0ee90f37be89346244314270277b5964d30812f1b",
@@ -14140,6 +14146,12 @@
     "contentHash": "22e6a1c60bff8a695c1c31a861f8321e0b78716f9126d88d72154fb478388778",
     "repoId": 1493332040,
     "firstSeen": "2026-12-24T14:10:18.960Z"
+  },
+  "iret77.sftp-commander@1.1.0": {
+    "commit": "2ce676a614b4d36adf44e24cab5ebcc11aa1b0ca",
+    "contentHash": "7326c6c245ae813b7a2a93ea160181de4f785732350cc82f15a060a1862b6b38",
+    "repoId": 1493332040,
+    "firstSeen": "2026-12-24T17:14:30.926Z"
   },
   "irozuku.backdrop@1.0.1": {
     "commit": "bc3debba7226ebc07f76151ed7d55a018b92de0e",
