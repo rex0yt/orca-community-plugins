@@ -13793,6 +13793,12 @@
     "repoId": 1497120322,
     "firstSeen": "2026-12-23T11:17:45.009Z"
   },
+  "impinethanku.ask-popup@1.1.0": {
+    "commit": "ab6a066dcba7f8f44821d86b1ea0910de1d9c778",
+    "contentHash": "119d7f1d5c07c12ce189cdfb48f97c51ae53369d4a1700b4dd0a2c118cc2ee93",
+    "repoId": 1497120322,
+    "firstSeen": "2026-12-24T17:42:51.829Z"
+  },
   "impinethanku.cot-panel@1.0.1": {
     "commit": "539222f6f6715d63df1c387b624d1ef0ea128f16",
     "contentHash": "937b84cf6f650cdeb868dd459ff65d2633bfb85e32b732aa749ce620f5d3b70c",
@@ -17536,6 +17542,12 @@
     "contentHash": "ee43cfca22990afa605d03eb1c5f3bc99b0ebf071fdd56267052c06667973a6f",
     "repoId": 1495987098,
     "firstSeen": "2026-12-24T09:21:25.724Z"
+  },
+  "liwiec.token-pulse@0.8.0": {
+    "commit": "f7780627b2852a4d4655c62d16cf0c231fe021f1",
+    "contentHash": "bc58f5b0d1a370be3ee03aacdb53d3732312491d80ab48647009bbf334f27d13",
+    "repoId": 1495987098,
+    "firstSeen": "2026-12-24T17:42:51.829Z"
   },
   "lixeo.bots-context-hub@0.10.0": {
     "commit": "cd909ca6c1e196717e7edac1211795fbed65684b",
@@ -22816,6 +22828,12 @@
     "contentHash": "4ce2bf2ca503ab4db7bd62918d6d76a9d4eebd77dd8596a55c8fac921bd8a26a",
     "repoId": 1507621333,
     "firstSeen": "2026-12-23T21:13:44.500Z"
+  },
+  "notice-cx.ntasks@0.3.3": {
+    "commit": "d68339adbea58bbb29c1ae2243a6f7dbfd0a7a1e",
+    "contentHash": "72a25d01121f686ee995c46bc27e6ab4e52ef126f965101d20d0c354c79d99e7",
+    "repoId": 1507621333,
+    "firstSeen": "2026-12-24T17:42:51.829Z"
   },
   "novarave.model-router@1.0.0": {
     "commit": "6adb7bd48cfeed6a78ddf66961ef9386bdef58ac",
