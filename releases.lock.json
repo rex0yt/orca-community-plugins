@@ -10601,6 +10601,12 @@
     "repoId": 1509912832,
     "firstSeen": "2026-12-24T12:20:16.579Z"
   },
+  "flock-community.spyhop@1.0.0": {
+    "commit": "6b730a4fe5e84f84a3989e2dfaee67eacc065658",
+    "contentHash": "17c7409b7bc856432b0bb08904a573f027ba3d3006b0d99c5d4a7b88ae4c8964",
+    "repoId": 1509912832,
+    "firstSeen": "2026-12-24T13:42:28.629Z"
+  },
   "floracat526.pm-pod@0.2.0": {
     "commit": "9b4932bc6a3386854b9ddbd569428889d1a5cffc",
     "contentHash": "e0d3d9f0155726cc5c087f3db004a6d1e07e93cbcba8aa7ce3fca59582e2870b",
@@ -11506,6 +11512,12 @@
     "contentHash": "4a66f827268cd2835ae5d4d93267de4ce8a0aac0fca8680c30bd18b30da8896d",
     "repoId": 1450372557,
     "firstSeen": "2026-12-18T07:42:32.330Z"
+  },
+  "gongxliang.claude-paper@0.8.2": {
+    "commit": "5761142bcbf4a381f079a14179348220db1214a5",
+    "contentHash": "5e5398e6f4cccd50ec5491c55aaa8de78d82bf44fc412a4dd36bea74c5b835e9",
+    "repoId": 1450372557,
+    "firstSeen": "2026-12-24T13:42:28.629Z"
   },
   "gook-lab.agent-scheduler@0.11.2": {
     "commit": "263eceac9ccdd8131b156ceea469801b3a75a185",
@@ -14710,6 +14722,12 @@
     "contentHash": "c8991aa00d494466ac46c66877b652872b1c6e3d96cdb6605160d60dc23902e6",
     "repoId": 1498884997,
     "firstSeen": "2026-12-24T12:42:48.024Z"
+  },
+  "jibeoy.mission-board@0.2.1": {
+    "commit": "0a93a25c41c0c9c58847ee2b08300d8923316434",
+    "contentHash": "c4183b5d0b78a095665ef464cace441e755468355a8c935f3d3eb60646537414",
+    "repoId": 1498884997,
+    "firstSeen": "2026-12-24T13:42:28.629Z"
   },
   "jig-harness.jig@0.1.0": {
     "commit": "bb5165ac4c679b7c3e35ff215f0e84a8d57ab1ae",
@@ -31229,6 +31247,12 @@
     "repoId": 1500074142,
     "firstSeen": "2026-12-24T02:42:16.626Z"
   },
+  "wilsonliu123.bot-fleet@0.9.0": {
+    "commit": "7a8f6c1919c8bfafa8b8a5f46d00505f420ad0f7",
+    "contentHash": "799fb6e45fd9359f3b0578961de44bbca1f89b49f5b556c2c81d45220e7442ff",
+    "repoId": 1500074142,
+    "firstSeen": "2026-12-24T13:42:28.629Z"
+  },
   "wilsonliu123.token-pulse@0.1.1": {
     "commit": "6c3938114aadbc0ffa383c19dfe5a99df0b0148d",
     "contentHash": "983e44f8bbe40b191c5f247491eeac6174b2de61964f208c070b03600e537719",
@@ -32141,6 +32165,12 @@
     "repoId": 1499615835,
     "firstSeen": "2026-12-24T11:07:36.274Z"
   },
+  "x7peeps.bot-world-cn@1.7.26": {
+    "commit": "9fbb14e6e6f2a59a8e7b3c9abe7d6d69828880b4",
+    "contentHash": "274cb20f8bb1bcdf4761506f46c8bbbb241e7b3b288a55bce5aa10d80553e24a",
+    "repoId": 1499615835,
+    "firstSeen": "2026-12-24T13:42:28.629Z"
+  },
   "x7peeps.bot-world-cn@1.7.7": {
     "commit": "6851284a206eb77e0e6b837044f2763ced26b1b5",
     "contentHash": "d8816cd77daf261faddb38b69a450a2437f9b1b9ca94393e67ccb8940671daf5",
@@ -32884,6 +32914,12 @@
     "contentHash": "f25cc7d568d5bf0ef74e3cae07f010569edc71f4d2d1f55400a1279a90a05982",
     "repoId": 1498372870,
     "firstSeen": "2026-12-15T21:43:30.823Z"
+  },
+  "yinbo-liao.workspace-team-relay@0.2.0": {
+    "commit": "1a57c4a2ec8365f60c49facbbd9675938654f092",
+    "contentHash": "9d8857083c2feadc5f71e482dfb5655247b9d2e3f08defffb79fc5f9d6d1329f",
+    "repoId": 1510164181,
+    "firstSeen": "2026-12-24T13:42:28.629Z"
   },
   "yjun1806.bot-flow@0.0.11": {
     "commit": "72751a7bcc6afb50c3e1095bd77ba846e20eba2b",
