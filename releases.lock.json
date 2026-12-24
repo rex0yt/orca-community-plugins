@@ -287,6 +287,12 @@
     "repoId": 1449267228,
     "firstSeen": "2026-12-23T10:42:40.879Z"
   },
+  "1am.agent-deck@1.2.1": {
+    "commit": "92c803893b24c0cdd9184aa5151d43dbd910d022",
+    "contentHash": "54000574efc3badf95671b7cc8e5b0ef4c0f67b19f0c649ff1592bd9dc3f7cc2",
+    "repoId": 1449267228,
+    "firstSeen": "2026-12-24T12:20:16.579Z"
+  },
   "1c-syntax.language-1c-bsl@1.0.1": {
     "commit": "2123dfd3b22e256c4287985ebac7083b60344cc3",
     "contentHash": "e017d395f231ac82a7fdb3f3b96963460751cecae6b54acf30c373c95be69daf",
@@ -1150,6 +1156,12 @@
     "contentHash": "726abc9bc5ae0990fda5ca142d2c4a719ee364d045acbe9db7830fd2fa9d316b",
     "repoId": 1509496664,
     "firstSeen": "2026-12-24T11:42:38.218Z"
+  },
+  "ahmadfauzanzw.9router-quota@0.2.4": {
+    "commit": "28fc2cfabe8767a32c05731f6dd477c85bc0f7ce",
+    "contentHash": "88d27f84e3c88674432bf111cdd14d1dc0b35a3ffc37abbfe72870da6dccbedb",
+    "repoId": 1509496664,
+    "firstSeen": "2026-12-24T12:20:16.579Z"
   },
   "ahmdirfnz.islah-prayer@0.1.0": {
     "commit": "818c23a5285299fc75dd10900a2e02a16c4cc9bb",
@@ -10552,6 +10564,12 @@
     "contentHash": "2421c542ffe0c966e3ead9c2d6a8abd98218a44247b3b8dad52b4b7e9ffaba85",
     "repoId": 1460268720,
     "firstSeen": "2026-11-16T21:13:46.802Z"
+  },
+  "flock-community.spyhop@0.8.1": {
+    "commit": "7481d99fdc0c4c5dfec43a7781a01f80b1146688",
+    "contentHash": "cd5c0cc8543e5772c03018264e25957cc6a7db399e2533be19585d9434970caf",
+    "repoId": 1509912832,
+    "firstSeen": "2026-12-24T12:20:16.579Z"
   },
   "floracat526.pm-pod@0.2.0": {
     "commit": "9b4932bc6a3386854b9ddbd569428889d1a5cffc",
@@ -31792,6 +31810,12 @@
     "contentHash": "6491e00123511572fb9220e350a374528a595cf2359871ce72ff2377b2b02c12",
     "repoId": 1509095083,
     "firstSeen": "2026-12-23T19:10:03.308Z"
+  },
+  "wwshuyu29-wq.launch-desk@1.2.0": {
+    "commit": "1899e4515b2ee7968317c2ca2a795fe15a4d4297",
+    "contentHash": "ddf03a4537917939cac0f3bdb75c24570dc775a80d62cc652713c2e8040de884",
+    "repoId": 1509095083,
+    "firstSeen": "2026-12-24T12:20:16.579Z"
   },
   "wwzz0314.python-editor@0.1.0": {
     "commit": "2f2e5347fec3b860e37c7cd4ca41b3a3e3242d6a",
