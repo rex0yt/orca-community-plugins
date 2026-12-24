@@ -293,6 +293,12 @@
     "repository": "afterthougt/orca-antigravity-themes",
     "firstSeen": "2026-12-21T08:42:14.508Z"
   },
+  "aftres.logideal": {
+    "repoId": 1510034674,
+    "ownerId": 129443994,
+    "repository": "aftres/logideal-orca",
+    "firstSeen": "2026-12-24T11:42:38.218Z"
+  },
   "agentguard-run.agentguard": {
     "repoId": 1484884909,
     "ownerId": 288498464,
@@ -2122,6 +2128,12 @@
     "ownerId": 26018152,
     "repository": "dennysan7/orca-task-overview",
     "firstSeen": "2026-12-22T19:09:02.048Z"
+  },
+  "denszh.colab-monitor": {
+    "repoId": 1510028556,
+    "ownerId": 72082506,
+    "repository": "Denszh/colab-monitor",
+    "firstSeen": "2026-12-24T11:42:38.218Z"
   },
   "desk36hq.quotamax": {
     "repoId": 1473499544,
