@@ -9125,6 +9125,12 @@
     "repoId": 1509754297,
     "firstSeen": "2026-12-24T08:42:48.913Z"
   },
+  "eleanore2018.multi-model-usage@0.2.0": {
+    "commit": "185d752cb62cf9ad1da945852d26ec04962380da",
+    "contentHash": "8f6775335fe833d7bd1c455f516cd18ae1b768d16e5e3aa20c0857018e44c88e",
+    "repoId": 1509754297,
+    "firstSeen": "2026-12-24T09:42:27.699Z"
+  },
   "eliasjnior.script-runner@1.2.0": {
     "commit": "83f7f82583a54b1fbf5a1191b0cc1195a1821161",
     "contentHash": "898376a04255b97afcd4e4860b42f04fd9f8ce5bc58b2d88d8e702307cf332f1",
@@ -12016,6 +12022,12 @@
     "contentHash": "6b17f2f4f295121e6157ab99750bbfe998f17670a4b8825a5173607301ed5266",
     "repoId": 1450798059,
     "firstSeen": "2026-12-24T09:09:18.786Z"
+  },
+  "hadisd.markdown-colorize@1.6.2": {
+    "commit": "b6d477001405ce5b6678e33f91c5d541c5a14534",
+    "contentHash": "99993436ae8decb6b3c036b3be980758b0055bd611a397500dcb001791f39dea",
+    "repoId": 1450798059,
+    "firstSeen": "2026-12-24T09:42:27.699Z"
   },
   "hadisd.moonlit-pastel@1.0.0": {
     "commit": "bd0fec5d66e1677eb128b6de7c165a7190545808",
@@ -32182,6 +32194,12 @@
     "contentHash": "890fd49fa379013efcadcd8b227c949c4cfb5860f2252147eef12df605dae531",
     "repoId": 1509839182,
     "firstSeen": "2026-12-24T09:09:18.786Z"
+  },
+  "xxlc.multi-scm@1.1.1": {
+    "commit": "4ac3cc2fc233ea05c5dd2e70af00700ae2afcefe",
+    "contentHash": "4fe6a2b65d408f100e16b8d21045e89179f82af0a16829df2751287fa9abf7ff",
+    "repoId": 1509839182,
+    "firstSeen": "2026-12-24T09:42:27.699Z"
   },
   "yakwu.feishu-bots@0.1.0": {
     "commit": "eb57d7c815a66208fc39991c67aa694765739363",
