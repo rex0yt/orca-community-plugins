@@ -5843,6 +5843,12 @@
     "repoId": 1502226434,
     "firstSeen": "2026-12-24T07:42:27.425Z"
   },
+  "chocologism.latex-revise-studio@1.4.3": {
+    "commit": "fdb87c80de56393be7928502890adac0761e3048",
+    "contentHash": "b5e0fa3911a26574d767654bd371b4f9d305e2c02adb5ff814ac8bf1e5811066",
+    "repoId": 1502226434,
+    "firstSeen": "2026-12-24T08:20:55.155Z"
+  },
   "choihjin.agent-haptics@0.1.0": {
     "commit": "3c4c89dbb5c44c168eb6fb6527c136356d3fa0b3",
     "contentHash": "79270c4ccb196d88ce38d5db8b9865306487e83307ad8baee8f2de83b0b4eb80",
@@ -17117,6 +17123,12 @@
     "repoId": 1495987098,
     "firstSeen": "2026-12-24T08:10:09.047Z"
   },
+  "liwiec.token-pulse@0.6.1": {
+    "commit": "06d61358cdd7fcb7d60a906586ab014e8f47bfc8",
+    "contentHash": "f00c693744a356c5d8141f2a190338fc5e5b9c7c2c0921ffea68ccfd9d317911",
+    "repoId": 1495987098,
+    "firstSeen": "2026-12-24T08:20:55.155Z"
+  },
   "lixeo.bots-context-hub@0.10.0": {
     "commit": "cd909ca6c1e196717e7edac1211795fbed65684b",
     "contentHash": "f6b3dfdd0af334c1cdb304dbc943f30d0a593e663fddd39f1fe43aa36abed452",
@@ -24070,6 +24082,12 @@
     "contentHash": "df20e382540f3e3d8e4ee16c6ba48c8dce16d9deb84fda8caeb5483431a0fa34",
     "repoId": 1488081547,
     "firstSeen": "2026-12-22T09:42:49.162Z"
+  },
+  "posaune0423.pstack-orca@0.1.7": {
+    "commit": "673c2eff718d4c92002efca67354c213da9168a4",
+    "contentHash": "9fc42409aab4fb43dbfaedd8e3dcb3da7ef310690945fc6d0ebcf3a9e3cd2041",
+    "repoId": 1488081547,
+    "firstSeen": "2026-12-24T08:20:55.155Z"
   },
   "pr1p.inky@1.0.0": {
     "commit": "83be43007d3c6eb8fdaf665ea7aa74d2625cfc76",
@@ -32440,6 +32458,12 @@
     "contentHash": "451a1ba82f1648a5c4c666f6d9d1b2b39b203f1205084ea03ae859125422395a",
     "repoId": 1509585523,
     "firstSeen": "2026-12-24T07:10:38.590Z"
+  },
+  "yetiz-org.database-tools@0.5.0": {
+    "commit": "8236045d5eb81e44144630142db51fac1d457cc3",
+    "contentHash": "5039c4c86950566defd5ac1b4030e5b44ab3cbb0426c6bf4e56ae652e5e2d125",
+    "repoId": 1509585523,
+    "firstSeen": "2026-12-24T08:20:55.155Z"
   },
   "yhwucn12-cell.visual-canvas@0.3.0": {
     "commit": "d7f8ecd877398d5e31e34ff7bf8e427c16b8deb5",
