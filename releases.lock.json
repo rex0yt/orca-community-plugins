@@ -12665,6 +12665,12 @@
     "repoId": 1510105761,
     "firstSeen": "2026-12-24T15:39:56.658Z"
   },
+  "hgcsama-ctrl.splitclip@0.3.1": {
+    "commit": "bbd186adac68046b315c8dd16d57dc346ec34e6a",
+    "contentHash": "1c85985cb6455422c6d69e0081a932f699cbe06a91f2752dffa635f3774edff3",
+    "repoId": 1510105761,
+    "firstSeen": "2026-12-24T18:07:27.178Z"
+  },
   "hi5on9.tree-finder@0.6.0": {
     "commit": "acc53bda9c11b5b70591ec0ec941709a8147ecaf",
     "contentHash": "f12b7a2e6d06d11f6e9d5be14cbf921b058a683f1253bed8034c001e599767e5",
@@ -26009,6 +26015,12 @@
     "repoId": 1451877372,
     "firstSeen": "2026-12-16T18:16:48.566Z"
   },
+  "rr235.power-sessions@0.3.0": {
+    "commit": "a49b157cbae072cebdbe1be5693ca651ed79b32b",
+    "contentHash": "24370c28823c7b653b16331712a3c1d21ebdde73575157978635dbd0287c9591",
+    "repoId": 1451877372,
+    "firstSeen": "2026-12-24T18:07:27.178Z"
+  },
   "rr235.task-launcher@0.1.0": {
     "commit": "e0e89ede4e2843e9077eadc5c9fa241fd441e0f3",
     "contentHash": "af3aea867bd01d077096b0d52524d7074cf7384ee3aa44631757105700fc6204",
@@ -32992,6 +33004,12 @@
     "contentHash": "3cb0edf4168340121060df59eab0cd0a99c52928a80691d980ebf14a755127ca",
     "repoId": 1432367082,
     "firstSeen": "2026-12-22T13:28:40.417Z"
+  },
+  "yeleup.agent-queue@0.3.16": {
+    "commit": "8f1edb045909c3544de9c1ed44e86b73bbb30ac4",
+    "contentHash": "13be812542bf18ec32a3af069eb6dd711a5c62ed57d1c7cc2218878104a12d66",
+    "repoId": 1432367082,
+    "firstSeen": "2026-12-24T18:07:27.178Z"
   },
   "yeleup.agent-queue@0.3.2": {
     "commit": "2d0db22757d38e582b7c1038160d5edf03bf62d8",
