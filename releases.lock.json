@@ -12599,6 +12599,12 @@
     "repoId": 1510105761,
     "firstSeen": "2026-12-24T14:10:18.960Z"
   },
+  "hgcsama-ctrl.splitclip@0.2.2": {
+    "commit": "9e9793ab3e102575973a2090d78d811d08675e93",
+    "contentHash": "530942471652b772b4ab6494dad7bb01836ae4feca4e21855bac2e97fbd45cb5",
+    "repoId": 1510105761,
+    "firstSeen": "2026-12-24T14:42:44.964Z"
+  },
   "hi5on9.tree-finder@0.6.0": {
     "commit": "acc53bda9c11b5b70591ec0ec941709a8147ecaf",
     "contentHash": "f12b7a2e6d06d11f6e9d5be14cbf921b058a683f1253bed8034c001e599767e5",
@@ -32243,6 +32249,12 @@
     "repoId": 1499615835,
     "firstSeen": "2026-12-24T13:42:28.629Z"
   },
+  "x7peeps.bot-world-cn@1.7.27": {
+    "commit": "b49ba10f30bd022a7ed6beda86f5650132ae789d",
+    "contentHash": "d438f80224b6adeac4423f705cf17e19937220c86d675a6e91a3f40c38ae2cd4",
+    "repoId": 1499615835,
+    "firstSeen": "2026-12-24T14:42:44.964Z"
+  },
   "x7peeps.bot-world-cn@1.7.7": {
     "commit": "6851284a206eb77e0e6b837044f2763ced26b1b5",
     "contentHash": "d8816cd77daf261faddb38b69a450a2437f9b1b9ca94393e67ccb8940671daf5",
@@ -32998,6 +33010,12 @@
     "contentHash": "9d8857083c2feadc5f71e482dfb5655247b9d2e3f08defffb79fc5f9d6d1329f",
     "repoId": 1510164181,
     "firstSeen": "2026-12-24T13:42:28.629Z"
+  },
+  "yinbo-liao.workspace-team-relay@0.2.1": {
+    "commit": "35c1f1b57f91c820c2dcdaed9fdf0ed453684fb3",
+    "contentHash": "8093301c2b1e8de8a68f2916428911a9349b67f3f0f9324dbb5517c06ac68850",
+    "repoId": 1510164181,
+    "firstSeen": "2026-12-24T14:42:44.964Z"
   },
   "yjun1806.bot-flow@0.0.11": {
     "commit": "72751a7bcc6afb50c3e1095bd77ba846e20eba2b",
