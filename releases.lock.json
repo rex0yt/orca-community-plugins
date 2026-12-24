@@ -1091,6 +1091,12 @@
     "repoId": 1485479252,
     "firstSeen": "2026-12-22T16:11:42.547Z"
   },
+  "ahmadfauzanzw.9router-quota@0.1.0": {
+    "commit": "6eb1774f156b9251e9f1893a8c6e8d1337831c9c",
+    "contentHash": "ad1e7ead5ef0dd47b392b75e9caf21b5295ef9ddf2094b56f75607f35b6af9ba",
+    "repoId": 1509496664,
+    "firstSeen": "2026-12-24T02:42:16.626Z"
+  },
   "ahmdirfnz.islah-prayer@0.1.0": {
     "commit": "818c23a5285299fc75dd10900a2e02a16c4cc9bb",
     "contentHash": "f542d7d3412262635585e4b734155ace64716b50880288374c7e59ad59166661",
@@ -5710,6 +5716,12 @@
     "contentHash": "16726dfa65f063c10c63538602a711faaa574b530fee8e7765168bcaa73aa64b",
     "repoId": 1502226434,
     "firstSeen": "2026-12-24T02:20:00.871Z"
+  },
+  "chocologism.latex-revise-studio@1.1.2": {
+    "commit": "0aff9b10d02b79fe2a4e2430459f4b28cd9c226d",
+    "contentHash": "6cc664d7d00d46559d886dceaea73a40e03e4e7793c11f012c24d8ea910638be",
+    "repoId": 1502226434,
+    "firstSeen": "2026-12-24T02:42:16.626Z"
   },
   "choihjin.agent-haptics@0.1.0": {
     "commit": "3c4c89dbb5c44c168eb6fb6527c136356d3fa0b3",
@@ -21761,6 +21773,12 @@
     "repoId": 1508161217,
     "firstSeen": "2026-12-24T02:08:42.872Z"
   },
+  "nikitaherndlhofer.dotnet-navigation@1.0.3": {
+    "commit": "b63922b4af2ccdce55b340c2af40762c63bcff61",
+    "contentHash": "446094b16caa903a50c49220c642b006f0de048a55d4349bc2e095ad6bc029b7",
+    "repoId": 1508161217,
+    "firstSeen": "2026-12-24T02:42:16.626Z"
+  },
   "nikolasgannon.swarm-visualiser@0.4.2": {
     "commit": "1ebd338c8a7cd7659fa6018f91bbf6aa6a63bbb7",
     "contentHash": "f705a3b27fdd1f5ee990385c1fab3edead1f68732ba14282546c21206317a885",
@@ -24880,6 +24898,12 @@
     "contentHash": "3021696c62e2d88cf47839a59a70aada26edb10bf285c2f8afd12c81aebc04e8",
     "repoId": 1508633607,
     "firstSeen": "2026-12-24T01:42:51.459Z"
+  },
+  "robinkit.agy-quota@0.5.7": {
+    "commit": "fa4e5460d2f37f88593793af328157bd74a182da",
+    "contentHash": "ae3296c58b0dfa7c1851bf20b463982cefded94156418db30a3fb4257d24abce",
+    "repoId": 1508633607,
+    "firstSeen": "2026-12-24T02:42:16.626Z"
   },
   "robinkit.mihomo-deck@0.1.0": {
     "commit": "d452e1545e3e9ef1db71bab05d46bc923726f0cc",
@@ -30382,6 +30406,12 @@
     "contentHash": "227eee3cdb812248722e2826d6d550afe1293bcae9756aae345c26aaf2718766",
     "repoId": 1500074142,
     "firstSeen": "2026-12-24T02:20:00.871Z"
+  },
+  "wilsonliu123.bot-fleet@0.8.0": {
+    "commit": "994a4fca293e98f6b17c6d41112aa85256594014",
+    "contentHash": "ccd2657de23cfe9c96c056db8a1ffadcb8525eb40d3b3c1c5bc0537a61805948",
+    "repoId": 1500074142,
+    "firstSeen": "2026-12-24T02:42:16.626Z"
   },
   "wilsonliu123.token-pulse@0.1.1": {
     "commit": "6c3938114aadbc0ffa383c19dfe5a99df0b0148d",
