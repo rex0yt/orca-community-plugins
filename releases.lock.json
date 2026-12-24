@@ -32423,6 +32423,12 @@
     "repoId": 1499615835,
     "firstSeen": "2026-12-24T18:20:36.812Z"
   },
+  "x7peeps.bot-world-cn@1.7.29": {
+    "commit": "acddfc98d7c8eadee42619aa14d7f9fcb11ba0bd",
+    "contentHash": "e03ed39c388a77e2d8a9ac5297dcfcbc483ad31efa3f8caa20b2d3b212530888",
+    "repoId": 1499615835,
+    "firstSeen": "2026-12-24T19:18:25.021Z"
+  },
   "x7peeps.bot-world-cn@1.7.7": {
     "commit": "6851284a206eb77e0e6b837044f2763ced26b1b5",
     "contentHash": "d8816cd77daf261faddb38b69a450a2437f9b1b9ca94393e67ccb8940671daf5",
