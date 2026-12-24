@@ -5,6 +5,12 @@
     "repoId": 1510124724,
     "firstSeen": "2026-12-24T13:16:08.637Z"
   },
+  "0xgsvs.aeri-remote@0.2.0": {
+    "commit": "e3eeb1d2718c9feade40de6a9c87775855ac17b0",
+    "contentHash": "4b3a9c560527f389171511db0dbc6c01c34b3ee348418e71a9bb5ddc8f70582c",
+    "repoId": 1510124724,
+    "firstSeen": "2026-12-24T14:23:22.916Z"
+  },
   "0xnicholasy.agent-board@0.1.0": {
     "commit": "c153beb08a097139dd9b57266631c9aa243ec6d5",
     "contentHash": "88fe373ae3acb0a3d84cfcf0ee90f37be89346244314270277b5964d30812f1b",
@@ -298,6 +304,12 @@
     "contentHash": "54000574efc3badf95671b7cc8e5b0ef4c0f67b19f0c649ff1592bd9dc3f7cc2",
     "repoId": 1449267228,
     "firstSeen": "2026-12-24T12:20:16.579Z"
+  },
+  "1am.agent-deck@1.2.2": {
+    "commit": "2a545a84f94089d451fbb6e45df058b78e971514",
+    "contentHash": "da5336df7f278bd9342e2f7b6310e5275b33b9b2ae819682f8155115b9e3a34c",
+    "repoId": 1449267228,
+    "firstSeen": "2026-12-24T14:23:22.916Z"
   },
   "1c-syntax.language-1c-bsl@1.0.1": {
     "commit": "2123dfd3b22e256c4287985ebac7083b60344cc3",
@@ -3706,6 +3718,12 @@
     "contentHash": "815312f943a4e166b10b7dbf0ca0c12df676e3ad8cc234160211bfa86fb4ddbd",
     "repoId": 1500548374,
     "firstSeen": "2026-12-18T15:10:33.943Z"
+  },
+  "bejibxeop.darcula-solid-syntax@0.3.0": {
+    "commit": "344e914bacfb77b4166c2537cbff25135794efe5",
+    "contentHash": "be2b53cc8318c5d420647ee64dbb475897ce3e4ce7e470fa45e43f23f9d392d8",
+    "repoId": 1500548374,
+    "firstSeen": "2026-12-24T14:23:22.916Z"
   },
   "bejibxeop.darcula-solid-theme@1.0.8": {
     "commit": "2e802cbb4718cce0ecc51afae04d35dcb8efe6d5",
@@ -16654,6 +16672,12 @@
     "contentHash": "653e6abb51aa40eba148f857f67f5f46c971c4de96c890e1eb6d292221bfe13b",
     "repoId": 1508356717,
     "firstSeen": "2026-12-24T10:42:31.531Z"
+  },
+  "lenychang.codex-account-rotator@0.3.0": {
+    "commit": "fd4383d2914f2c582a2ffab0274a5d6b4b8f6ec0",
+    "contentHash": "2a5b4d71e58575a0ed11db2aca0622f1cff22c82ec8f158d270a6629648b938b",
+    "repoId": 1508356717,
+    "firstSeen": "2026-12-24T14:23:22.916Z"
   },
   "leo-ni88.agent-island@1.0.2": {
     "commit": "899142839e93180848d7a5f8dac88f7b269e4169",
