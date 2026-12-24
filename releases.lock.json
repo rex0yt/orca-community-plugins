@@ -11,6 +11,12 @@
     "repoId": 1510124724,
     "firstSeen": "2026-12-24T14:23:22.916Z"
   },
+  "0xgsvs.aeri-remote@0.3.0": {
+    "commit": "9fb568f65799da0c4be9c43d50ffc30abe99b985",
+    "contentHash": "a85c43fdcfd0b801ee08ee3d9402ac4f421681b9847095ed180fe9bde90929da",
+    "repoId": 1510124724,
+    "firstSeen": "2026-12-24T15:52:09.306Z"
+  },
   "0xnicholasy.agent-board@0.1.0": {
     "commit": "c153beb08a097139dd9b57266631c9aa243ec6d5",
     "contentHash": "88fe373ae3acb0a3d84cfcf0ee90f37be89346244314270277b5964d30812f1b",
@@ -1624,6 +1630,12 @@
     "contentHash": "b6473358dd0992e40f388650e1c9c326e0604032c6ebad9637c230019f19dbcd",
     "repoId": 1455004184,
     "firstSeen": "2026-12-07T19:10:25.592Z"
+  },
+  "alexdemzz.rebots@1.0.0": {
+    "commit": "2c453f854389f00f2f44b5ecd056c85c3db2a8b2",
+    "contentHash": "7ca7653bb116261aa8f3d27c66ce30b9cd62569a8b4cd6984015fd3060e9b279",
+    "repoId": 1510312091,
+    "firstSeen": "2026-12-24T15:52:09.306Z"
   },
   "alexesprit.clock@0.1.1": {
     "commit": "9860ea565a3189f7d5b8dba685daea460db2322b",
