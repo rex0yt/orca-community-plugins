@@ -22871,6 +22871,12 @@
     "repoId": 1507621333,
     "firstSeen": "2026-12-24T17:42:51.829Z"
   },
+  "notice-cx.ntasks@0.3.4": {
+    "commit": "7786bcb76c77608a8ef1fb010ac058e984f1cdd3",
+    "contentHash": "6ee493b063965ead58575f4e449742510abea62907f2c34cab50cb10c4eca900",
+    "repoId": 1507621333,
+    "firstSeen": "2026-12-24T20:42:36.043Z"
+  },
   "novarave.model-router@1.0.0": {
     "commit": "6adb7bd48cfeed6a78ddf66961ef9386bdef58ac",
     "contentHash": "36884e860a0937bef04ddf97e813a7e937dd9969e984757ef966d1282dad0664",
