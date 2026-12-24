@@ -7778,6 +7778,12 @@
     "repository": "swak-inc/orca-swak-markdown",
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "sxin0.tab-jump": {
+    "repoId": 1509517386,
+    "ownerId": 29392026,
+    "repository": "sxin0/orca-tab-jump",
+    "firstSeen": "2026-12-24T07:10:38.590Z"
+  },
   "syharipf.antigravity-rotator": {
     "repoId": 1458871008,
     "ownerId": 154748261,
@@ -8155,6 +8161,12 @@
     "ownerId": 42790398,
     "repository": "tourbut/orca-helm",
     "firstSeen": "2026-11-07T08:13:00.007Z"
+  },
+  "toxiang.gradianto-deep-ocean": {
+    "repoId": 1509515691,
+    "ownerId": 37148721,
+    "repository": "Toxiang/Gradianto-deep-ocean",
+    "firstSeen": "2026-12-24T07:10:38.590Z"
   },
   "truongthanhquan.cloudflare-relay": {
     "repoId": 1467387124,
