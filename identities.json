@@ -3242,6 +3242,12 @@
     "repository": "goluter/orca-prober",
     "firstSeen": "2026-12-23T08:19:59.869Z"
   },
+  "goluter.zapp": {
+    "repoId": 1509628260,
+    "ownerId": 35182238,
+    "repository": "goluter/orca-zapp",
+    "firstSeen": "2026-12-24T05:09:24.600Z"
+  },
   "gongxliang.claude-paper": {
     "repoId": 1450372557,
     "ownerId": 174983892,
@@ -8426,6 +8432,12 @@
     "repository": "wahaha1024/inkstone-orca",
     "firstSeen": "2026-11-14T16:13:50.148Z"
   },
+  "wahaha1024.oh-my-token": {
+    "repoId": 1509616330,
+    "ownerId": 61113260,
+    "repository": "wahaha1024/OhMyToken",
+    "firstSeen": "2026-12-24T05:09:24.600Z"
+  },
   "wallowbear.pixel-office": {
     "repoId": 1498921703,
     "ownerId": 1463755,
@@ -8869,6 +8881,12 @@
     "ownerId": 85864510,
     "repository": "yeonjin1357/orca-line-blame",
     "firstSeen": "2026-11-12T02:18:53.360Z"
+  },
+  "yetiz-org.database-tools": {
+    "repoId": 1509585523,
+    "ownerId": 18367181,
+    "repository": "yetiz-org/orca-database-tool",
+    "firstSeen": "2026-12-24T05:09:24.600Z"
   },
   "yhwucn12-cell.visual-canvas": {
     "repoId": 1500499066,

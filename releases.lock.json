@@ -11069,6 +11069,18 @@
     "repoId": 1508301207,
     "firstSeen": "2026-12-24T03:18:11.396Z"
   },
+  "goluter.prober@0.3.1": {
+    "commit": "6db8c9946aafd38ae1667ff83b5633260e80e683",
+    "contentHash": "a2e54092087e57def366f522753063f1ad019a9c6576132f0c3159b33f5ed9d6",
+    "repoId": 1508301207,
+    "firstSeen": "2026-12-24T05:09:24.600Z"
+  },
+  "goluter.zapp@0.1.0": {
+    "commit": "9f7afd77c28cb5ec79582bcfd1fcfb1764a46f01",
+    "contentHash": "5d119ead19a7cb838349fb0584844ad3d632c8851a8cabf42ff11a2ed6f61a1c",
+    "repoId": 1509628260,
+    "firstSeen": "2026-12-24T05:09:24.600Z"
+  },
   "gongxliang.claude-paper@0.1.1": {
     "commit": "bff83e4a6ae72804a000894fc25c2eca075efe11",
     "contentHash": "72d6ad8680d57393d34d38abd0d3d8a69dbe764743639e33209b106e879bcc50",
@@ -26045,6 +26057,12 @@
     "repoId": 1506731973,
     "firstSeen": "2026-12-22T08:23:20.787Z"
   },
+  "selenehyun.verdict@0.10.0": {
+    "commit": "253539b9b85cbbf37f38bb92e66f199d0b9b8761",
+    "contentHash": "18cd8190f9b888984d1048ed8bc9ee1ca861f266d687dfed308a527fdeb52636",
+    "repoId": 1501468882,
+    "firstSeen": "2026-12-24T05:09:24.600Z"
+  },
   "selenehyun.verdict@0.4.2": {
     "commit": "ed9513ff84a00c5f3bd91d4708e250629255567a",
     "contentHash": "40d8d36bd914f20b0f900484cf395e8acdd418fc046849e6a93251103e2b55f2",
@@ -30005,6 +30023,12 @@
     "repoId": 1457921937,
     "firstSeen": "2026-12-16T09:08:42.136Z"
   },
+  "wahaha1024.oh-my-token@1.2.0": {
+    "commit": "66d70657aecd3f44dc1383b1197e73bab9b1cee4",
+    "contentHash": "e0fe5b07f4687197066e8be331bb55e1b14e5080710a40353a8e7c0a7bcefa75",
+    "repoId": 1509616330,
+    "firstSeen": "2026-12-24T05:09:24.600Z"
+  },
   "wallowbear.pixel-office@0.2.0": {
     "commit": "613dfa9cd5c363fc347b3c390303f003d394535f",
     "contentHash": "9a314eee77cb47b39486d540971ba61ab99af877bee412aac3350ec007e1f3b4",
@@ -32104,6 +32128,12 @@
     "contentHash": "1891cc66e58bd5bb1ce1db64166c155c8151c1f787e199ab2d77398a0c704b9f",
     "repoId": 1454717156,
     "firstSeen": "2026-11-13T00:35:20.128Z"
+  },
+  "yetiz-org.database-tools@0.1.0": {
+    "commit": "83fe282c388f6ff29e968d6e3f6e876a95590eb9",
+    "contentHash": "56b4354354ca1e81ce592df8c56b91f53e695ba20a469976feb854dba46ec822",
+    "repoId": 1509585523,
+    "firstSeen": "2026-12-24T05:09:24.600Z"
   },
   "yhwucn12-cell.visual-canvas@0.3.0": {
     "commit": "d7f8ecd877398d5e31e34ff7bf8e427c16b8deb5",
