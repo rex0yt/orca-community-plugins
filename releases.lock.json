@@ -10643,6 +10643,12 @@
     "repoId": 1497272758,
     "firstSeen": "2026-12-22T16:20:29.838Z"
   },
+  "filipemarruda.cofre@0.1.0": {
+    "commit": "b71602a7b39319eebf7429e1d733686626d3ee06",
+    "contentHash": "a13f718c6abffde9927cbdc22ec14f03645be34bb8cc5032fcd685dbf356412b",
+    "repoId": 1510619290,
+    "firstSeen": "2026-12-24T21:17:12.544Z"
+  },
   "fireworkofsummer.smart-chat-namer@1.0.0": {
     "commit": "138a03ea41eb3ca8f25cd41ffd2e0a0729390a94",
     "contentHash": "c3d28f9f776723c7e301ec53b40610669d9f914e90c82b488a3c315764cf5e08",
