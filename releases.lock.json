@@ -5033,6 +5033,12 @@
     "repoId": 1477785268,
     "firstSeen": "2026-12-23T22:17:11.756Z"
   },
+  "cedarloom.cedarloom@0.13.2": {
+    "commit": "3de96a72531407a33df293ce9cb01bff2d60025f",
+    "contentHash": "1160247c9f44ea9a08ae06eafe35c37c2755b97c6181b73c881b828afbd97454",
+    "repoId": 1477785268,
+    "firstSeen": "2026-12-24T19:08:54.172Z"
+  },
   "cedarloom.cswap@0.2.0": {
     "commit": "f9b10dcc7ae0b1a49446baaac0d105b2431579da",
     "contentHash": "1e9e7c9cba03f09ddcb1ffcb7bfb61f864aaf0b0ba8f1dc996e048b3c6c775af",
@@ -8602,6 +8608,12 @@
     "contentHash": "eaa087f21f66b3f31e7ead180dd43a4a74c8d2d06226c61194c5930946e8fc73",
     "repoId": 1461364184,
     "firstSeen": "2026-11-17T12:20:52.001Z"
+  },
+  "draftvm.draftvm@0.1.0": {
+    "commit": "73ed79ea10b777ae871dc35cdd10eb76d3fc2a6b",
+    "contentHash": "a1c4d32308798404fff2428606ab5e2c9dbbf3f43d96c011adb78fada21d7cbd",
+    "repoId": 1510526955,
+    "firstSeen": "2026-12-24T19:08:54.172Z"
   },
   "drecchia.http-bridge@0.1.0": {
     "commit": "f6c0626da8d9c97bb503b7059779230616ff9695",
@@ -24605,6 +24617,12 @@
     "repoId": 1488081547,
     "firstSeen": "2026-12-24T08:20:55.155Z"
   },
+  "poususer.chat-history@0.6.0": {
+    "commit": "131cc7c726ffffedba258434725caed4e975a9a6",
+    "contentHash": "fac43012cd4d545577dd0eb421e24fe3f9b1adf0726a6b16c327a01572a9c3c7",
+    "repoId": 1510493252,
+    "firstSeen": "2026-12-24T19:08:54.172Z"
+  },
   "poususer.video-reader@0.4.7": {
     "commit": "eb859e4f870ffcc026cb108bbbce43bb264c5763",
     "contentHash": "34d68e9e3f04119ee82269ce83089762f14df145d503102e21d262f3a52613d4",
@@ -31174,6 +31192,12 @@
     "contentHash": "e399bc90736bf925ea8c988f4899a8804a7382b6005964ba06be12c9347da69b",
     "repoId": 1509810650,
     "firstSeen": "2026-12-24T08:10:09.047Z"
+  },
+  "weshipwork.blood@0.1.1": {
+    "commit": "3a00221213ca361fd080ffde17a649792c3e0fa7",
+    "contentHash": "8e2d0d9965411cc5f6f157fa460f427367de3a8ca61806b58d58485338183ca3",
+    "repoId": 1509810650,
+    "firstSeen": "2026-12-24T19:08:54.172Z"
   },
   "whitepage.dungeon-guild@0.1.0": {
     "commit": "e980e9993731789aef219e38396a70ff68d5fb4f",

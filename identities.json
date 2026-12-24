@@ -2399,6 +2399,12 @@
     "repository": "dr-xjx/orca-session-progress",
     "firstSeen": "2026-11-17T12:20:52.001Z"
   },
+  "draftvm.draftvm": {
+    "repoId": 1510526955,
+    "ownerId": 347134263,
+    "repository": "DraftVM/orca-plugin",
+    "firstSeen": "2026-12-24T19:08:54.172Z"
+  },
   "drecchia.http-bridge": {
     "repoId": 1504780928,
     "ownerId": 5439830,
@@ -6649,6 +6655,12 @@
     "ownerId": 49933188,
     "repository": "posaune0423/pstack-orca",
     "firstSeen": "2026-12-12T13:08:51.096Z"
+  },
+  "poususer.chat-history": {
+    "repoId": 1510493252,
+    "ownerId": 127858733,
+    "repository": "poususer/orca-chat-history",
+    "firstSeen": "2026-12-24T19:08:54.172Z"
   },
   "poususer.video-reader": {
     "repoId": 1509471163,
