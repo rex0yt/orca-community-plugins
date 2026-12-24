@@ -2507,6 +2507,12 @@
     "repository": "eldridgeh/keel",
     "firstSeen": "2026-12-21T06:10:07.369Z"
   },
+  "eleanore2018.multi-model-usage": {
+    "repoId": 1509754297,
+    "ownerId": 46187600,
+    "repository": "Eleanore2018/orca-usage-dashboard",
+    "firstSeen": "2026-12-24T08:42:48.913Z"
+  },
   "eliasjnior.script-runner": {
     "repoId": 1445830071,
     "ownerId": 5036316,
@@ -8887,6 +8893,12 @@
     "ownerId": 182128489,
     "repository": "xuny-2718/orca-document-review",
     "firstSeen": "2026-12-23T10:09:31.960Z"
+  },
+  "xxlc.multi-scm": {
+    "repoId": 1509839182,
+    "ownerId": 97143415,
+    "repository": "XXLC/orca-multi-scm",
+    "firstSeen": "2026-12-24T08:42:48.913Z"
   },
   "yakwu.feishu-bots": {
     "repoId": 1488134976,
