@@ -8813,6 +8813,12 @@
     "repoId": 1502666452,
     "firstSeen": "2026-12-19T11:09:48.489Z"
   },
+  "dzyamon.ai-account-by-project@0.6.5": {
+    "commit": "d010f57fca6fdc83af16fabd91a8923c5ef2f75b",
+    "contentHash": "34ba751c7f07e640b8fa11673c5fa930ba9b66e1ef7372296e230f4896e73438",
+    "repoId": 1502666452,
+    "firstSeen": "2026-12-24T10:42:31.531Z"
+  },
   "ebbop.italiano@1.4.255": {
     "commit": "76e40ef5b8749ac982fab4b74bb2f65e5f104ecf",
     "contentHash": "d8399cdfc10f16a8da74b6dc4230b04693194568fc229f73d46041cd38ecc5de",
@@ -16445,6 +16451,12 @@
     "repoId": 1508356717,
     "firstSeen": "2026-12-23T08:42:24.997Z"
   },
+  "lenychang.codex-account-rotator@0.2.0": {
+    "commit": "6481af9e51ab124e3c4546a75441da0f1aed5d10",
+    "contentHash": "653e6abb51aa40eba148f857f67f5f46c971c4de96c890e1eb6d292221bfe13b",
+    "repoId": 1508356717,
+    "firstSeen": "2026-12-24T10:42:31.531Z"
+  },
   "leo-ni88.agent-island@1.0.2": {
     "commit": "899142839e93180848d7a5f8dac88f7b269e4169",
     "contentHash": "c4ec885006334bf77bbbf609ac2de206bdf806ed1c7a2bab2d0a702c7915c19e",
@@ -17512,6 +17524,12 @@
     "contentHash": "4d6eaa166eff19343a7b5b2867d368342509e735683f1adee9b98fd21e97bf59",
     "repoId": 1486764824,
     "firstSeen": "2026-12-18T04:17:21.930Z"
+  },
+  "loopling-ai.loopling@1.0.0": {
+    "commit": "8e22e191daf70370f66a88c05a4db0fb2d8ced7f",
+    "contentHash": "e7c12e14a77ccaff85de9fd1ac7a4e853bce3af270deaed6269074e8121d85ee",
+    "repoId": 1509219274,
+    "firstSeen": "2026-12-24T10:42:31.531Z"
   },
   "loqiu.wechat-binding@0.1.1": {
     "commit": "2cdd2a2d030bca6cf0d0a35c8fa4bcd2b6c39d83",
