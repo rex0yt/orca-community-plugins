@@ -3479,6 +3479,12 @@
     "repoId": 1508115938,
     "firstSeen": "2026-12-24T04:24:04.239Z"
   },
+  "bbookki.git-lines@0.14.2": {
+    "commit": "c9a3417b7caf26472d473f69b4ef77332dfc994d",
+    "contentHash": "3db799f7f9b0285c8c8b1af17c28858831af6441789720651fc614f7f86f7ad2",
+    "repoId": 1508115938,
+    "firstSeen": "2026-12-24T04:42:36.099Z"
+  },
   "bbookki.git-lines@0.9.0": {
     "commit": "a4a204de8a69cc36146abf8fd3870ce5b95a12ae",
     "contentHash": "9cd9035a8424b54392b10d5f083aa5b4f51b9708858fc3eac09ad9ee35d68aa9",
