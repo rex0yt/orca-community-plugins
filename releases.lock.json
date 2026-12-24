@@ -2111,6 +2111,12 @@
     "repoId": 1489655985,
     "firstSeen": "2026-12-09T11:18:59.544Z"
   },
+  "anhvangiang.neovim@0.5.0": {
+    "commit": "20391912ef4afb73082880ffa6536bc89f9af173",
+    "contentHash": "89c433fc7036318213ce2b4a02d5b72f683615b0380380c4c48181c23f9a8668",
+    "repoId": 1489655985,
+    "firstSeen": "2026-12-24T15:39:56.658Z"
+  },
   "aniket-508.monid@0.1.1": {
     "commit": "0256150329b363d4a3f7cbebc190b7da50f64626",
     "contentHash": "6018fab264b4ddc8ce64fe06be173a8716f364c8571aaad69363a1319e41f622",
@@ -12604,6 +12610,12 @@
     "contentHash": "530942471652b772b4ab6494dad7bb01836ae4feca4e21855bac2e97fbd45cb5",
     "repoId": 1510105761,
     "firstSeen": "2026-12-24T14:42:44.964Z"
+  },
+  "hgcsama-ctrl.splitclip@0.3.0": {
+    "commit": "1638990d69b23abae646fbc134f4ca6c303666a9",
+    "contentHash": "6f40637d446abd1659352104711780c98dcba33d495bb708fb53496f48a9ac3e",
+    "repoId": 1510105761,
+    "firstSeen": "2026-12-24T15:39:56.658Z"
   },
   "hi5on9.tree-finder@0.6.0": {
     "commit": "acc53bda9c11b5b70591ec0ec941709a8147ecaf",
@@ -31228,6 +31240,12 @@
     "contentHash": "c9d6c6603779ee36e2c15c80bb3f46f7b00c171f5394b40c15527794c8e5ad13",
     "repoId": 1480328558,
     "firstSeen": "2026-12-23T08:19:59.869Z"
+  },
+  "williamscohen.feishu-bridge@1.0.0": {
+    "commit": "270befc28e80277200001686042cf3982d00240d",
+    "contentHash": "0b626bac2cd461b800380ec4f0f50bd2cbc5cd9f9d18946f983efe3d6f1e252b",
+    "repoId": 1480328558,
+    "firstSeen": "2026-12-24T15:39:56.658Z"
   },
   "williamwxz.bot-for-orca@0.1.4": {
     "commit": "3a9eda639bad9273e12d47d325b41d819c32fb35",
