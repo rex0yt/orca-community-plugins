@@ -1211,6 +1211,12 @@
     "repository": "BoyVjpCoDon/orca-source-control",
     "firstSeen": "2026-12-18T07:07:12.911Z"
   },
+  "braposo.boatyard": {
+    "repoId": 1505571680,
+    "ownerId": 38172,
+    "repository": "braposo/boatyard",
+    "firstSeen": "2026-12-24T00:33:02.217Z"
+  },
   "brekit.kanban-for-bot": {
     "repoId": 1483496319,
     "ownerId": 155304101,
@@ -6535,6 +6541,12 @@
     "ownerId": 68423627,
     "repository": "quddlr9015/ai-token-ranking",
     "firstSeen": "2026-11-30T09:23:16.057Z"
+  },
+  "quibusus.flow-status": {
+    "repoId": 1509376153,
+    "ownerId": 965671,
+    "repository": "quibusus/orca-flow-status",
+    "firstSeen": "2026-12-24T00:33:02.217Z"
   },
   "quocnguyenx43.claude-session-outline": {
     "repoId": 1494740645,
