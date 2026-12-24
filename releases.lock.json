@@ -1,4 +1,10 @@
 {
+  "0xgsvs.aeri-remote@0.1.0": {
+    "commit": "1b1af12f0b5621987b8f63b9a17f26a14efe91e4",
+    "contentHash": "97a59b8f57ce51bdc6c930dae7b1f001db5f6ca04121eb8c550c3c984197ff9a",
+    "repoId": 1510124724,
+    "firstSeen": "2026-12-24T13:16:08.637Z"
+  },
   "0xnicholasy.agent-board@0.1.0": {
     "commit": "c153beb08a097139dd9b57266631c9aa243ec6d5",
     "contentHash": "88fe373ae3acb0a3d84cfcf0ee90f37be89346244314270277b5964d30812f1b",
@@ -2386,6 +2392,12 @@
     "contentHash": "047cc7e1744c44e71304a040756e17e443a5f5a170dd30bafff5efd0551c7790",
     "repoId": 1488179846,
     "firstSeen": "2026-12-24T08:10:09.047Z"
+  },
+  "apple-ouyang.git-atlas@1.2.5": {
+    "commit": "77e453abf406ceced4436f0e72b7e03cc5e8a3e5",
+    "contentHash": "cd26625dfb6e181bb21c346d73f0e996cc4f2cb840c4f5dc414fe08e9e6b3899",
+    "repoId": 1488179846,
+    "firstSeen": "2026-12-24T13:16:08.637Z"
   },
   "apple-ouyang.live-usage@1.0.0": {
     "commit": "06bed07f49d910ac2a49e7f957231bce42a5cc4f",
@@ -5578,6 +5590,12 @@
     "contentHash": "727cf448481c7f068a02b43c60039f5c0b342dd992116c50eaede95cbb0f6c59",
     "repoId": 1494006730,
     "firstSeen": "2026-12-19T14:42:34.314Z"
+  },
+  "charlestaiy.session-atlas@0.2.0": {
+    "commit": "33861c9a74a68f330a4612b4829d8fb9d9f450f1",
+    "contentHash": "f487ea0d56e7734cac8e240f6dc4175d259a3f89b57189c4fda117a5264fb75c",
+    "repoId": 1510141652,
+    "firstSeen": "2026-12-24T13:16:08.637Z"
   },
   "charleypeng.arkts@0.1.1": {
     "commit": "c864ebc124cbbc2416be4e0e595e6a20a81e92ab",

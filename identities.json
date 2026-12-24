@@ -1,4 +1,10 @@
 {
+  "0xgsvs.aeri-remote": {
+    "repoId": 1510124724,
+    "ownerId": 161702876,
+    "repository": "0xgsvs/aeri-remote",
+    "firstSeen": "2026-12-24T13:16:08.637Z"
+  },
   "0xnicholasy.agent-board": {
     "repoId": 1491446038,
     "ownerId": 91270086,
@@ -1534,6 +1540,12 @@
     "ownerId": 87065778,
     "repository": "Chaoc2624/board-pro",
     "firstSeen": "2026-12-12T17:07:54.862Z"
+  },
+  "charlestaiy.session-atlas": {
+    "repoId": 1510141652,
+    "ownerId": 35107960,
+    "repository": "charlesTaiy/orca-session-atlas",
+    "firstSeen": "2026-12-24T13:16:08.637Z"
   },
   "charleypeng.arkts": {
     "repoId": 1484793718,
