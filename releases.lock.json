@@ -17189,6 +17189,12 @@
     "repoId": 1495987098,
     "firstSeen": "2026-12-24T08:20:55.155Z"
   },
+  "liwiec.token-pulse@0.7.0": {
+    "commit": "d44c19d60bc066fc5c08a689c15b399e9b87aaaf",
+    "contentHash": "ee43cfca22990afa605d03eb1c5f3bc99b0ebf071fdd56267052c06667973a6f",
+    "repoId": 1495987098,
+    "firstSeen": "2026-12-24T09:21:25.724Z"
+  },
   "lixeo.bots-context-hub@0.10.0": {
     "commit": "cd909ca6c1e196717e7edac1211795fbed65684b",
     "contentHash": "f6b3dfdd0af334c1cdb304dbc943f30d0a593e663fddd39f1fe43aa36abed452",
@@ -26074,6 +26080,12 @@
     "contentHash": "83860cab152f3fc6fe01277af08ef2782fdee20d576f697c9f2e21117b30b0d5",
     "repoId": 1446721393,
     "firstSeen": "2026-12-24T08:10:09.047Z"
+  },
+  "satangbudsai.git-control@0.25.0": {
+    "commit": "b75be9e3349adf0fda4a922135f82275f9c90c6f",
+    "contentHash": "c06c006ef53406fa9108a95a523e47178a05c36432f55efc63cb30330fd84b84",
+    "repoId": 1446721393,
+    "firstSeen": "2026-12-24T09:21:25.724Z"
   },
   "satangbudsai.git-control@0.5.0": {
     "commit": "8636505234ddbdf16a82bbabd45c8b5d555c822d",
