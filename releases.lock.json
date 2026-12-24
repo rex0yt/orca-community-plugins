@@ -29537,6 +29537,12 @@
     "repoId": 1488083623,
     "firstSeen": "2026-12-24T06:23:30.644Z"
   },
+  "thingweave.thingweave@0.11.4": {
+    "commit": "3ba5664b3a2b4e77ff355692ca66d8129ccc1e99",
+    "contentHash": "33401508f98b76b733b6ae7646a6ecee17c11d3117be89d1dbb921934d791e6d",
+    "repoId": 1488083623,
+    "firstSeen": "2026-12-24T18:20:36.812Z"
+  },
   "thingweave.thingweave@0.9.0": {
     "commit": "53dd5e5bd151df952626a137d86040a7b2d1db22",
     "contentHash": "cffa6d84dc2e7c73f354289cc1bdbde971cfa6535b679c4ccfbdf2de508a5001",
@@ -32386,6 +32392,12 @@
     "contentHash": "d438f80224b6adeac4423f705cf17e19937220c86d675a6e91a3f40c38ae2cd4",
     "repoId": 1499615835,
     "firstSeen": "2026-12-24T14:42:44.964Z"
+  },
+  "x7peeps.bot-world-cn@1.7.28": {
+    "commit": "5649442d71a16e1d98b25776e85e816870ab9b63",
+    "contentHash": "8aac63ac98e351e13ceaf7e2dc93ea64de7eeaba7f621407c659b3a9947a3fb7",
+    "repoId": 1499615835,
+    "firstSeen": "2026-12-24T18:20:36.812Z"
   },
   "x7peeps.bot-world-cn@1.7.7": {
     "commit": "6851284a206eb77e0e6b837044f2763ced26b1b5",
