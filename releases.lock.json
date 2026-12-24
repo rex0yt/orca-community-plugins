@@ -33137,6 +33137,12 @@
     "repoId": 1509585523,
     "firstSeen": "2026-12-24T16:16:53.961Z"
   },
+  "yetiz-org.database-tools@0.8.0": {
+    "commit": "ba311113756de16e34e15d8a17215c2dd6d112d3",
+    "contentHash": "c905c0139097536a3e9c79aac686b298ccaca86607a86829bc5920e4f916737c",
+    "repoId": 1509585523,
+    "firstSeen": "2026-12-24T18:42:32.428Z"
+  },
   "yhwucn12-cell.visual-canvas@0.3.0": {
     "commit": "d7f8ecd877398d5e31e34ff7bf8e427c16b8deb5",
     "contentHash": "aa6b2cd2fd75654461fb7c958828a9ad692e726546eae78392010e3db3eb2f7a",
