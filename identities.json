@@ -1775,6 +1775,12 @@
     "repository": "coffeepy/swampling",
     "firstSeen": "2026-11-11T16:15:40.513Z"
   },
+  "coldfire-x.agent-calendar": {
+    "repoId": 1510302562,
+    "ownerId": 1533151,
+    "repository": "coldfire-x/orca-agent-calendar",
+    "firstSeen": "2026-12-24T16:16:53.961Z"
+  },
   "commarla.teamclaude": {
     "repoId": 1490393988,
     "ownerId": 4509360,
