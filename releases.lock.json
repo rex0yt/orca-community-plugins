@@ -9191,6 +9191,12 @@
     "repoId": 1448741097,
     "firstSeen": "2026-12-23T12:10:13.297Z"
   },
+  "ebbop.italiano@1.4.322": {
+    "commit": "102b68b52f027dc50db3f1b5689b4a803e2c13b0",
+    "contentHash": "8a53b98ff27c6131ee0e4e47956b005854ca503a804ac1ed797d0a72e6524eec",
+    "repoId": 1448741097,
+    "firstSeen": "2026-12-24T20:15:31.203Z"
+  },
   "ebrgr.backlog-md@0.1.0": {
     "commit": "4054862a86a7eb50e36020d17b4394d30cdc120e",
     "contentHash": "f4671de67f80f4c986af4b844b76a605aca80c2b3bc848f0a26e6b01914c08e8",
@@ -16762,6 +16768,12 @@
     "contentHash": "67d5eb3ca716c2b256f95edc1043e4322119337b7301fd991f82a4b00ac64d38",
     "repoId": 1489751132,
     "firstSeen": "2026-12-11T11:12:24.716Z"
+  },
+  "leicas.firefox-control@0.1.0": {
+    "commit": "45207bbc484a53107177a14101bae7cb61043d3a",
+    "contentHash": "4e8a1db2a2ec0fc0266cf56f7ba01c72099f4fdf775d0e17544be38a70896966",
+    "repoId": 1510565963,
+    "firstSeen": "2026-12-24T20:15:31.203Z"
   },
   "lenychang.codex-account-rotator@0.1.0": {
     "commit": "135a7e63be2b36a8236959f91217726adc961a19",
@@ -25204,6 +25216,12 @@
     "contentHash": "9b6da8735c5c9eedada08ee1c081dc10f51a7580c2e72d6af8c893f4bca14ffa",
     "repoId": 1508255335,
     "firstSeen": "2026-12-23T17:42:42.821Z"
+  },
+  "rafarusso.team-panel@1.2.2": {
+    "commit": "9dffc1eec22490e085f912e2293c898d12a46c6d",
+    "contentHash": "b561664ee00abf54ab0b4f75541fb60ab287983037f468f950161d809604c777",
+    "repoId": 1508255335,
+    "firstSeen": "2026-12-24T20:15:31.203Z"
   },
   "rainintowine.songlv-xuanzhi@1.0.0": {
     "commit": "552a65364a2b4043c86cd5b78babea5e91c19702",

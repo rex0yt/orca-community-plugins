@@ -5018,6 +5018,12 @@
     "repository": "lei0320/orca_workspace_diff",
     "firstSeen": "2026-12-10T12:10:06.830Z"
   },
+  "leicas.firefox-control": {
+    "repoId": 1510565963,
+    "ownerId": 766019,
+    "repository": "Leicas/orca-firefox",
+    "firstSeen": "2026-12-24T20:15:31.203Z"
+  },
   "lenychang.codex-account-rotator": {
     "repoId": 1508356717,
     "ownerId": 77984655,
