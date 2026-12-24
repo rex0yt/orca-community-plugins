@@ -22931,6 +22931,12 @@
     "repoId": 1504576533,
     "firstSeen": "2026-12-23T16:13:09.775Z"
   },
+  "octavioserpe.pr-review@0.6.5": {
+    "commit": "202011544c74dc856cc393a3e4965cf2296441f5",
+    "contentHash": "9dade33716f175db852b9c96552db1e03d03db1c4c31ed6530d46f341263d661",
+    "repoId": 1504576533,
+    "firstSeen": "2026-12-24T15:09:13.551Z"
+  },
   "oddieradhie.delivery-desk@0.1.0": {
     "commit": "79f74358d0c624d634018bd20e60182a257306b3",
     "contentHash": "9fd81ddb944f12451278345ce170c705e03eb5ba49c99ecf93adb8d07ee85b10",
@@ -28733,6 +28739,12 @@
     "repoId": 1507766140,
     "firstSeen": "2026-12-23T09:42:53.815Z"
   },
+  "svillebrun.claude-usage-live@0.1.5": {
+    "commit": "1d98d8242301ac1c31ed80709c069cd18ee6e2f1",
+    "contentHash": "f6d2960db0d35d54192b71504fffebbaaf7b8b6766f39397f70642083d8f9bfd",
+    "repoId": 1507766140,
+    "firstSeen": "2026-12-24T15:09:13.551Z"
+  },
   "swak-inc.swak-markdown@1.0.0": {
     "commit": "891e4d9b70a4d409f8ad0b4aed21234536bbf4d1",
     "contentHash": "b8246a08d0bafb3e668289a6a02de931bdd0f601a792d03645e00380ccce569e",
@@ -33028,6 +33040,12 @@
     "contentHash": "1ca3ff7ffddc9b86c7e5a26b0efdf8a7589861ef47f38995772676a3cf5a12dc",
     "repoId": 1508808867,
     "firstSeen": "2026-12-24T07:42:27.425Z"
+  },
+  "yjun1806.bot-flow@0.0.15": {
+    "commit": "87912cd2c93b91211b37f36d3b594c6223d7cec1",
+    "contentHash": "cceb26745b3a5d883d02f8c5a27bd5c474d06e2acb43552925fc6653a67e51c2",
+    "repoId": 1508808867,
+    "firstSeen": "2026-12-24T15:09:13.551Z"
   },
   "yjun1806.bot-flow@0.0.9": {
     "commit": "ac448518e5ec7d60cc96255b63d58b22dbc83cdc",
