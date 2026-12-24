@@ -4682,6 +4682,12 @@
     "repository": "kawamura0807/orca-asana-tasks",
     "firstSeen": "2026-11-20T08:30:48.708Z"
   },
+  "kay-pcplace.pc-place": {
+    "repoId": 1509937800,
+    "ownerId": 368814085,
+    "repository": "kay-pcplace/orca-pcplace",
+    "firstSeen": "2026-12-24T10:09:51.903Z"
+  },
   "kbjcx.turn-diff-review": {
     "repoId": 1495072801,
     "ownerId": 70947762,
@@ -6565,6 +6571,12 @@
     "ownerId": 49933188,
     "repository": "posaune0423/pstack-orca",
     "firstSeen": "2026-12-12T13:08:51.096Z"
+  },
+  "poususer.video-reader": {
+    "repoId": 1509471163,
+    "ownerId": 127858733,
+    "repository": "poususer/orca-video-reader",
+    "firstSeen": "2026-12-24T10:09:51.903Z"
   },
   "pr1p.inky": {
     "repoId": 1503118385,

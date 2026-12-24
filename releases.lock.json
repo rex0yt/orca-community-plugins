@@ -2597,6 +2597,12 @@
     "repoId": 1488235194,
     "firstSeen": "2026-12-10T04:23:37.398Z"
   },
+  "aprilvkuo.host-resource-board@0.6.0": {
+    "commit": "aaa685837a465fb4b473fa3777ad7f101f389d32",
+    "contentHash": "43895922ea89a53ab24bcd62ce30c20eb55092f7dda940b939e08781703ece3e",
+    "repoId": 1488235194,
+    "firstSeen": "2026-12-24T10:09:51.903Z"
+  },
   "aprilvkuo.kaggle-results-board@0.1.0": {
     "commit": "31e1a88a3492b45aaa2bccbfb92ab0545bcd9e90",
     "contentHash": "a2d13bcc7c4cdc000e2d52c68ac9fab2a21857952218f7b48ff4fb6fd7b3bf02",
@@ -15371,6 +15377,12 @@
     "repoId": 1460044809,
     "firstSeen": "2026-11-20T08:30:48.708Z"
   },
+  "kay-pcplace.pc-place@0.1.0": {
+    "commit": "e6eb3808e4363653c6ad18cb91ab87043ebe2d1e",
+    "contentHash": "19010f93668de107f8d6993eb9556c7ca77bf9738945831080dc6bcf23581301",
+    "repoId": 1509937800,
+    "firstSeen": "2026-12-24T10:09:51.903Z"
+  },
   "kbjcx.turn-diff-review@0.1.0": {
     "commit": "c851594a2700644a88f8e3d6b5bc2699c4a743f1",
     "contentHash": "ce23a0a4ae4d60d524d951b9e4bd618d9b9d44effaf5c328eb10f8aeb4e94499",
@@ -17566,6 +17578,12 @@
     "contentHash": "f0e87b25c9bc0412a8ddf9581e29a86986c01f4fb21aa22d7a7b36e8ebcb2235",
     "repoId": 1509715708,
     "firstSeen": "2026-12-24T06:45:24.974Z"
+  },
+  "lqiaoqing.eide-build@0.2.1": {
+    "commit": "167aa8aa44afc389f20894a24dabe436cbbdbc62",
+    "contentHash": "4a617b0b33a9e4ffe37a0f009e8fb9f5622512743953c6363ed47869ee4b9f6f",
+    "repoId": 1509715708,
+    "firstSeen": "2026-12-24T10:09:51.903Z"
   },
   "lucas-caribe.agent-kanban@0.10.0": {
     "commit": "57107fcf571a69ec2e1da4be2e21cf9429cd38e4",
@@ -24191,6 +24209,12 @@
     "repoId": 1488081547,
     "firstSeen": "2026-12-24T08:20:55.155Z"
   },
+  "poususer.video-reader@0.4.7": {
+    "commit": "eb859e4f870ffcc026cb108bbbce43bb264c5763",
+    "contentHash": "34d68e9e3f04119ee82269ce83089762f14df145d503102e21d262f3a52613d4",
+    "repoId": 1509471163,
+    "firstSeen": "2026-12-24T10:09:51.903Z"
+  },
   "pr1p.inky@1.0.0": {
     "commit": "83be43007d3c6eb8fdaf665ea7aa74d2625cfc76",
     "contentHash": "347b7c8e6688a16efd97ed435de405c4c7b49522dc2f3a5b94de7238364197d0",
@@ -25198,6 +25222,12 @@
     "contentHash": "edfbcbced873710482ce6b79f90dac51601790a84a24fdadb6fdcc12abad7107",
     "repoId": 1507801595,
     "firstSeen": "2026-12-22T23:08:25.675Z"
+  },
+  "rikopari.czech@0.2.4": {
+    "commit": "e07a3b47cd29b36c76e5ed44e84336e2066b7257",
+    "contentHash": "2ab91d237368a2f6471eaa8514ed6932eee878992db623b748b62e57c3a7edb1",
+    "repoId": 1507801595,
+    "firstSeen": "2026-12-24T10:09:51.903Z"
   },
   "riondev.agentduck@0.0.10": {
     "commit": "9c28e7c7e4c1e11cd9575d4c57e9e4ccc4e5c552",
@@ -27334,6 +27364,12 @@
     "contentHash": "2958c9f8eef1f95d92a11d92188cedda59c37e39c33746a604d829b350c2a378",
     "repoId": 1508734022,
     "firstSeen": "2026-12-23T15:42:40.465Z"
+  },
+  "skillguild-ai.heyfleet@0.5.2": {
+    "commit": "8202a7c28fa044c06f78f42548d63186efaeec4d",
+    "contentHash": "861fb335a3c2635505af061ae53c86e4d50bd257136bf3740affdd51066705f0",
+    "repoId": 1508734022,
+    "firstSeen": "2026-12-24T10:09:51.903Z"
   },
   "sks-other.dsh-web@0.5.0": {
     "commit": "421d4ffdc681def6f6b60af5caec41328bedad83",
@@ -32608,6 +32644,12 @@
     "contentHash": "5039c4c86950566defd5ac1b4030e5b44ab3cbb0426c6bf4e56ae652e5e2d125",
     "repoId": 1509585523,
     "firstSeen": "2026-12-24T08:20:55.155Z"
+  },
+  "yetiz-org.database-tools@0.6.0": {
+    "commit": "c00c2868df5e85c44294429834748b469b5c0866",
+    "contentHash": "afcbb4dca8f314b3aaf63b93bac39ff63edd68e268cbe19284aa8b047df48f64",
+    "repoId": 1509585523,
+    "firstSeen": "2026-12-24T10:09:51.903Z"
   },
   "yhwucn12-cell.visual-canvas@0.3.0": {
     "commit": "d7f8ecd877398d5e31e34ff7bf8e427c16b8deb5",
