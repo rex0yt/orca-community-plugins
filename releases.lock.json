@@ -605,6 +605,12 @@
     "repoId": 1473773585,
     "firstSeen": "2026-12-23T02:19:26.324Z"
   },
+  "ablause.bot-inbox@0.4.0": {
+    "commit": "e34b1afc5abc66c22b87854e544e58b1c3ec66c9",
+    "contentHash": "a845d7547978e7ce64e310edc7be4ec2fe3d44f16e49f2614e78fb7de6e72272",
+    "repoId": 1473773585,
+    "firstSeen": "2026-12-24T11:18:28.423Z"
+  },
   "ablause.github-pull-requests@0.1.0": {
     "commit": "7937ed74269dcb09f053a31c91118ca9eda5cb0a",
     "contentHash": "7e6c1313cbefed1a9b133c44cb106dd83caab2b7c5de9dfbc591573333b1a257",
@@ -7702,6 +7708,12 @@
     "contentHash": "20d7a563791d723600b5a9dad55d5b417462d27f47dd076dc2c2868e58c38004",
     "repoId": 1504859519,
     "firstSeen": "2026-12-22T21:07:48.369Z"
+  },
+  "dennysan7.task-overview@0.6.41": {
+    "commit": "d7c700bef772c5ef9868bc325be44c49a117ec8a",
+    "contentHash": "15cb34d9966a06d1367105620368991eeae7b8b7160c3cd6d53b6fb079b430c8",
+    "repoId": 1504859519,
+    "firstSeen": "2026-12-24T11:18:28.423Z"
   },
   "desk36hq.quotamax@0.1.0": {
     "commit": "e31ce8952092bc8ea356cda1973366c87032000c",
@@ -21886,6 +21898,12 @@
     "contentHash": "575b89692c6e8bd9b9627e4f3ce4d237592c6165918215658b4e9eb93cc44f9e",
     "repoId": 1499483357,
     "firstSeen": "2026-12-19T19:42:28.760Z"
+  },
+  "nemreaper.nem-voice@1.1.3": {
+    "commit": "eccde6928291157e15577de9251f1eef9f8e0ffb",
+    "contentHash": "029bcc6f4047fdbc1922653f310e1b01ea7602777e76db0259b10dd1a2bcc70a",
+    "repoId": 1499483357,
+    "firstSeen": "2026-12-24T11:18:28.423Z"
   },
   "neoagentman.feishu-notify@0.3.0": {
     "commit": "9a7db42ff9c39222a31b7c2b72864c539cea45c3",
