@@ -5111,6 +5111,12 @@
     "repoId": 1477892346,
     "firstSeen": "2026-12-21T17:42:57.459Z"
   },
+  "cedarloom.cswap@0.8.1": {
+    "commit": "95bfdf7bdd7ab4ac9f1d79ac41bd2e5a278f586a",
+    "contentHash": "1bee7a21d672cc9803d8a69af2c7e377078cb2328864d8cd03abb5d2ec03655a",
+    "repoId": 1477892346,
+    "firstSeen": "2026-12-24T22:43:59.208Z"
+  },
   "cedarloom.ponytail@0.3.4": {
     "commit": "dda1db2f59f10187e979e1845f17fae4ade90783",
     "contentHash": "70546d9316c1e6642e6b7166bf74bf65c501dfd837e2e6517193fb8553cd18cd",
@@ -5134,6 +5140,12 @@
     "contentHash": "d80c0de574e1e6cc9985bb28758d2764bf6492ee9c06701214a49530d705cc14",
     "repoId": 1477892506,
     "firstSeen": "2026-12-21T17:42:57.459Z"
+  },
+  "cedarloom.ponytail@0.5.1": {
+    "commit": "058d54221b14006159794b42140af7df77d523a4",
+    "contentHash": "6bd95de16eda0c08703bbb215f415ee657a416e14e4e1c1a2ab8fb4e3b35b1db",
+    "repoId": 1477892506,
+    "firstSeen": "2026-12-24T22:43:59.208Z"
   },
   "cemalkilic.lima-recipes@1.0.0": {
     "commit": "a32aae8cf5d9e71692df4f7979fec7e728710a71",
@@ -9910,6 +9922,12 @@
     "contentHash": "28f135b5b0bf2670870e719c10b0a280db974dbe2163a52ff0b4cba0ce65b655",
     "repoId": 1477762965,
     "firstSeen": "2026-12-21T06:52:53.191Z"
+  },
+  "etheranl.reviewdock@2.0.0": {
+    "commit": "688c85901deae85f7f40145f8111991d1690e658",
+    "contentHash": "9319b93d75e1574a9ee1e2a1a594d2aad95232473c9a9517504583514f5989ff",
+    "repoId": 1477762965,
+    "firstSeen": "2026-12-24T22:43:59.208Z"
   },
   "etherll.usage-insights@1.0.1": {
     "commit": "1a340cb675befc069c9293f5432887a679be6c0c",
@@ -19301,6 +19319,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-23T20:07:17.326Z"
   },
+  "matrix7095.owlgate@5.2.8": {
+    "commit": "bbff4a696024b9406e51f8f31e74ed092f6e7764",
+    "contentHash": "f5cdd3d27de0ceb42b613805ff1eb89ea98a382c25833de12607fc189059c1ac",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-24T22:43:59.208Z"
+  },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
     "contentHash": "b6b04ce92b1fffef84999fa35aa016d4dd0b4220ce6191bd36ed79b3d664b779",
@@ -21826,6 +21850,12 @@
     "contentHash": "dcf5c8ed113e9f800bccb4d1ac88e93dbe2e2da99f894cc737573b00c3203c1c",
     "repoId": 1482853697,
     "firstSeen": "2026-12-19T00:47:56.649Z"
+  },
+  "mwg-logan.discord-presence@0.3.2": {
+    "commit": "17a62e753c1ae7a94873f9dfb0dc70ac1dcb4da9",
+    "contentHash": "4e6d7c05f98a5089d2c13260d4ad85cb47b570ebd38bf0d5df5453f0d0752d1d",
+    "repoId": 1482853697,
+    "firstSeen": "2026-12-24T22:43:59.208Z"
   },
   "mwg-logan.flow-deck@0.1.0": {
     "commit": "9c653ddf6cf2c7486883e15d439a723c03c396c4",
