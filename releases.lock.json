@@ -4619,6 +4619,12 @@
     "repoId": 1493009418,
     "firstSeen": "2026-12-11T18:44:49.389Z"
   },
+  "catannn.material-explorer-icons@1.0.0": {
+    "commit": "cd302e942a8f4fc9d42f03e451cfdc2b113460e4",
+    "contentHash": "617599cf2d07bff4f9cdc9ec230cf1dc7b957f9fcd30c6406f98a202e8e5ae6d",
+    "repoId": 1509700925,
+    "firstSeen": "2026-12-24T06:23:30.644Z"
+  },
   "catinsides.volcengine-coding-plan@0.3.0": {
     "commit": "06faebd02d6681ee9587d7c0e6acf6a6ceb7350d",
     "contentHash": "07fded82eb7bcca7112e28fb64c8161ec4a95205e264e5695ff7903ba9b55446",
@@ -14237,6 +14243,12 @@
     "repoId": 1449216058,
     "firstSeen": "2026-12-14T11:10:38.053Z"
   },
+  "jecyxyf.tps-plugin@1.7.4": {
+    "commit": "c76840646e5093f8c6b08745a1ac299ea1929847",
+    "contentHash": "704b6e49e69c0b54c26a14532549f616c3e3e0ac55e45fcc2d455765396d2726",
+    "repoId": 1449216058,
+    "firstSeen": "2026-12-24T06:23:30.644Z"
+  },
   "jecyxyf.tps-stats@1.3.0": {
     "commit": "ce71acef1553cb7975b44d6a20d6d9a58aaa329e",
     "contentHash": "227e0a305430eb8b955f5f3a2744b75ce628b2e9e8701c9d703e7a52a2df419a",
@@ -17993,6 +18005,12 @@
     "repoId": 1477402530,
     "firstSeen": "2026-12-23T14:09:43.331Z"
   },
+  "maolouis.doubao-acp@0.4.7": {
+    "commit": "53ef26a8b64a9f8e1084d7c1dbfeb5943555867c",
+    "contentHash": "a178a14171552613b0c051948a6ce34eb9e9014837b20e0ec3343bab6080fbcb",
+    "repoId": 1477402530,
+    "firstSeen": "2026-12-24T06:23:30.644Z"
+  },
   "marcelofrau.confluence@0.1.0": {
     "commit": "2b2afd2c8d51c5f0fc576fe3772eacd2b320b342",
     "contentHash": "d4cbce2393223a9e5284926d5491bfe69f57642ae23476859d561a5845f4aa2c",
@@ -21340,6 +21358,12 @@
     "contentHash": "97a8534347c882fd2b4c49ed2f84c08c37e2ba49867a58fac4bc78112665be08",
     "repoId": 1487428674,
     "firstSeen": "2026-12-23T14:22:47.417Z"
+  },
+  "n9896027.doctor@1.8.6": {
+    "commit": "ec9aadab717d02c69233cbc178942e0191e9c49d",
+    "contentHash": "439cb977021d0d53224d90d3f4d3c67110af366c92b46eee898c6c92cc8fafb3",
+    "repoId": 1487428674,
+    "firstSeen": "2026-12-24T06:23:30.644Z"
   },
   "nagell.dimmed-graphite@1.0.0": {
     "commit": "63f5c2403c8312f01fc9132641672b9e661ffd12",
@@ -28744,6 +28768,12 @@
     "contentHash": "4ed6263ed639117ae1ff7d72dd8b45fc579c1a37c7d411ef0a567cc124780bcb",
     "repoId": 1488083623,
     "firstSeen": "2026-12-18T07:16:58.145Z"
+  },
+  "thingweave.thingweave@0.11.3": {
+    "commit": "83ad0d965a6b79d8a2d5b2bf0be07582c944d9af",
+    "contentHash": "51735cb386c9dcbc1eb18d35297482f8d6f3c2b25a86381eee5b3d29856ee49a",
+    "repoId": 1488083623,
+    "firstSeen": "2026-12-24T06:23:30.644Z"
   },
   "thingweave.thingweave@0.9.0": {
     "commit": "53dd5e5bd151df952626a137d86040a7b2d1db22",
