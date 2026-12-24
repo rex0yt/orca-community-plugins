@@ -4634,6 +4634,12 @@
     "repository": "KennedyTedesco/wake",
     "firstSeen": "2026-11-25T03:43:17.712Z"
   },
+  "kerry-berri.moyai-orca": {
+    "repoId": 1509446692,
+    "ownerId": 326648561,
+    "repository": "kerry-berri/moyai-orca",
+    "firstSeen": "2026-12-24T01:16:39.805Z"
+  },
   "kevinchu1110.driftnet": {
     "repoId": 1498790344,
     "ownerId": 191890244,
@@ -5749,6 +5755,12 @@
     "ownerId": 2997336,
     "repository": "MWG-Logan/orca-flow-deck",
     "firstSeen": "2026-12-18T20:14:50.882Z"
+  },
+  "mwg-logan.grill-list": {
+    "repoId": 1509352351,
+    "ownerId": 2997336,
+    "repository": "MWG-Logan/orca-grill-list",
+    "firstSeen": "2026-12-24T01:16:39.805Z"
   },
   "mwg-logan.immy-sessions": {
     "repoId": 1502375822,
