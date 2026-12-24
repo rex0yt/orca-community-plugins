@@ -4565,6 +4565,12 @@
     "repoId": 1313422592,
     "firstSeen": "2026-11-22T01:16:26.588Z"
   },
+  "bwrong.codepulse@1.2.0": {
+    "commit": "c38351ea750ccbdda6f14e4eab17dfa56e1478dc",
+    "contentHash": "4514c19f55f321edaa0f21e6616ef06eeb1d4d0e32eb76bb5b97e6b9b920ea2f",
+    "repoId": 1313422592,
+    "firstSeen": "2026-12-24T23:09:50.157Z"
+  },
   "byoungholee0821.bot-projects@0.3.1": {
     "commit": "1d639b09f6be92b7d18bd88b15d5654d8405bfeb",
     "contentHash": "16ecb0329d232d00276795f30867657b63ad0fb1274e6617793e34a265756cc6",
@@ -7138,6 +7144,12 @@
     "contentHash": "ff3809f3d5d99a8b679c443e9417107e8d50adb01a40c10b428ef29cb0b73473",
     "repoId": 1509281329,
     "firstSeen": "2026-12-24T16:43:07.892Z"
+  },
+  "curlh.sharedimages@0.1.0": {
+    "commit": "be52d73e61787341692f795573e5db96a5d3bcc8",
+    "contentHash": "32403f1da5800c935b3c9cc15f1a0fad7e4ea7711f9d518dd0653d26d6408396",
+    "repoId": 1510684527,
+    "firstSeen": "2026-12-24T23:09:50.157Z"
   },
   "cwj9195.dingtalk-gateway@1.0.1": {
     "commit": "f3fcd102452c2b36eb87bd7d3b99850cbe80c787",
@@ -11158,6 +11170,12 @@
     "contentHash": "d3691b50279f5bf25484ec7d1118e41d44eac3aabdd49146ad62423e932c3bfa",
     "repoId": 1471639998,
     "firstSeen": "2026-11-25T17:43:16.133Z"
+  },
+  "gasparhabif.todoist-app@0.5.1": {
+    "commit": "9edf3d0d8cfaf4d2e0abc01868003b78f484ffd3",
+    "contentHash": "90518f244f33f7d3eba1ae7061b73aa1d3d83443f52a85d32ef401ec9307ad99",
+    "repoId": 1510706761,
+    "firstSeen": "2026-12-24T23:09:50.157Z"
   },
   "gbshadow.aura-theme@1.0.0": {
     "commit": "f4ed1da3f264a968a9e846dca582e871e7c7270d",
@@ -19565,6 +19583,12 @@
     "repoId": 1455231145,
     "firstSeen": "2026-12-23T23:07:30.128Z"
   },
+  "matteoeusebi.italiano@1.4.322": {
+    "commit": "5fe37ff5deb9d9c1af3adda30c69ffff8d09cea0",
+    "contentHash": "21b8f70654e39b904434d6c4e2ff252535e44407a95f77189f5a06e456b9a550",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-24T23:09:50.157Z"
+  },
   "matteoeusebi.project-notes@0.4.0": {
     "commit": "c983377988f53767e38cd1211bdefe619f75b840",
     "contentHash": "75eae7444e9106ef3be292b9a2d2b1c0756018558586b29e619af148f08c9a6f",
@@ -23230,6 +23254,12 @@
     "contentHash": "0b57872316ea1b8fcb33829701a69ba7d8a7d75a7246f186d7213ebdb07b4044",
     "repoId": 1496308183,
     "firstSeen": "2026-12-23T02:08:25.058Z"
+  },
+  "ohthanasak.thai-language-pack@0.1.14": {
+    "commit": "f528b06d155618bf2e3a93bb84dbcb305dbf06a6",
+    "contentHash": "653d994fa3db715e5897154edd98660870c9e34d37134cb3b0c662bb00b011a4",
+    "repoId": 1496308183,
+    "firstSeen": "2026-12-24T23:09:50.157Z"
   },
   "ohthanasak.thai-language-pack@0.1.2": {
     "commit": "80125c317f5ad4c1f5ab116b069f5bdd8efc40bf",

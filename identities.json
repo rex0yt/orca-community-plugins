@@ -1913,6 +1913,12 @@
     "repository": "curlh/otop",
     "firstSeen": "2026-12-23T23:07:30.128Z"
   },
+  "curlh.sharedimages": {
+    "repoId": 1510684527,
+    "ownerId": 185176969,
+    "repository": "curlh/sharedimages",
+    "firstSeen": "2026-12-24T23:09:50.157Z"
+  },
   "cwj9195.dingtalk-gateway": {
     "repoId": 1506791588,
     "ownerId": 29688317,
@@ -3211,6 +3217,12 @@
     "ownerId": 44836297,
     "repository": "gaspardmoindrot/orca-worktree-load",
     "firstSeen": "2026-11-25T11:42:36.368Z"
+  },
+  "gasparhabif.todoist-app": {
+    "repoId": 1510706761,
+    "ownerId": 23461409,
+    "repository": "gasparhabif/todoist-for-orca",
+    "firstSeen": "2026-12-24T23:09:50.157Z"
   },
   "gbshadow.aura-theme": {
     "repoId": 1488835878,
