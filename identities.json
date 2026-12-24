@@ -2315,6 +2315,12 @@
     "repository": "dongyu-will/orca-chat-shot",
     "firstSeen": "2026-12-15T08:10:38.357Z"
   },
+  "dopafan.quota-duo-panel": {
+    "repoId": 1509804289,
+    "ownerId": 49617284,
+    "repository": "dopafan/quota-duo-panel",
+    "firstSeen": "2026-12-24T08:10:09.047Z"
+  },
   "dos2locos.openspec-pulse": {
     "repoId": 1474159820,
     "ownerId": 63706182,
@@ -8557,6 +8563,12 @@
     "ownerId": 17016006,
     "repository": "weixijia/orca-remote-activity-monitor",
     "firstSeen": "2026-11-26T12:49:15.741Z"
+  },
+  "weshipwork.blood": {
+    "repoId": 1509810650,
+    "ownerId": 215772147,
+    "repository": "WeShipWork/blood-orca",
+    "firstSeen": "2026-12-24T08:10:09.047Z"
   },
   "whitepage.dungeon-guild": {
     "repoId": 1495433179,
