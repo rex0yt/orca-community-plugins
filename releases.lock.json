@@ -1121,6 +1121,12 @@
     "repoId": 1509496664,
     "firstSeen": "2026-12-24T02:42:16.626Z"
   },
+  "ahmadfauzanzw.9router-quota@0.2.1": {
+    "commit": "a9ee9dd6164f467526a0f2b57042ad259dc211fb",
+    "contentHash": "8ac983ccd4a5487bcc6e7d03c84204d08b5fcb503db59b84065ec65856f89477",
+    "repoId": 1509496664,
+    "firstSeen": "2026-12-24T11:07:36.274Z"
+  },
   "ahmdirfnz.islah-prayer@0.1.0": {
     "commit": "818c23a5285299fc75dd10900a2e02a16c4cc9bb",
     "contentHash": "f542d7d3412262635585e4b734155ace64716b50880288374c7e59ad59166661",
@@ -9143,6 +9149,12 @@
     "repoId": 1509754297,
     "firstSeen": "2026-12-24T09:42:27.699Z"
   },
+  "eleanore2018.multi-model-usage@0.2.1": {
+    "commit": "bc0027c9caa27f517b5ccdbd9cca595fbcebe0b0",
+    "contentHash": "ba0afb4bab431d9829f1d4f416ccad66e826bcb78ebe27166e279ef5b321730e",
+    "repoId": 1509754297,
+    "firstSeen": "2026-12-24T11:07:36.274Z"
+  },
   "eliasjnior.script-runner@1.2.0": {
     "commit": "83f7f82583a54b1fbf5a1191b0cc1195a1821161",
     "contentHash": "898376a04255b97afcd4e4860b42f04fd9f8ce5bc58b2d88d8e702307cf332f1",
@@ -13570,6 +13582,12 @@
     "contentHash": "0a6d5a277b42cb0fe1807e77fbe2b0d6195cd1b4a5ffbea0f46560c9b5891c03",
     "repoId": 1497120422,
     "firstSeen": "2026-12-19T16:42:53.213Z"
+  },
+  "impinethanku.cot-panel@1.1.1": {
+    "commit": "1b1921dd2570fb0a576f63c6e5502469e44f14e9",
+    "contentHash": "b10cd3218e32ddf1e42fea8f8c97ad108c2b1213d3e1e9ffd7d2fe7f05a23fae",
+    "repoId": 1497120422,
+    "firstSeen": "2026-12-24T11:07:36.274Z"
   },
   "impinethanku.speak-to-me@1.2.0": {
     "commit": "0c140d3ac56db58f01907e14c73a7157c5e9dcf4",
@@ -20177,6 +20195,12 @@
     "repoId": 1501476737,
     "firstSeen": "2026-12-24T03:18:11.396Z"
   },
+  "ming-log.codebuddy-credits@0.7.1": {
+    "commit": "02034dd34d8647841f54bb710410bf4369b0b089",
+    "contentHash": "f417ab36e9f3c051b9c474c9960e31b584f5a169caa60f30fdc2422e5faf483a",
+    "repoId": 1501476737,
+    "firstSeen": "2026-12-24T11:07:36.274Z"
+  },
   "mingi6292.emulator-panel@0.3.0": {
     "commit": "7038e0928f1336977fa1189aa3b6be8870a29bd9",
     "contentHash": "0eea9215b70f9c26eb2f24b23eb97d1361bdc989694f677f5c2bc57a6caa0f1b",
@@ -21844,6 +21868,12 @@
     "contentHash": "7f8e1e544b5708db73fa558761eb69a6275c3ee04b96888489c3f4fc044b7dbb",
     "repoId": 1493998635,
     "firstSeen": "2026-12-19T19:42:28.760Z"
+  },
+  "nemreaper.nem-obsidian@1.1.4": {
+    "commit": "f7df779c5a546d96ba63697d8de6e1c4722de280",
+    "contentHash": "037dee5860ddb67c662340ce6b67cdabfe27353d35175453cf15a2827207ac76",
+    "repoId": 1493998635,
+    "firstSeen": "2026-12-24T11:07:36.274Z"
   },
   "nemreaper.nem-voice@1.1.1": {
     "commit": "42bd721fd598b95c7b3a5c78519ba6df1fbaa1b1",
@@ -30647,6 +30677,12 @@
     "repoId": 1506776388,
     "firstSeen": "2026-12-24T09:09:18.786Z"
   },
+  "wangsiyuan0215.multi-repo-git@1.9.0": {
+    "commit": "ae6aabe90025c8a1713eafeceab39945297cbc20",
+    "contentHash": "b1042f2043f4c4658af5fff36e8f778da723d4dc6536533c43769eb4af888557",
+    "repoId": 1506776388,
+    "firstSeen": "2026-12-24T11:07:36.274Z"
+  },
   "wangwenxiang.bot-work-folder@2.0.0": {
     "commit": "d5916a7a8fb809356f22591caea7ceb78e6da865",
     "contentHash": "c5f8d1b63f96600d9a5f33ca38e8819d574c6a68a01908ce098d725df9d0b3c3",
@@ -31954,6 +31990,12 @@
     "contentHash": "c5507687616fa9a5825ca41b7512e03f397929dfe046037f3fc673f58196c6cd",
     "repoId": 1499615835,
     "firstSeen": "2026-12-24T08:42:48.913Z"
+  },
+  "x7peeps.bot-world-cn@1.7.25": {
+    "commit": "1a50148a59b46af3d0d9345c4ee870886b694536",
+    "contentHash": "c89b832801d9320d8baf630f450ea1be37abbd1d3efca178a28cacb01f0329a5",
+    "repoId": 1499615835,
+    "firstSeen": "2026-12-24T11:07:36.274Z"
   },
   "x7peeps.bot-world-cn@1.7.7": {
     "commit": "6851284a206eb77e0e6b837044f2763ced26b1b5",
