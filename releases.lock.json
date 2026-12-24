@@ -11975,6 +11975,12 @@
     "repoId": 1506019342,
     "firstSeen": "2026-12-22T02:20:15.312Z"
   },
+  "guihirsch.bot-blobs@2.0.0": {
+    "commit": "456131365b7e51d0edd7ae3e74b32a4ad0e3ff7c",
+    "contentHash": "a1f87c9c92ca92f8e66ab06c0356f7cf2876d460d48ac2735233e0936b650bd2",
+    "repoId": 1506019342,
+    "firstSeen": "2026-12-24T23:42:20.178Z"
+  },
   "guilatrova.bot-kanban-board@0.1.1": {
     "commit": "db8eafddba98433aa636ca9312564f28f9bf7d2f",
     "contentHash": "66517cc2890db5524903ce747c3ae04096f1ba94e8742d07192d0020bd25e3f3",
@@ -12742,6 +12748,12 @@
     "contentHash": "1c85985cb6455422c6d69e0081a932f699cbe06a91f2752dffa635f3774edff3",
     "repoId": 1510105761,
     "firstSeen": "2026-12-24T18:07:27.178Z"
+  },
+  "hgcsama-ctrl.splitclip@0.3.2": {
+    "commit": "0eb69f8db48049dfd63a129d71bf1dd1a4568809",
+    "contentHash": "861188e910547dbb7674599f11a0390e06846e5aebb2dd33917cb2dc3b334b00",
+    "repoId": 1510105761,
+    "firstSeen": "2026-12-24T23:42:20.178Z"
   },
   "hi5on9.tree-finder@0.6.0": {
     "commit": "acc53bda9c11b5b70591ec0ec941709a8147ecaf",
@@ -33526,6 +33538,12 @@
     "contentHash": "fade52c802a969c67c49ec86c9c851b3e295353b437affab0a6e543309d452a0",
     "repoId": 1490958748,
     "firstSeen": "2026-12-23T13:42:45.452Z"
+  },
+  "yohangwak.quick-prompts@1.0.12": {
+    "commit": "0de5ba2f6336ec077ba801f574e53ab96d987d73",
+    "contentHash": "f7b452dcfa901f740c23217f20ddc804b0a1dc536fd45d56870fc024a8b5f63c",
+    "repoId": 1490958748,
+    "firstSeen": "2026-12-24T23:42:20.178Z"
   },
   "yohangwak.quick-prompts@1.0.2": {
     "commit": "8787e2a2157291d5ab62dd270ab8a0ba214a2a11",
