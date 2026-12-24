@@ -3038,6 +3038,12 @@
     "repository": "FromNextWorld/agent-factory-lab",
     "firstSeen": "2026-12-16T22:13:47.203Z"
   },
+  "fullishment.agent-board": {
+    "repoId": 1508152129,
+    "ownerId": 68208099,
+    "repository": "fullishment/orca-worker-board",
+    "firstSeen": "2026-12-24T05:42:49.186Z"
+  },
   "funnysomething.idleorca": {
     "repoId": 1483058046,
     "ownerId": 91384193,
