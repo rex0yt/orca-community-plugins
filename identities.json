@@ -2846,6 +2846,12 @@
     "repository": "fawaikuangtuzhangfei/orca-workbench-prompts",
     "firstSeen": "2026-12-19T19:16:12.494Z"
   },
+  "fbbin.byo-slack": {
+    "repoId": 1509707738,
+    "ownerId": 1711991,
+    "repository": "fbbin/byo-slack",
+    "firstSeen": "2026-12-24T06:45:24.974Z"
+  },
   "fbqweasd.antigravity-usage": {
     "repoId": 1476184864,
     "ownerId": 31226525,
@@ -5161,6 +5167,12 @@
     "ownerId": 22569428,
     "repository": "LOTiger/orca-wecom",
     "firstSeen": "2026-12-21T03:07:57.870Z"
+  },
+  "lqiaoqing.eide-build": {
+    "repoId": 1509715708,
+    "ownerId": 33302431,
+    "repository": "lqiaoqing/orca-eide-build",
+    "firstSeen": "2026-12-24T06:45:24.974Z"
   },
   "lucas-caribe.agent-kanban": {
     "repoId": 1492985306,
