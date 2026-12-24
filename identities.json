@@ -4352,6 +4352,12 @@
     "repository": "Jeong-Jae-Hun/orca-ping-public",
     "firstSeen": "2026-11-16T08:16:25.574Z"
   },
+  "jeongchangsu.hanip-quote-compare": {
+    "repoId": 1509877371,
+    "ownerId": 68494849,
+    "repository": "JeongChangsu/hanip-quote-compare",
+    "firstSeen": "2026-12-24T09:09:18.786Z"
+  },
   "jerrazuw.gallery-panel-demo": {
     "repoId": 1424680336,
     "ownerId": 297254608,
@@ -5588,6 +5594,12 @@
     "repository": "mhkang25/orca-bot-bell",
     "firstSeen": "2026-12-07T19:10:25.592Z"
   },
+  "michaelooo.chat-hud": {
+    "repoId": 1509753828,
+    "ownerId": 18131848,
+    "repository": "Michaelooo/orca-chat-hud",
+    "firstSeen": "2026-12-24T09:09:18.786Z"
+  },
   "michelvelzr.ork-dbclient": {
     "repoId": 1448636810,
     "ownerId": 131314046,
@@ -6151,6 +6163,12 @@
     "ownerId": 52381091,
     "repository": "OctavioSerpe/pr-review-plugin",
     "firstSeen": "2026-12-20T16:22:10.313Z"
+  },
+  "oddieradhie.delivery-desk": {
+    "repoId": 1509651683,
+    "ownerId": 8626156,
+    "repository": "oddieradhie/orca-delivery-desk",
+    "firstSeen": "2026-12-24T09:09:18.786Z"
   },
   "oddieradhie.jenkins": {
     "repoId": 1468436092,
