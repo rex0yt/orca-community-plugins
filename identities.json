@@ -2471,6 +2471,12 @@
     "repository": "edisonpplai-hub/orca-devin-usage",
     "firstSeen": "2026-12-23T01:42:56.828Z"
   },
+  "ego-mejia.radicle": {
+    "repoId": 1509767157,
+    "ownerId": 103783151,
+    "repository": "ego-mejia/radicle-orca",
+    "firstSeen": "2026-12-24T07:23:41.896Z"
+  },
   "ego1star.vercel-dark-theme": {
     "repoId": 1498664823,
     "ownerId": 52040214,

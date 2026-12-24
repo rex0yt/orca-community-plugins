@@ -8993,6 +8993,12 @@
     "repoId": 1507956160,
     "firstSeen": "2026-12-23T04:18:28.541Z"
   },
+  "ego-mejia.radicle@0.2.0": {
+    "commit": "b77f9db247c36f5d3b68c1a8bb2a731952d579ee",
+    "contentHash": "53c16e3efa03d811b366dee91a37627dc113ed2044e22b810643a25cb8a0a09f",
+    "repoId": 1509767157,
+    "firstSeen": "2026-12-24T07:23:41.896Z"
+  },
   "ego1star.vercel-dark-theme@0.2.0": {
     "commit": "b9d23cf9d219cb200716f4aaad1c84b5d3244a5c",
     "contentHash": "bd3c2dffe123d7523f26b212c41fa130dee53b035b0d6baa8fd25ff479b0e0c9",
@@ -26956,6 +26962,12 @@
     "contentHash": "2021cea84c7e12000afa04429b484cf2791d85690e979c1809f1e70aa35fa538",
     "repoId": 1492253951,
     "firstSeen": "2026-12-21T10:10:45.835Z"
+  },
+  "shienaz.quiver-todo@0.2.4": {
+    "commit": "df07ec1e2682b8b7f065bbb6c76dd18b4b35bdcd",
+    "contentHash": "da1d9d7eea61b6900f5fd58b9e5f53bfae0c5b5c6b4e89473135405b42fba692",
+    "repoId": 1492253951,
+    "firstSeen": "2026-12-24T07:23:41.896Z"
   },
   "shimabox.orukai@0.6.1": {
     "commit": "2fd9276d751d328d151b9ba31607df292a8c01f5",
