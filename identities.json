@@ -2447,6 +2447,12 @@
     "repository": "EchoDongYu/orca-android-runner",
     "firstSeen": "2026-12-11T02:26:18.639Z"
   },
+  "echorx.workspace-switcher": {
+    "repoId": 1509555723,
+    "ownerId": 18567975,
+    "repository": "echoRx/orca-workspace-switcher",
+    "firstSeen": "2026-12-24T04:12:19.256Z"
+  },
   "eddiejaoude.oss-health": {
     "repoId": 1481224343,
     "ownerId": 624760,
@@ -4333,6 +4339,12 @@
     "ownerId": 29323969,
     "repository": "JIANHONGSHENG/orca-bot-office",
     "firstSeen": "2026-12-21T10:10:45.835Z"
+  },
+  "jianjun6668.v2ex": {
+    "repoId": 1509578874,
+    "ownerId": 24822623,
+    "repository": "jianjun6668/orca-v2ex",
+    "firstSeen": "2026-12-24T04:12:19.256Z"
   },
   "jiaonang.zh-cn": {
     "repoId": 1471399608,
@@ -8875,6 +8887,18 @@
     "ownerId": 29761446,
     "repository": "yiju-zhao/orca-session-map",
     "firstSeen": "2026-12-15T21:43:30.823Z"
+  },
+  "yjun1806.bot-flow": {
+    "repoId": 1508808867,
+    "ownerId": 68216755,
+    "repository": "yjun1806/OrcaBotFlow",
+    "firstSeen": "2026-12-24T04:12:19.256Z"
+  },
+  "yjw7yao.like-mira-4layers": {
+    "repoId": 1508811908,
+    "ownerId": 372784009,
+    "repository": "yjw7yao/orca-like_mira_4layers",
+    "firstSeen": "2026-12-24T04:12:19.256Z"
   },
   "ymriri.intranet-share": {
     "repoId": 1494747069,

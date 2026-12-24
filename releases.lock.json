@@ -5747,6 +5747,12 @@
     "repoId": 1502226434,
     "firstSeen": "2026-12-24T03:42:45.045Z"
   },
+  "chocologism.latex-revise-studio@1.3.2": {
+    "commit": "5437002444b4c22b6d9d1adb7554de6e05e7da04",
+    "contentHash": "a161d2492d1e38f24fc16898cda815c1c1ad7076808c3c69114d12f12cf3f63a",
+    "repoId": 1502226434,
+    "firstSeen": "2026-12-24T04:12:19.256Z"
+  },
   "choihjin.agent-haptics@0.1.0": {
     "commit": "3c4c89dbb5c44c168eb6fb6527c136356d3fa0b3",
     "contentHash": "79270c4ccb196d88ce38d5db8b9865306487e83307ad8baee8f2de83b0b4eb80",
@@ -8885,6 +8891,12 @@
     "repoId": 1492063211,
     "firstSeen": "2026-12-22T08:09:31.080Z"
   },
+  "echorx.workspace-switcher@1.4.0": {
+    "commit": "eda8ef4ac08a5063e18cca0d73814660705a9485",
+    "contentHash": "08ceb4fc5b56b1fc743e4682ebdb0c546c5693fd522a7b319b1c106c5f06b1a7",
+    "repoId": 1509555723,
+    "firstSeen": "2026-12-24T04:12:19.256Z"
+  },
   "eddiejaoude.oss-health@0.1.0": {
     "commit": "d53174e2b9a2d611ac86d1a130d8129c53707dc4",
     "contentHash": "5a8d5179deeed5f13b73d71ed0691fb14d6dc3c8bab917981d71234d1a55c770",
@@ -10084,6 +10096,12 @@
     "contentHash": "3ee9f5a06a82c80c71fab6989d9d750d79a48c9f996fc0af971c500894354eb1",
     "repoId": 1507335671,
     "firstSeen": "2026-12-24T02:20:00.871Z"
+  },
+  "felixwf.team-atlas@1.11.0": {
+    "commit": "7241da3a7fea35454cf90c6c970c5d6b8758884b",
+    "contentHash": "ef481cb47fd63e4da76e763745dc70ae6fb9541964313e3a0ff196644a7c5592",
+    "repoId": 1507335671,
+    "firstSeen": "2026-12-24T04:12:19.256Z"
   },
   "fernando24164.clippy-companion@0.1.0": {
     "commit": "6e966f2639336e61b856538bccac848e1d99d872",
@@ -14284,6 +14302,12 @@
     "contentHash": "42cde4a553379da84558f38d02cb2ff3c75133f8a1f7ee415729ef29e683da5b",
     "repoId": 1505457023,
     "firstSeen": "2026-12-21T10:10:45.835Z"
+  },
+  "jianjun6668.v2ex@0.2.1": {
+    "commit": "72f46371c0239fde384a0c8ffca3b876803f2832",
+    "contentHash": "e332b1432735e12a7fda7060ee4b870f9080e0a43cfbf54e566045daa47f818f",
+    "repoId": 1509578874,
+    "firstSeen": "2026-12-24T04:12:19.256Z"
   },
   "jiaonang.zh-cn@1.0.0": {
     "commit": "24057f66e9d692cf605752d767d9ccef75c005f6",
@@ -21071,6 +21095,12 @@
     "repoId": 1509352351,
     "firstSeen": "2026-12-24T01:16:39.805Z"
   },
+  "mwg-logan.grill-list@0.1.1": {
+    "commit": "1952596dcd26a9f4aad4b3c9bbbd248362222515",
+    "contentHash": "5473f063e2eabdd8c56d7e1fdc19a858c4bf7a589af16be53b4c4ffef13f9393",
+    "repoId": 1509352351,
+    "firstSeen": "2026-12-24T04:12:19.256Z"
+  },
   "mwg-logan.immy-sessions@0.1.0": {
     "commit": "272c20771f8c930a8f2ba024801622744aaf6317",
     "contentHash": "4df42a8272f75cdeea0c327dd7125a46a4145a12c30bd8bbf46093760e98b993",
@@ -25990,6 +26020,12 @@
     "contentHash": "d6e9fd3200243ebcdeac3cc9f011e91258dd403abd5d3fa643358f5972067647",
     "repoId": 1484660908,
     "firstSeen": "2026-12-08T13:23:59.735Z"
+  },
+  "seigann.magpie-usage@0.2.32": {
+    "commit": "8074336d75becc4ad5360b30678db695f0cc1b20",
+    "contentHash": "cce62af1c3a3a3f7cad743e7fdf0479cc2eca7f2b090a40178dd06236db4a22f",
+    "repoId": 1484660908,
+    "firstSeen": "2026-12-24T04:12:19.256Z"
   },
   "sekaikunkun.wecom-agent-bridge@0.2.1": {
     "commit": "c046de9c3fd25d3194942078692cae5f09da573a",
@@ -32074,6 +32110,18 @@
     "contentHash": "f25cc7d568d5bf0ef74e3cae07f010569edc71f4d2d1f55400a1279a90a05982",
     "repoId": 1498372870,
     "firstSeen": "2026-12-15T21:43:30.823Z"
+  },
+  "yjun1806.bot-flow@0.0.9": {
+    "commit": "ac448518e5ec7d60cc96255b63d58b22dbc83cdc",
+    "contentHash": "12eea097e6f222d076575abf54fc5c2b45b4f6fd9a8c25681ad53b4ab69be8cb",
+    "repoId": 1508808867,
+    "firstSeen": "2026-12-24T04:12:19.256Z"
+  },
+  "yjw7yao.like-mira-4layers@0.2.3": {
+    "commit": "37bf2cb89c9dfa89cf903162afb8b48eed635bb9",
+    "contentHash": "84325e3f0fec4b20e58445efd446b6efd643d7545834c35db47be7fa08fe0ca5",
+    "repoId": 1508811908,
+    "firstSeen": "2026-12-24T04:12:19.256Z"
   },
   "ymriri.intranet-share@0.5.0": {
     "commit": "33754ebf2237c879037eb494a3bdd006ec752c6a",
