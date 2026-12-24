@@ -14177,6 +14177,12 @@
     "repoId": 1493332040,
     "firstSeen": "2026-12-24T17:14:30.926Z"
   },
+  "iret77.sftp-commander@1.1.1": {
+    "commit": "204166f3fe1e2a0e6794a9cc830f83242c34d3a6",
+    "contentHash": "b599134054ca4186b66c98ac0bcdfce7d12049459b2d6be186c1cf413529eed5",
+    "repoId": 1493332040,
+    "firstSeen": "2026-12-24T19:42:43.373Z"
+  },
   "irozuku.backdrop@1.0.1": {
     "commit": "bc3debba7226ebc07f76151ed7d55a018b92de0e",
     "contentHash": "378312c8197d391a834f1e925a5c23b37711d3467695844b255d6ca874cccace",
@@ -23314,6 +23320,12 @@
     "contentHash": "ce4cdbca59744bb2e6c6461920eae8b53e37a667fcc4b1912b9507976873e559",
     "repoId": 1473995815,
     "firstSeen": "2026-12-23T19:42:44.747Z"
+  },
+  "olegoliyar-cmd.oliyar-uk@1.4.322": {
+    "commit": "dcadc963727416c890dd338903957fa1df92ef02",
+    "contentHash": "ddb0fb3d573698a835515a1829f8214f40b809bd6d199f0b02d9decf901ac3c6",
+    "repoId": 1473995815,
+    "firstSeen": "2026-12-24T19:42:43.373Z"
   },
   "omar227.peon-ping@1.0.0": {
     "commit": "e639627eb4029d1b602cfe42689b0061a1a92915",
