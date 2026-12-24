@@ -3692,6 +3692,12 @@
     "repository": "huynhhuy1401/agent-inspector",
     "firstSeen": "2026-12-09T21:42:44.799Z"
   },
+  "hydrangeas.codespaces": {
+    "repoId": 1508769647,
+    "ownerId": 845050,
+    "repository": "hydrangeas/orca-codespaces",
+    "firstSeen": "2026-12-24T02:08:42.872Z"
+  },
   "hyein-cbio.openrig-for-orca": {
     "repoId": 1456793946,
     "ownerId": 142622296,
@@ -6133,6 +6139,18 @@
     "ownerId": 216087579,
     "repository": "onderaktas54/agent-handoff",
     "firstSeen": "2026-12-07T13:42:53.500Z"
+  },
+  "oprogramadorreal.adversarial-collab": {
+    "repoId": 1507087169,
+    "ownerId": 54915893,
+    "repository": "oprogramadorreal/adversarial-collab",
+    "firstSeen": "2026-12-24T02:08:42.872Z"
+  },
+  "oprogramadorreal.monorepofy": {
+    "repoId": 1507434674,
+    "ownerId": 54915893,
+    "repository": "oprogramadorreal/monorepofy",
+    "firstSeen": "2026-12-24T02:08:42.872Z"
   },
   "orvillelim.code-explainer": {
     "repoId": 1458765176,
