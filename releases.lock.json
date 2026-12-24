@@ -3725,6 +3725,12 @@
     "repoId": 1499592408,
     "firstSeen": "2026-12-19T07:08:31.074Z"
   },
+  "bertrank.stryl-bot@0.4.0": {
+    "commit": "845a4f2348db09cb52272a602da2bc930a252c0c",
+    "contentHash": "f4b85eec89db381794337f489db3729fb7adb3c9c585819dc24def39c4f119af",
+    "repoId": 1499592408,
+    "firstSeen": "2026-12-24T05:20:55.421Z"
+  },
   "bf16-ai.bf16@1.0.0": {
     "commit": "a83d935f7f14bcc6825764fc8ed0dee7e7b7cf35",
     "contentHash": "ee1ee29f34ac8401e9d4fd470cd5114e539d1d497a99cbabe1ba1b55c16610ee",
@@ -32134,6 +32140,12 @@
     "contentHash": "56b4354354ca1e81ce592df8c56b91f53e695ba20a469976feb854dba46ec822",
     "repoId": 1509585523,
     "firstSeen": "2026-12-24T05:09:24.600Z"
+  },
+  "yetiz-org.database-tools@0.2.0": {
+    "commit": "06fe9f95df4f5faa6785066479fe07a67501fa6e",
+    "contentHash": "dc0a91242dd57cc80578a55440bc33c8fba5a268a62484239f04ae5405765f03",
+    "repoId": 1509585523,
+    "firstSeen": "2026-12-24T05:20:55.421Z"
   },
   "yhwucn12-cell.visual-canvas@0.3.0": {
     "commit": "d7f8ecd877398d5e31e34ff7bf8e427c16b8deb5",
