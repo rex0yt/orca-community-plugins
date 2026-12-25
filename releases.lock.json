@@ -12383,6 +12383,12 @@
     "repoId": 1506019342,
     "firstSeen": "2026-12-25T02:20:05.810Z"
   },
+  "guihirsch.bot-blobs@3.0.1": {
+    "commit": "d595a9adade93e10194439c130d98d05d9aa9ae6",
+    "contentHash": "a086af4c9fcdf2723ee46dda6a2bc0c0aacd3a2891f99b741193323a931df592",
+    "repoId": 1506019342,
+    "firstSeen": "2026-12-25T14:10:46.110Z"
+  },
   "guilatrova.bot-kanban-board@0.1.1": {
     "commit": "db8eafddba98433aa636ca9312564f28f9bf7d2f",
     "contentHash": "66517cc2890db5524903ce747c3ae04096f1ba94e8742d07192d0020bd25e3f3",
@@ -13672,6 +13678,12 @@
     "contentHash": "73c8e473b13d11a3241c0cf2c90b1073630aa82e238d9879bb70c8944d3e987f",
     "repoId": 1507278416,
     "firstSeen": "2026-12-25T10:09:46.142Z"
+  },
+  "iamroma.running-thread-board@0.5.0": {
+    "commit": "29630e09f8280cb85c52423284dbd4d65923cab2",
+    "contentHash": "cc0c8ada8b73551695f5e15809cb61e3ceae9b1723068529d4b9cc179b1fd0d7",
+    "repoId": 1507278416,
+    "firstSeen": "2026-12-25T14:10:46.110Z"
   },
   "ianluo.orange-robot@0.2.0": {
     "commit": "9d56ca2615763a15e22ff55c52f7987c7fa8d1fb",
@@ -26747,6 +26759,12 @@
     "repoId": 1508633607,
     "firstSeen": "2026-12-25T10:35:11.774Z"
   },
+  "robinkit.agy-quota@0.6.2": {
+    "commit": "1fa2f8fe9ed8fd968b09f7f6f8144280d5c6d814",
+    "contentHash": "65c022cc9121bf700212beabbd33e70865218a3ad4f5c0318b7243520a6b2995",
+    "repoId": 1508633607,
+    "firstSeen": "2026-12-25T14:10:46.110Z"
+  },
   "robinkit.mihomo-deck@0.1.0": {
     "commit": "d452e1545e3e9ef1db71bab05d46bc923726f0cc",
     "contentHash": "6604d7d6ba4a8214bc7d4259e87001545b7ea5e78e7b70b8bf389e31a39e804e",
@@ -27820,6 +27838,12 @@
     "contentHash": "18cd8190f9b888984d1048ed8bc9ee1ca861f266d687dfed308a527fdeb52636",
     "repoId": 1501468882,
     "firstSeen": "2026-12-24T05:09:24.600Z"
+  },
+  "selenehyun.verdict@0.11.0": {
+    "commit": "d62a94ffa9ff5f7ac2947238066622c7c9b42c7d",
+    "contentHash": "baaa21ad8f5ef078012bf5a4b26d554b8373e8bc1ae799e1e4c1333ca1432c35",
+    "repoId": 1501468882,
+    "firstSeen": "2026-12-25T14:10:46.110Z"
   },
   "selenehyun.verdict@0.4.2": {
     "commit": "ed9513ff84a00c5f3bd91d4708e250629255567a",
@@ -30418,6 +30442,12 @@
     "contentHash": "ce70f361883d4c61da42a01401206e51e900e61d0e30dd63a503096f2a168186",
     "repoId": 1181952751,
     "firstSeen": "2026-12-22T14:42:42.059Z"
+  },
+  "the0807.git-graph-plus@1.2.0": {
+    "commit": "f1e493256da14158b697788e60bded13f77aa765",
+    "contentHash": "627eb396a553c1772f9d4558661d98bea29a9fdc4f4b78fb5be406155b93c4a7",
+    "repoId": 1181952751,
+    "firstSeen": "2026-12-25T14:10:46.110Z"
   },
   "thegram-one.thegram@5.19.0": {
     "commit": "4db3f0f6bd507ef1d95d2ba8d34cfd1ed9451c3d",
@@ -35308,6 +35338,12 @@
     "contentHash": "4be932a050a4558f62839fedb9d23696260fbf5fde0f01303b70da268078996d",
     "repoId": 1482954506,
     "firstSeen": "2026-12-25T11:14:30.919Z"
+  },
+  "zhucl1006.needs-you-inbox@0.7.6": {
+    "commit": "278487b503b16cf9721c26a53f99e6079f7f3bdb",
+    "contentHash": "ead6dead9bcd0c2f5b4636297f23d974ffaac1afe4477fdd590dff563c6ee1be",
+    "repoId": 1482954506,
+    "firstSeen": "2026-12-25T14:10:46.110Z"
   },
   "zifengjiang.workspace-namer@0.1.2": {
     "commit": "17236b68aaadab479027b656403aa23b3813a535",
