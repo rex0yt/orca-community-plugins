@@ -16799,6 +16799,12 @@
     "repoId": 1444752803,
     "firstSeen": "2026-12-23T10:22:41.069Z"
   },
+  "krautdawg.vergabemeister@1.1.0": {
+    "commit": "20067be1281133e010d3a7f65458d3203a6869d5",
+    "contentHash": "16b34ecd5c0309319e55a3f6fdd9b7ac2a096df1e2a424a81dfa83e237d70576",
+    "repoId": 1444752803,
+    "firstSeen": "2026-12-25T22:42:14.207Z"
+  },
   "kslive.claude-limits@1.1.0": {
     "commit": "e0089befef54c7720a6ab9c3e3a24eaec2f2703b",
     "contentHash": "f100c87aeebddde3708c405f9f50db34071e89af5dae9dc2f69c1491536897cf",
