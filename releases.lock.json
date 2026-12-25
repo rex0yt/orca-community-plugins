@@ -19703,6 +19703,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-25T05:42:45.111Z"
   },
+  "matrix7095.owlgate@5.2.12": {
+    "commit": "4d47539baf4fff36b236a7219930e0e8684386a0",
+    "contentHash": "04aad45cfd41438a5bd0779cb1cec0c08c556ad33a2a977b98e10991991a1d87",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-25T08:42:57.187Z"
+  },
   "matrix7095.owlgate@5.2.2": {
     "commit": "dd39f78f9a0a8c91f552b1aef841fd4367c42e17",
     "contentHash": "051662c126d277ab4d890271fcb1971685591b77c398de74867f42bb8818dfb0",
@@ -30658,6 +30664,12 @@
     "contentHash": "c9a9e652a5b32e50d1d202a2e7f7d7542e1a41cbf4e1d4b5735ac9701e994d27",
     "repoId": 1469049764,
     "firstSeen": "2026-12-04T08:20:57.739Z"
+  },
+  "tornadodai.bot-office@0.18.0": {
+    "commit": "4a7506e7dd08cb93e8dd1144eccf7dec748e1a2c",
+    "contentHash": "116183fdf26e566293119315695f839fa6c949e8c6b99b3625cd6e453a2df616",
+    "repoId": 1469049764,
+    "firstSeen": "2026-12-25T08:42:57.187Z"
   },
   "tornadodai.bot-office@0.2.0": {
     "commit": "59c1f33b8c6a1c4689ab4c966caed1d673fea4fb",
