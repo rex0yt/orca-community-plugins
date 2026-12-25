@@ -10199,6 +10199,12 @@
     "repoId": 1463064377,
     "firstSeen": "2026-11-18T17:55:27.417Z"
   },
+  "erow.bot-monitor@0.2.0": {
+    "commit": "8ba3a77a648d4869034da47117dc55ec2ad82411",
+    "contentHash": "82e5aa1621edde7040609683b10b1a4c0cb6ecc3f6178537ca255e1e72461f30",
+    "repoId": 1511683493,
+    "firstSeen": "2026-12-25T19:09:52.952Z"
+  },
   "erywim.subagent-canvas@0.1.3": {
     "commit": "a323e5f56a9743e801fc09ab9daf6098dc623df3",
     "contentHash": "068eca5064cc01e38ae003b2a56dad1dd091808ddc5c0e5b7f1580cf7adb754a",
@@ -15190,6 +15196,12 @@
     "contentHash": "9c744e7a9ad80148eef53f09133552f5a0a49ff50b64be398f8bc9ca1334a288",
     "repoId": 1486173516,
     "firstSeen": "2026-12-15T21:09:15.552Z"
+  },
+  "janvier-s.agent-voice@1.30.0": {
+    "commit": "546278000a5c1d7a8ca291f66e6b98fb220386c4",
+    "contentHash": "8b87c66e6eaea3811d81ddec7bcb54e3a9b03427ad1187bf308a3a7f9c437434",
+    "repoId": 1502437950,
+    "firstSeen": "2026-12-25T19:09:52.952Z"
   },
   "janvier-s.agent-voice@1.4.3": {
     "commit": "b70611fd1096d992898768499bf1f238ee1e19a7",

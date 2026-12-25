@@ -2798,6 +2798,12 @@
     "repository": "eRom/orca-plugin-human-scratchpad",
     "firstSeen": "2026-11-18T17:55:27.417Z"
   },
+  "erow.bot-monitor": {
+    "repoId": 1511683493,
+    "ownerId": 7524356,
+    "repository": "erow/orca-bot-monitor",
+    "firstSeen": "2026-12-25T19:09:52.952Z"
+  },
   "erywim.subagent-canvas": {
     "repoId": 1473272922,
     "ownerId": 59912860,
