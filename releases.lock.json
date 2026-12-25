@@ -25277,6 +25277,12 @@
     "repoId": 1509471163,
     "firstSeen": "2026-12-25T04:08:55.588Z"
   },
+  "poususer.video-reader@0.6.0": {
+    "commit": "f5d460f19590346bc5d898a95032848395704c25",
+    "contentHash": "ff19f108f1186cdf4d30dfea070ccd557140989319961cc80e2228c3c7c2141e",
+    "repoId": 1509471163,
+    "firstSeen": "2026-12-25T09:21:09.348Z"
+  },
   "pr1p.inky@1.0.0": {
     "commit": "83be43007d3c6eb8fdaf665ea7aa74d2625cfc76",
     "contentHash": "347b7c8e6688a16efd97ed435de405c4c7b49522dc2f3a5b94de7238364197d0",
@@ -32128,6 +32134,12 @@
     "contentHash": "b1508594556dc4a31ed61782a48393a13af6aeed2581d52bdcedb634ff411d5a",
     "repoId": 1458095834,
     "firstSeen": "2026-11-18T22:39:52.899Z"
+  },
+  "wilsonliu123.bot-fleet@0.10.0": {
+    "commit": "a7f08dbd6d68d8c29622c8dad299b3b126c2dc3b",
+    "contentHash": "dd2a6afbc66671e6b8d21f015b6d7a4a984aa87e8949e23d4dc4ce8ff39d3638",
+    "repoId": 1500074142,
+    "firstSeen": "2026-12-25T09:21:09.348Z"
   },
   "wilsonliu123.bot-fleet@0.2.1": {
     "commit": "df0c82068cd0d9c4c3f1f8e257329bb59f4f6fd3",
