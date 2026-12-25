@@ -827,6 +827,12 @@
     "repository": "ArnaudRinquin/orca-pomodoro",
     "firstSeen": "2026-11-10T09:59:04.512Z"
   },
+  "aronnaxlin.share-card": {
+    "repoId": 1511244688,
+    "ownerId": 87559395,
+    "repository": "aronnaxlin/orca-share-card",
+    "firstSeen": "2026-12-25T11:42:51.973Z"
+  },
   "arookieofc.jetbrains-icons": {
     "repoId": 1468603981,
     "ownerId": 186315048,
@@ -1372,6 +1378,12 @@
     "ownerId": 19274407,
     "repository": "caleadfooter/System-Monitor",
     "firstSeen": "2026-12-17T13:08:38.979Z"
+  },
+  "calebrussel77.universal-pip": {
+    "repoId": 1511294289,
+    "ownerId": 47649034,
+    "repository": "calebrussel77/orca-universal-pip",
+    "firstSeen": "2026-12-25T11:42:51.973Z"
   },
   "callumjmac.talkback": {
     "repoId": 1466937290,
@@ -6235,6 +6247,12 @@
     "ownerId": 26115243,
     "repository": "NilsFreund/orca-pitchfork-stacks",
     "firstSeen": "2026-12-15T17:09:10.664Z"
+  },
+  "ningzimu.bot-hub": {
+    "repoId": 1511029670,
+    "ownerId": 33387665,
+    "repository": "ningzimu/orca-bot-hub",
+    "firstSeen": "2026-12-25T11:42:51.973Z"
   },
   "ninjars.pr-radar": {
     "repoId": 1473090779,
