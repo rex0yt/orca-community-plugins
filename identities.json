@@ -1577,6 +1577,12 @@
     "repository": "chengzi0103/orca-workbuddy-balance",
     "firstSeen": "2026-12-06T09:16:28.197Z"
   },
+  "chenpu17.eyecare-themes": {
+    "repoId": 1511152563,
+    "ownerId": 225580689,
+    "repository": "chenpu17/orca-eyecare-themes",
+    "firstSeen": "2026-12-25T09:42:48.937Z"
+  },
   "cherry-game.one-dark-pro-night-flat": {
     "repoId": 1508506464,
     "ownerId": 74775119,
@@ -9025,6 +9031,12 @@
     "ownerId": 33230030,
     "repository": "wy3388/orca-ollama-usage",
     "firstSeen": "2026-12-09T09:45:34.052Z"
+  },
+  "wynnhao.agent-avatars": {
+    "repoId": 1511119704,
+    "ownerId": 134794451,
+    "repository": "Wynnhao/orca-agent-avatars",
+    "firstSeen": "2026-12-25T09:42:48.937Z"
   },
   "x-taqu.japanese": {
     "repoId": 1475175914,
