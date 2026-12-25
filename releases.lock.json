@@ -23405,6 +23405,12 @@
     "repoId": 1509651683,
     "firstSeen": "2026-12-24T11:42:38.218Z"
   },
+  "oddieradhie.delivery-desk@0.2.2": {
+    "commit": "65e1ada0b766a6d499b2300ce3b4c06012f8f5dd",
+    "contentHash": "9c8ed276ae5984fe01116877f3802a7db9a0515176fd16c1c9dc6668c61a5157",
+    "repoId": 1509651683,
+    "firstSeen": "2026-12-25T05:19:59.218Z"
+  },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
     "contentHash": "6013213ee5e60a0dd747ed459b364c713a3df996c5656d9c7e2c85ca73b31439",
