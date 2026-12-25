@@ -19517,6 +19517,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-25T02:42:33.206Z"
   },
+  "matrix7095.owlgate@5.2.11": {
+    "commit": "504f98cb2c82e645fc0c6f7623c9d7129eed0718",
+    "contentHash": "1e61e54e0275ca60d131e9d71e90f2236d7042545bbad11ba82220cb19bb6bee",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-25T05:42:45.111Z"
+  },
   "matrix7095.owlgate@5.2.2": {
     "commit": "dd39f78f9a0a8c91f552b1aef841fd4367c42e17",
     "contentHash": "051662c126d277ab4d890271fcb1971685591b77c398de74867f42bb8818dfb0",
@@ -20344,6 +20350,12 @@
     "contentHash": "f8de03c977769c31b9b16c5e1aed4e59117ca7bd58611cfb293295388d9be325",
     "repoId": 1483065336,
     "firstSeen": "2026-12-23T13:24:01.387Z"
+  },
+  "meteorpark.looknmedam@0.23.0": {
+    "commit": "396bf0e4e21cbc0780a7b0f2371ee18ea8b3e661",
+    "contentHash": "2d2cced446e3168d4ba4c6a9348dd96e43f469666b8c15928bc41fee4cc3a535",
+    "repoId": 1483065336,
+    "firstSeen": "2026-12-25T05:42:45.111Z"
   },
   "meteorpark.looknmedam@0.8.0": {
     "commit": "2e010e8f3a77e1a62adc8c963f8c55dce8f9c6bc",
@@ -24106,6 +24118,12 @@
     "contentHash": "1650c31ed147722d1e253951d213c9232f274300c513e27f9ed82b54beb903e8",
     "repoId": 1505086990,
     "firstSeen": "2026-12-25T01:11:02.591Z"
+  },
+  "otherwow.bot-attendance@1.5.8": {
+    "commit": "51d309c032c790f48bf3d5e54b3811ee4ba77061",
+    "contentHash": "84f27261d2beb762984ce2517721294eec2e99b87136c7daab99bf50e6c93cf8",
+    "repoId": 1505086990,
+    "firstSeen": "2026-12-25T05:42:45.111Z"
   },
   "othmanadi.md-audio-speech@1.1.0": {
     "commit": "3bac66e9b8248b20786edea7386352136a06215b",
@@ -32890,6 +32908,12 @@
     "contentHash": "3c9db2b6f4919bd4c3bf12d6bbdc4647cc1916c7b482f580f4dc78b5bd80d15a",
     "repoId": 1499615835,
     "firstSeen": "2026-12-25T04:21:41.692Z"
+  },
+  "x7peeps.bot-world-cn@1.7.34": {
+    "commit": "5b517b9eedfe9562c37424d73cb0ac11c689d0ac",
+    "contentHash": "6913dfc6802b25176ada971637847c7cc79397e0d98a4c64bf8d4a933023c8fe",
+    "repoId": 1499615835,
+    "firstSeen": "2026-12-25T05:42:45.111Z"
   },
   "x7peeps.bot-world-cn@1.7.7": {
     "commit": "6851284a206eb77e0e6b837044f2763ced26b1b5",
