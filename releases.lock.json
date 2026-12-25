@@ -15191,6 +15191,12 @@
     "repoId": 1498884997,
     "firstSeen": "2026-12-24T13:42:28.629Z"
   },
+  "jibeoy.mission-board@0.2.2": {
+    "commit": "6afab1ce7c9b4687f625dda8729f91102b6d52a4",
+    "contentHash": "f657cbcfe750f7d83c985d6f6695a37e7e40edbe1ef12597a8528bb245b7040c",
+    "repoId": 1498884997,
+    "firstSeen": "2026-12-25T07:20:54.523Z"
+  },
   "jig-harness.jig@0.1.0": {
     "commit": "bb5165ac4c679b7c3e35ff215f0e84a8d57ab1ae",
     "contentHash": "914cf36187e905247a9d9ee42ee5a4947618ba5b29b798e9133c837043a48c9f",
@@ -27826,6 +27832,12 @@
     "contentHash": "327c7eeab052af8162b27056b5ae4dfae3eba2cf2b8ff1e58b64430668170afb",
     "repoId": 1469873517,
     "firstSeen": "2026-11-24T08:42:52.411Z"
+  },
+  "serjd1t.reverse-ssh@1.2.1": {
+    "commit": "550241a97a27f4c314ec2991e17cadea5b772630",
+    "contentHash": "be02727bee93afa4819de328ad66b5e97dae8c4e67f222009a13b020b0690106",
+    "repoId": 1469873517,
+    "firstSeen": "2026-12-25T07:20:54.523Z"
   },
   "serpiff.serpiff@0.1.0": {
     "commit": "9a1c57f3a9bf96ce64d918ac56b8e711bb406fdb",
