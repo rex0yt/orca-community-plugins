@@ -15365,6 +15365,12 @@
     "repoId": 1509231966,
     "firstSeen": "2026-12-25T14:42:16.742Z"
   },
+  "jhonatanmedeiros.agent-tavern@0.27.3": {
+    "commit": "1f6f7431983d76edf9b8aa97eabd853170870545",
+    "contentHash": "11c563ece8f47bf5c2a75adb1e7eb58ca0a6d3c37d7758fd2fda7377458299bf",
+    "repoId": 1509231966,
+    "firstSeen": "2026-12-25T16:16:09.819Z"
+  },
   "jiang-xiaoxing.quiet-usage@1.0.1": {
     "commit": "8195fc80455e2aab604efed66c64b126567580ba",
     "contentHash": "013d484f6f1cd1f8d3c5e686c8ad3a085ec2a11982aee3285d7902cfcf696984",
@@ -18250,6 +18256,12 @@
     "contentHash": "4ceeebad5208cc36d525c7adc41bc3513776051d0f025150f202598a07dc6f74",
     "repoId": 1509502592,
     "firstSeen": "2026-12-25T15:42:48.314Z"
+  },
+  "liujungh.project-memory@1.2.7": {
+    "commit": "0581cb76d4d0729903b3bec03914d70df1b87fe8",
+    "contentHash": "b649dbf08d41db3c0d1aafab068036fd209d95b95ae4a992109c063fe6ce9357",
+    "repoId": 1509502592,
+    "firstSeen": "2026-12-25T16:16:09.819Z"
   },
   "liuqhahah.work-dashboard@0.1.0": {
     "commit": "ce70a9e49745b8687af8d13a812cf9b179d26fa9",
@@ -23542,6 +23554,12 @@
     "contentHash": "b4ce32888d20bc36aeea094407e713378a76fc03a68a8a9f7b5fa793abf81f13",
     "repoId": 1511029670,
     "firstSeen": "2026-12-25T11:42:51.973Z"
+  },
+  "ningzimu.bot-hub@0.1.1": {
+    "commit": "3e1167ebbb863cb55d45e023e001864a5abf0c3b",
+    "contentHash": "c0ad160ca51674b8751319288f7c22160b28c0ae41dfb5161a69b38a603fe10a",
+    "repoId": 1511029670,
+    "firstSeen": "2026-12-25T16:16:09.819Z"
   },
   "ninjars.pr-radar@0.2.1": {
     "commit": "7d674b7559f5ff94b2b0ac684072318f5316d6cc",
@@ -33209,6 +33227,12 @@
     "repoId": 1511513326,
     "firstSeen": "2026-12-25T15:42:48.314Z"
   },
+  "wsiscool.onsite-ssh-tunnel@0.1.2": {
+    "commit": "fae118cdf31e8e563a7c6e4a7355fa03868b6ee8",
+    "contentHash": "c334aac7b5d8dca92bf68c315781510391f03babc8108b44a17f8ed49ad16b9a",
+    "repoId": 1511513326,
+    "firstSeen": "2026-12-25T16:16:09.819Z"
+  },
   "wsiscool.sftp-manager@0.2.1": {
     "commit": "0d82d7634a38b0282a5aaf1afcb0d79fcd11c0eb",
     "contentHash": "95cc0a78225a74521ae95eeb0dcf5db6dadb4e174e352c4c8f5a23cc536f3d90",
@@ -33923,6 +33947,12 @@
     "repoId": 1506550233,
     "firstSeen": "2026-12-25T09:42:48.937Z"
   },
+  "xiaosenho.db-studio@0.9.2": {
+    "commit": "4b957b2ab0ef4e089a87c0c61ea354e5c4eea698",
+    "contentHash": "944c3442cda0c4cb976c213a591a6e4fb747bb087d0f22fdf44c3547673bc940",
+    "repoId": 1506550233,
+    "firstSeen": "2026-12-25T16:16:09.819Z"
+  },
   "xidoke.showroom@1.0.0": {
     "commit": "121ed3e25e8f25b8f554a81f8c65ad3829bd707a",
     "contentHash": "6df199051c019a6f4270ffc7854265bba29e794a4e1f57085b364bb6de2d216d",
@@ -34534,6 +34564,12 @@
     "contentHash": "56b4354354ca1e81ce592df8c56b91f53e695ba20a469976feb854dba46ec822",
     "repoId": 1509585523,
     "firstSeen": "2026-12-24T05:09:24.600Z"
+  },
+  "yetiz-org.database-tools@0.10.0": {
+    "commit": "fd471afb8ab76d7339bb95334cb8163c008dfee6",
+    "contentHash": "b83b9b328c6eb2283e057888b3e74d51cd8043cacb123777266cbdf1e0b0b844",
+    "repoId": 1509585523,
+    "firstSeen": "2026-12-25T16:16:09.819Z"
   },
   "yetiz-org.database-tools@0.2.0": {
     "commit": "06fe9f95df4f5faa6785066479fe07a67501fa6e",
