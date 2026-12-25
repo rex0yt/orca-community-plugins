@@ -16001,6 +16001,12 @@
     "repoId": 1495339331,
     "firstSeen": "2026-12-20T10:14:33.160Z"
   },
+  "kingkk469.cloud-progress@1.1.0": {
+    "commit": "17b191a1474e7d8bcffad8557814090b21d21adb",
+    "contentHash": "ff72b5103170c9607756698910a665c5ae8a2c5f9435119d0e586673cee734c3",
+    "repoId": 1495339331,
+    "firstSeen": "2026-12-25T01:42:53.004Z"
+  },
   "klausbegnis.agent-center@0.1.0": {
     "commit": "c726b5c81798cf1ccc0d3a44e4dee0f1cad071c4",
     "contentHash": "92a41e8a73f6675680890878ced01a1f56c9247e35514712002a1174474a90db",
@@ -17644,6 +17650,12 @@
     "contentHash": "45bcdd80345019f8cfc2c6f3f4804772edf8a117fb7b2eb9167716fd38c4ac24",
     "repoId": 1509502592,
     "firstSeen": "2026-12-25T00:07:43.422Z"
+  },
+  "liujungh.project-memory@1.2.2": {
+    "commit": "eb7d39c4745e2db09b1e138759df595a4e8f1662",
+    "contentHash": "cdf62aa883bc110a81cf6ae471f4abbff788b24456e1024dbc01acecd086572b",
+    "repoId": 1509502592,
+    "firstSeen": "2026-12-25T01:42:53.004Z"
   },
   "liuqhahah.work-dashboard@0.1.0": {
     "commit": "ce70a9e49745b8687af8d13a812cf9b179d26fa9",
@@ -33604,6 +33616,12 @@
     "contentHash": "e778fb08ca4e4d1b6bfa861f4211d626a0c42862b0ed7710ef6f98013fbb9021",
     "repoId": 1490958748,
     "firstSeen": "2026-12-25T00:50:57.923Z"
+  },
+  "yohangwak.quick-prompts@1.0.14": {
+    "commit": "4146ff6dc214c821d5b392965f5390323c9706d1",
+    "contentHash": "2fa80f8365845d85e7a94722390fcc6894a8ac2bce129bdbc9f64a66efc1b948",
+    "repoId": 1490958748,
+    "firstSeen": "2026-12-25T01:42:53.004Z"
   },
   "yohangwak.quick-prompts@1.0.2": {
     "commit": "8787e2a2157291d5ab62dd270ab8a0ba214a2a11",
