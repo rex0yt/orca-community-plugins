@@ -27431,6 +27431,12 @@
     "repoId": 1446721393,
     "firstSeen": "2026-12-25T10:09:46.142Z"
   },
+  "satangbudsai.git-control@0.26.0": {
+    "commit": "991a9b7d9787e97b733b03d91280b7a262874fdb",
+    "contentHash": "f85e41b706d13aed56d9829c49e87e2ed693350506b912141f8b1671c7151e2e",
+    "repoId": 1446721393,
+    "firstSeen": "2026-12-25T12:42:50.093Z"
+  },
   "satangbudsai.git-control@0.5.0": {
     "commit": "8636505234ddbdf16a82bbabd45c8b5d555c822d",
     "contentHash": "60a2104bc4ef2e338672cb61aa392cb41ca076893044d13bfbdc8e6fa817d713",
