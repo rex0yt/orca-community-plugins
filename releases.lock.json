@@ -7955,6 +7955,12 @@
     "repoId": 1510028556,
     "firstSeen": "2026-12-25T03:42:57.411Z"
   },
+  "denszh.colab-monitor@2.1.0": {
+    "commit": "859994385b574cfc5941d13b57cdaa61890e074a",
+    "contentHash": "4654bad9e7c0b76c4076e849dc434b7b08fd2d5090ea4372e85cf99b5a1d267e",
+    "repoId": 1510028556,
+    "firstSeen": "2026-12-25T04:42:23.864Z"
+  },
   "desk36hq.quotamax@0.1.0": {
     "commit": "e31ce8952092bc8ea356cda1973366c87032000c",
     "contentHash": "a0bd4328e5437dff9da26bf4ae15a860b2b3bbdafb24b55bc858848e79a6c47a",
@@ -10648,6 +10654,12 @@
     "contentHash": "f0b35679309d8828e527ff2afd172eff63f9b0cf7083165811fd2e4ed0bb936f",
     "repoId": 1507335671,
     "firstSeen": "2026-12-25T02:20:05.810Z"
+  },
+  "felixwf.team-atlas@1.11.4": {
+    "commit": "b51b2fbc8aeed473c2d6b7703309beff3d934075",
+    "contentHash": "a5f9ca0bd1fdf1c6db0c92f824713f81cdce3a4621ca9c6220b1dd013cc5ea9f",
+    "repoId": 1507335671,
+    "firstSeen": "2026-12-25T04:42:23.864Z"
   },
   "fernando24164.clippy-companion@0.1.0": {
     "commit": "6e966f2639336e61b856538bccac848e1d99d872",
