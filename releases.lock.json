@@ -31553,6 +31553,12 @@
     "repoId": 1494515637,
     "firstSeen": "2026-12-13T02:11:10.312Z"
   },
+  "uiuing.device-monitor@0.1.2": {
+    "commit": "d837edc97e98296f801b8cc1808483497b605953",
+    "contentHash": "dbad5ede709beda34ac992a2da866fb6cb626c57dad5bc079232b9971e60f05b",
+    "repoId": 1494515637,
+    "firstSeen": "2026-12-25T21:42:25.886Z"
+  },
   "undevun.jetbrains-icons@0.1.0": {
     "commit": "1ef416fbf5b771f8e975a816234fae33bbf88608",
     "contentHash": "e4825229c0266aee4ad273768227ab3e07595d7aff26650baa55dcc3f10c28db",
@@ -32212,6 +32218,12 @@
     "contentHash": "5ee40949fda437779224f2faf4e04819e00890a91826c2eaab8d942cf344eb67",
     "repoId": 1450989917,
     "firstSeen": "2026-12-07T18:57:31.041Z"
+  },
+  "w00kyz.chamada@0.2.1": {
+    "commit": "b71c2981f9590380834d09d73fb921bc4730a5fc",
+    "contentHash": "cae96d338707aa96ed2d196edf25da7e7771d58e4e900fb4a5bfae1c93839971",
+    "repoId": 1511830518,
+    "firstSeen": "2026-12-25T21:42:25.886Z"
   },
   "wahaha1024.inkstone-theme@0.5.0": {
     "commit": "aa707ec5e38ba39b9c5225757fc7308999e6bb1f",
