@@ -1745,6 +1745,12 @@
     "repository": "cmoussalli/OrcaPlugin-DotNet",
     "firstSeen": "2026-12-09T12:10:52.833Z"
   },
+  "cnltx.vscode-one-dark-pro-custom": {
+    "repoId": 1511056337,
+    "ownerId": 103509585,
+    "repository": "cnltx/orca-vscode-one-dark-pro-custom",
+    "firstSeen": "2026-12-25T07:09:38.210Z"
+  },
   "cnzgray.mattpocock-workflow": {
     "repoId": 1457826992,
     "ownerId": 5411281,
@@ -2158,6 +2164,12 @@
     "ownerId": 230369533,
     "repository": "dengsixue-stack/mail-trigger",
     "firstSeen": "2026-12-15T08:10:38.357Z"
+  },
+  "dengtongcai.livebar": {
+    "repoId": 1505782138,
+    "ownerId": 19345710,
+    "repository": "dengtongcai/orca-livebar",
+    "firstSeen": "2026-12-25T07:09:38.210Z"
   },
   "dennib.finline": {
     "repoId": 1446064030,
@@ -9055,6 +9067,12 @@
     "ownerId": 70587383,
     "repository": "xidoke/orca-showroom-theme",
     "firstSeen": "2026-12-24T14:10:18.960Z"
+  },
+  "xingyuli.dirty-repos": {
+    "repoId": 1511053897,
+    "ownerId": 3337431,
+    "repository": "xingyuli/orca-dirty-repos",
+    "firstSeen": "2026-12-25T07:09:38.210Z"
   },
   "xixian42.workinone": {
     "repoId": 1498606994,
