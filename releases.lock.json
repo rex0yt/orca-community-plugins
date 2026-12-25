@@ -15275,6 +15275,12 @@
     "repoId": 1455830705,
     "firstSeen": "2026-11-16T14:06:21.422Z"
   },
+  "jaylooloomi.cloud-tasks@1.0.1": {
+    "commit": "f3026fa02c97c3b147349dc1d1f8235f034db109",
+    "contentHash": "584377d06e71e91309739a454a0f7820b7711cbb86c65853c95587ce09fb9f5f",
+    "repoId": 1508796617,
+    "firstSeen": "2026-12-25T18:10:35.189Z"
+  },
   "jdflament.coordinator-board@1.1.0": {
     "commit": "efd32d89c7e31f546865d5c55d24034b8e1a6aef",
     "contentHash": "13c407f57ad7f7ec25879897e4c63355139ff69d3a18c191c796048610927ebc",
@@ -27041,6 +27047,12 @@
     "repoId": 1463480826,
     "firstSeen": "2026-11-19T01:04:43.432Z"
   },
+  "robosled.what-uses-my-ram@0.1.0": {
+    "commit": "d0967b72c3a14bbdab93c850d0ae7b0a9b08ccee",
+    "contentHash": "3595aed387486c41cc231610d5c39af744e625310b47b0fe3a2e244d4325fa19",
+    "repoId": 1511660114,
+    "firstSeen": "2026-12-25T18:10:35.189Z"
+  },
   "robshox.skill-tracker@0.1.1": {
     "commit": "4e74bf0f47e4ab34b961029a3bfc936b006fb7d7",
     "contentHash": "6ef3ade34acea22718928a9a20f66fd205db25c4ffd9d2d138a56cf09cb7f061",
@@ -34672,6 +34684,12 @@
     "contentHash": "b83b9b328c6eb2283e057888b3e74d51cd8043cacb123777266cbdf1e0b0b844",
     "repoId": 1509585523,
     "firstSeen": "2026-12-25T16:16:09.819Z"
+  },
+  "yetiz-org.database-tools@0.10.1": {
+    "commit": "3e80243a1311df8f231bb95ac5bbea85599b9f87",
+    "contentHash": "de8a08552d7dbc6af8bc257b6933ef459fbefa4a3ec56db263c9fb88713b125c",
+    "repoId": 1509585523,
+    "firstSeen": "2026-12-25T18:10:35.189Z"
   },
   "yetiz-org.database-tools@0.2.0": {
     "commit": "06fe9f95df4f5faa6785066479fe07a67501fa6e",

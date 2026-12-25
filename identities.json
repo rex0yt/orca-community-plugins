@@ -4484,6 +4484,12 @@
     "repository": "Javiervinus/vinus-arcade-orca",
     "firstSeen": "2026-11-12T21:13:05.981Z"
   },
+  "jaylooloomi.cloud-tasks": {
+    "repoId": 1508796617,
+    "ownerId": 17151884,
+    "repository": "jaylooloomi/orca-cloud-tasks",
+    "firstSeen": "2026-12-25T18:10:35.189Z"
+  },
   "jdflament.coordinator-board": {
     "repoId": 1452892838,
     "ownerId": 24875026,
@@ -7195,6 +7201,12 @@
     "ownerId": 106952857,
     "repository": "robMarcoPolo/orca-moonlight-theme",
     "firstSeen": "2026-11-19T00:35:51.572Z"
+  },
+  "robosled.what-uses-my-ram": {
+    "repoId": 1511660114,
+    "ownerId": 368756108,
+    "repository": "robosled/robosled-orca",
+    "firstSeen": "2026-12-25T18:10:35.189Z"
   },
   "robshox.skill-tracker": {
     "repoId": 1466930340,
