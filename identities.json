@@ -6560,6 +6560,12 @@
     "repository": "parallax-rn/parallax-orca",
     "firstSeen": "2026-12-16T13:16:10.519Z"
   },
+  "pariston-hill.agent-weave": {
+    "repoId": 1511262200,
+    "ownerId": 156459246,
+    "repository": "Pariston-Hill/orca-agent-weave",
+    "firstSeen": "2026-12-25T12:11:10.907Z"
+  },
   "parkth1026.parkth1026-pstack-orca": {
     "repoId": 1493113379,
     "ownerId": 18716852,
