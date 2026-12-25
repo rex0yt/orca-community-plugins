@@ -26381,6 +26381,12 @@
     "repoId": 1505681067,
     "firstSeen": "2026-12-21T13:42:25.640Z"
   },
+  "ranjeetre.cc-voice-button@1.0.5": {
+    "commit": "1cebe12f1f0b73942c18f1ca500d2661cc167065",
+    "contentHash": "dd675ec678e9d921878d9a4126be63727c7469015327bfe62a8699ce764873c6",
+    "repoId": 1511778226,
+    "firstSeen": "2026-12-25T20:42:27.484Z"
+  },
   "rasmusmaria26-cell.claudebridge@0.1.0": {
     "commit": "d08628c1f16b2b09834b4e82ce52fe6447beb116",
     "contentHash": "2cabcf2fd355ec9b11f44561a81aebf478d73f1812715097568fd281ad07d86f",
