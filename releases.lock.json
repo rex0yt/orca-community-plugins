@@ -10337,6 +10337,12 @@
     "repoId": 1477762965,
     "firstSeen": "2026-12-25T13:24:08.415Z"
   },
+  "etheranl.reviewdock@2.1.1": {
+    "commit": "77affea44fe1a23cfabe34a08b1b221d290a8a1c",
+    "contentHash": "faf33a2762df4dd4b5d7faf07afbb27f5a19eb0eae9cb738761eb2ff5768ae38",
+    "repoId": 1477762965,
+    "firstSeen": "2026-12-25T17:43:56.541Z"
+  },
   "etherll.usage-insights@1.0.1": {
     "commit": "1a340cb675befc069c9293f5432887a679be6c0c",
     "contentHash": "b736bff8ff404ca0a9711fe022b08bd3a1ffd75a57a61eb26b8139d71bed26f1",
@@ -29734,6 +29740,12 @@
     "contentHash": "450097066afa7402cd5aac9b9e5353a042a55d52569023513ab361ad0fae77ba",
     "repoId": 1496996926,
     "firstSeen": "2026-12-16T16:42:43.284Z"
+  },
+  "stochastic-resonance-studio.ticgit-ui@0.4.0": {
+    "commit": "18e2ba34600b429fc1ee215b7407accd9b285876",
+    "contentHash": "8b2cd594a5507c334c53126faedb5794872d70c71d5b0e7a72e2e8ffe08c09d7",
+    "repoId": 1496996926,
+    "firstSeen": "2026-12-25T17:43:56.541Z"
   },
   "structworks.richdown@0.13.0": {
     "commit": "75c151856c375264e77c3f9389a290c208a00e58",
