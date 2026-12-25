@@ -2177,6 +2177,12 @@
     "repoId": 1502472317,
     "firstSeen": "2026-12-20T13:27:30.106Z"
   },
+  "anindosarker.gitlanes@2.2.0": {
+    "commit": "489f70d90039c4ddd50ead462ab0cabf7a5dbbbd",
+    "contentHash": "4e764fbc27cfb57667c55a7f3ec78da7c8d13f8b87097957739c973f50de84f7",
+    "repoId": 1502472317,
+    "firstSeen": "2026-12-25T03:08:30.598Z"
+  },
   "anindosarker.tint@0.1.0": {
     "commit": "2de180ca4489557e8b2cdca3528537a7e59730c5",
     "contentHash": "5ce27088b0a2258149294e668931363bbee3903a440b410363b2f9a5758a3e1d",
@@ -3928,6 +3934,12 @@
     "contentHash": "eab8e6e8fc2b51565d8d8c4b3e4c8b0e09683f4d5487cc22e7c4f4c117f71e11",
     "repoId": 1474584959,
     "firstSeen": "2026-12-15T08:25:08.194Z"
+  },
+  "bf16-ai.bf16@1.1.1": {
+    "commit": "fb0dc3da5ee2d23b498b88dc80f7539e7cd89a31",
+    "contentHash": "f1d6bc20936e0ef7e6eb1ba982d96faa0b99508b2f76208b6f4d8f084245c215",
+    "repoId": 1474584959,
+    "firstSeen": "2026-12-25T03:08:30.598Z"
   },
   "bhojanibilal24.activity-calendar@0.1.4": {
     "commit": "a87286c0f76cb7b5d3d079c1fbe7d2833343dacc",
@@ -17699,6 +17711,12 @@
     "repoId": 1486744954,
     "firstSeen": "2026-12-07T09:43:28.013Z"
   },
+  "liuzhengliang.sdd-dashboard@1.3.2": {
+    "commit": "dc3778661ecb031fd2ff1a8ee27968ca94cae0f6",
+    "contentHash": "2327af3c528cd01b6708089b821f90d6cbc31bc503cafaf1f616b1f6a59e0a75",
+    "repoId": 1510875518,
+    "firstSeen": "2026-12-25T03:08:30.598Z"
+  },
   "liwiec.token-pulse@0.4.1": {
     "commit": "7ced74d73e59cfa605d15cfce95888d8d63c33ca",
     "contentHash": "4874a1980dc6cc033d1ba14394c6bfc1e55971753517c12f8294215793f35179",
@@ -22420,6 +22438,12 @@
     "contentHash": "029bcc6f4047fdbc1922653f310e1b01ea7602777e76db0259b10dd1a2bcc70a",
     "repoId": 1499483357,
     "firstSeen": "2026-12-24T11:18:28.423Z"
+  },
+  "nemreaper.nem-voice@1.2.0": {
+    "commit": "cdc2461870c5dda83c4fbb57166267e94ea3ac6c",
+    "contentHash": "f251b67de314f2bc9f85e2003ab10ae15d46495af7f21b357ccdefa42528ee8f",
+    "repoId": 1499483357,
+    "firstSeen": "2026-12-25T03:08:30.598Z"
   },
   "neoagentman.feishu-notify@0.3.0": {
     "commit": "9a7db42ff9c39222a31b7c2b72864c539cea45c3",
@@ -32693,6 +32717,12 @@
     "repoId": 1499615835,
     "firstSeen": "2026-12-24T21:09:00.557Z"
   },
+  "x7peeps.bot-world-cn@1.7.31": {
+    "commit": "167acffe1e274ed4b96602166a39b64053b55687",
+    "contentHash": "b4d90265e6088eeb9e5c392414acae387e09c6395e61f9a19eb8e198e7de2dc3",
+    "repoId": 1499615835,
+    "firstSeen": "2026-12-25T03:08:30.598Z"
+  },
   "x7peeps.bot-world-cn@1.7.7": {
     "commit": "6851284a206eb77e0e6b837044f2763ced26b1b5",
     "contentHash": "d8816cd77daf261faddb38b69a450a2437f9b1b9ca94393e67ccb8940671daf5",
@@ -32986,6 +33016,12 @@
     "contentHash": "0853beae25ebcc7fc96005a69b5d01dd03bc09320b7ad1939d9748a04e23b2c9",
     "repoId": 1508454499,
     "firstSeen": "2026-12-23T14:22:47.417Z"
+  },
+  "xuny-2718.document-review@0.9.1": {
+    "commit": "4bf800d06d82c21817fef5510a92e3bebb394d87",
+    "contentHash": "0b6d047c362d5df123e263e308d985d80a5b5c8b9693046158eaea4929b80f36",
+    "repoId": 1508454499,
+    "firstSeen": "2026-12-25T03:08:30.598Z"
   },
   "xxlc.multi-scm@1.0.0": {
     "commit": "8f559ff2b9569dbbcac370ad5c9f726cb467b50f",
@@ -33496,6 +33532,12 @@
     "contentHash": "833ab8150bd078aacd72b7be5a0e730c5e51ce0f03d4ffb3e74ecf41b8b9949e",
     "repoId": 1508808867,
     "firstSeen": "2026-12-25T02:20:05.810Z"
+  },
+  "yjun1806.bot-flow@0.0.17": {
+    "commit": "00c6c1038c7c0d58e7153d729a87dd81223b4f1b",
+    "contentHash": "e3af45ba5d01216e923324c39200dd12d0c5c89d0e2eb6c3f56131c4d7405009",
+    "repoId": 1508808867,
+    "firstSeen": "2026-12-25T03:08:30.598Z"
   },
   "yjun1806.bot-flow@0.0.9": {
     "commit": "ac448518e5ec7d60cc96255b63d58b22dbc83cdc",
