@@ -4481,6 +4481,12 @@
     "repoId": 1505571680,
     "firstSeen": "2026-12-25T21:08:52.943Z"
   },
+  "braposo.boatyard@0.19.0": {
+    "commit": "b071ffa85bd3ceb1c70eaf5ac851c18f5f309b56",
+    "contentHash": "4adea28a9dde9e2d2f16002ba079dea4e0a76c61d2d22ee9d4f789821ec8af21",
+    "repoId": 1505571680,
+    "firstSeen": "2026-12-25T23:42:21.869Z"
+  },
   "brekit.kanban-for-bot@0.2.0": {
     "commit": "eae7ca87777168fc294980c26609c323ad805676",
     "contentHash": "8d4b924c2f290b17bd58455167f7665348b1aeeac8186dd241c7fd86b6b03d8b",
@@ -16810,6 +16816,12 @@
     "contentHash": "16b34ecd5c0309319e55a3f6fdd9b7ac2a096df1e2a424a81dfa83e237d70576",
     "repoId": 1444752803,
     "firstSeen": "2026-12-25T22:42:14.207Z"
+  },
+  "krautdawg.vergabemeister@1.1.1": {
+    "commit": "e79ab274f2f0d4d353592c20768d64dc86ee1889",
+    "contentHash": "511b926654119336882bfffeffd6343c66d39be90a7cf92bc261e1e1ff22e4e0",
+    "repoId": 1444752803,
+    "firstSeen": "2026-12-25T23:42:21.869Z"
   },
   "kslive.claude-limits@1.1.0": {
     "commit": "e0089befef54c7720a6ab9c3e3a24eaec2f2703b",
@@ -35170,6 +35182,12 @@
     "contentHash": "2fa80f8365845d85e7a94722390fcc6894a8ac2bce129bdbc9f64a66efc1b948",
     "repoId": 1490958748,
     "firstSeen": "2026-12-25T01:42:53.004Z"
+  },
+  "yohangwak.quick-prompts@1.0.15": {
+    "commit": "72079974c842bf90e8fc63b690ce6eaa35fbe032",
+    "contentHash": "7e462c77d3988bdf4c745c9ef66821b1202f80b20bb3190755f97ab979595c2f",
+    "repoId": 1490958748,
+    "firstSeen": "2026-12-25T23:42:21.869Z"
   },
   "yohangwak.quick-prompts@1.0.2": {
     "commit": "8787e2a2157291d5ab62dd270ab8a0ba214a2a11",
