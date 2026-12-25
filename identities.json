@@ -1271,6 +1271,12 @@
     "repository": "boxcompute/orca-plugin",
     "firstSeen": "2026-11-23T04:20:46.997Z"
   },
+  "boysheo.aseprite-viewer": {
+    "repoId": 1511538707,
+    "ownerId": 90881532,
+    "repository": "BoysheO/orca-aseprite-viewer",
+    "firstSeen": "2026-12-25T19:42:27.257Z"
+  },
   "boyvjpcodon.source-control": {
     "repoId": 1492502266,
     "ownerId": 86812290,

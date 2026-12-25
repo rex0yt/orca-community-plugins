@@ -4439,6 +4439,12 @@
     "repoId": 1468246994,
     "firstSeen": "2026-11-23T04:20:46.997Z"
   },
+  "boysheo.aseprite-viewer@0.1.1": {
+    "commit": "0077c80ea283eec93153522a108d6aaa7e3df6b1",
+    "contentHash": "ff7ada92312b5995e5e7e21d22236a8b752212cbdbc7ac6a760e7336497e1052",
+    "repoId": 1511538707,
+    "firstSeen": "2026-12-25T19:42:27.257Z"
+  },
   "boyvjpcodon.source-control@0.1.2": {
     "commit": "fae1c9920e7bc52ec73f5212c09d56e1c480b92e",
     "contentHash": "50e4d55d451b9286c9379524fa6077c443a13c3295c7a6ec0e366a366c2a3acb",
@@ -24383,6 +24389,12 @@
     "repoId": 1473995815,
     "firstSeen": "2026-12-24T19:42:43.373Z"
   },
+  "olegoliyar-cmd.oliyar-uk@1.4.323": {
+    "commit": "b622e2d9017e8533403ff3c4532873952e0761b0",
+    "contentHash": "1b4cea95c49ad7cf89c7f4f9b8148062c672d210779200fdda6b09a9cece70c6",
+    "repoId": 1473995815,
+    "firstSeen": "2026-12-25T19:42:27.257Z"
+  },
   "omar227.peon-ping@1.0.0": {
     "commit": "e639627eb4029d1b602cfe42689b0061a1a92915",
     "contentHash": "3bad935c43f87db5dbfaed3549238cadc9eef5213fb59fc6a784b080a5b67f47",
@@ -24592,6 +24604,12 @@
     "contentHash": "36d81c71f3d639c61aeadca71de3aaccbb3352cb1aff6daa82b3b7e59ff37127",
     "repoId": 1507087169,
     "firstSeen": "2026-12-24T02:08:42.872Z"
+  },
+  "oprogramadorreal.adversarial-collab@1.7.0": {
+    "commit": "3783d3b16fcfe8eced0e3dfb16d36bde402154f7",
+    "contentHash": "c1d2877d351f8fc3961c53ba9856085c65818695e385ec768a349158b6b4d8dd",
+    "repoId": 1507087169,
+    "firstSeen": "2026-12-25T19:42:27.257Z"
   },
   "oprogramadorreal.monorepofy@0.3.0": {
     "commit": "8104c5e062d1102aa258de4d6b04492093523542",
