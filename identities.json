@@ -3506,6 +3506,12 @@
     "repository": "gyach/orca-deepseek-balance",
     "firstSeen": "2026-11-30T08:43:58.820Z"
   },
+  "gz-ai-native-dev.commerce-mcp": {
+    "repoId": 1511006101,
+    "ownerId": 292402459,
+    "repository": "GZ-AI-Native-Dev/orca-commerce-mcp",
+    "firstSeen": "2026-12-25T06:08:36.496Z"
+  },
   "gzimbron.svelte-syntax": {
     "repoId": 1443718470,
     "ownerId": 7065779,
@@ -5077,6 +5083,12 @@
     "ownerId": 140469515,
     "repository": "LeriusLei/multi-agent-captain-for-orca",
     "firstSeen": "2026-12-15T02:26:25.233Z"
+  },
+  "li363920783.nuoda-todo": {
+    "repoId": 1510988407,
+    "ownerId": 42560742,
+    "repository": "li363920783/orca-nuoda-todo",
+    "firstSeen": "2026-12-25T06:08:36.496Z"
   },
   "li363920783.office-panel": {
     "repoId": 1486728325,
