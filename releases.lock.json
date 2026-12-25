@@ -13997,6 +13997,12 @@
     "repoId": 1492885877,
     "firstSeen": "2026-12-23T07:16:54.931Z"
   },
+  "impinethanku.speak-to-me@1.6.0": {
+    "commit": "6c9ca6dbe93f7d061fcc0ab5c59da463f34dbf5c",
+    "contentHash": "45e1a5d98614a0d22cc0245d02030eab00bb85460f226a2379ea97e00f57d85c",
+    "repoId": 1492885877,
+    "firstSeen": "2026-12-25T01:19:15.279Z"
+  },
   "imzhizi.wechat-dark@0.1.4": {
     "commit": "7ffede3355d7eff721d3551232a3d31542084c87",
     "contentHash": "70926b7c0c84119e334724ea69931e677b8fce737fef825f013bafa49dc1be5d",
