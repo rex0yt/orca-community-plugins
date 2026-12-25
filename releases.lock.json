@@ -19397,6 +19397,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-23T06:45:59.121Z"
   },
+  "matrix7095.owlgate@5.2.10": {
+    "commit": "3065e78dd706edc30a3d6382bb12ec098efac835",
+    "contentHash": "8c0781184ad6a61e2602182c34373647fcb23e592b94b4f9adb3068aacef0d93",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-25T02:42:33.206Z"
+  },
   "matrix7095.owlgate@5.2.2": {
     "commit": "dd39f78f9a0a8c91f552b1aef841fd4367c42e17",
     "contentHash": "051662c126d277ab4d890271fcb1971685591b77c398de74867f42bb8818dfb0",
@@ -23716,6 +23722,12 @@
     "contentHash": "937a2de0bebe55fcf21f8bc3e55ea0a3b91db56feb9a8303dbe1cfe6b20c075f",
     "repoId": 1487092739,
     "firstSeen": "2026-12-07T18:57:31.041Z"
+  },
+  "opennoe.opennoe@0.1.1": {
+    "commit": "4a72030e0358ea25c0062c79b19d3ddfb4eeb23a",
+    "contentHash": "00598bf47a145c5f5fc742365a02330275180f9a6e5bc8098cfd24f0eaabad3b",
+    "repoId": 1510844372,
+    "firstSeen": "2026-12-25T02:42:33.206Z"
   },
   "oprogramadorreal.adversarial-collab@1.6.0": {
     "commit": "c0206c84870fe25edcfe25b2cf082b904287ed55",
