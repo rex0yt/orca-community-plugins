@@ -1817,6 +1817,12 @@
     "repoId": 1478610835,
     "firstSeen": "2026-12-21T15:15:36.908Z"
   },
+  "allgorithm.worktree-skills@0.2.1": {
+    "commit": "52bae6950d9c166f4f48f69933fc8043359a441d",
+    "contentHash": "a49a35a2fbb70b824655cefc79105fe9e35dd046660f1796057d9d028e9a7f8a",
+    "repoId": 1478610835,
+    "firstSeen": "2026-12-25T00:50:57.923Z"
+  },
   "alraies.recent@0.1.0": {
     "commit": "06ed6e6ffff4570fb81df15e19c6c532dc93021b",
     "contentHash": "a640cefc8aac71120a7e44438262c336253e876c467701d43c787d60ea71f81e",
@@ -11980,6 +11986,12 @@
     "contentHash": "a1f87c9c92ca92f8e66ab06c0356f7cf2876d460d48ac2735233e0936b650bd2",
     "repoId": 1506019342,
     "firstSeen": "2026-12-24T23:42:20.178Z"
+  },
+  "guihirsch.bot-blobs@2.1.0": {
+    "commit": "4543340687cdd7e2a77676c20bb28372405689e4",
+    "contentHash": "592050eaf8b78c020a5406ead1e3eb64d1879dca445d905c465e70d02c4530d7",
+    "repoId": 1506019342,
+    "firstSeen": "2026-12-25T00:50:57.923Z"
   },
   "guilatrova.bot-kanban-board@0.1.1": {
     "commit": "db8eafddba98433aa636ca9312564f28f9bf7d2f",
@@ -33556,6 +33568,12 @@
     "contentHash": "f7b452dcfa901f740c23217f20ddc804b0a1dc536fd45d56870fc024a8b5f63c",
     "repoId": 1490958748,
     "firstSeen": "2026-12-24T23:42:20.178Z"
+  },
+  "yohangwak.quick-prompts@1.0.13": {
+    "commit": "40b8a8bcea1a6579108478bc58ba8944f99c1d00",
+    "contentHash": "e778fb08ca4e4d1b6bfa861f4211d626a0c42862b0ed7710ef6f98013fbb9021",
+    "repoId": 1490958748,
+    "firstSeen": "2026-12-25T00:50:57.923Z"
   },
   "yohangwak.quick-prompts@1.0.2": {
     "commit": "8787e2a2157291d5ab62dd270ab8a0ba214a2a11",
