@@ -4850,6 +4850,12 @@
     "repository": "KarnaughK/orca-sage-morandi-theme",
     "firstSeen": "2026-12-21T01:47:54.726Z"
   },
+  "katsuotz.pod-control": {
+    "repoId": 1501971749,
+    "ownerId": 26130854,
+    "repository": "katsuotz/pod-control",
+    "firstSeen": "2026-12-25T16:42:38.373Z"
+  },
   "katsuotz.workspace-changes": {
     "repoId": 1501971749,
     "ownerId": 26130854,
@@ -8731,6 +8737,12 @@
     "ownerId": 672002,
     "repository": "vincentferniot/catppuccin-orca-icons",
     "firstSeen": "2026-11-17T19:13:16.439Z"
+  },
+  "vishwakulkarni.tidyagents": {
+    "repoId": 1447735904,
+    "ownerId": 5782419,
+    "repository": "vishwakulkarni/tidyagents",
+    "firstSeen": "2026-12-25T16:42:38.373Z"
   },
   "vladislav009.sentry-issues": {
     "repoId": 1479189189,
