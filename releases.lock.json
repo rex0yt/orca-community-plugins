@@ -16301,6 +16301,12 @@
     "repoId": 1501971749,
     "firstSeen": "2026-12-21T15:42:38.644Z"
   },
+  "katsuotz.workspace-changes@1.0.0": {
+    "commit": "7a3725b54b3fc87c129a6afaf16ea2d77544694d",
+    "contentHash": "42c7e293a30fd133e9bf79163466bdfe781515091147d4beee1e9a1b13ee0154",
+    "repoId": 1501971749,
+    "firstSeen": "2026-12-25T15:18:06.185Z"
+  },
   "kawamura0807.asana-tasks@0.2.1": {
     "commit": "5997007624e5e7b52a28eb1bd96d2a85d3e148be",
     "contentHash": "e0efd965ca019788a48ff7a322f7b901611670e57e631aee058f902a2e244740",
@@ -18214,6 +18220,12 @@
     "contentHash": "6051171fc8124a4866f7b637b3c034418089175bbdd826f01d799cb91c0369d4",
     "repoId": 1509502592,
     "firstSeen": "2026-12-25T10:09:46.142Z"
+  },
+  "liujungh.project-memory@1.2.4": {
+    "commit": "12a2b4cea795cf5e115ad90763dff6f415ce655d",
+    "contentHash": "ed22837d3ac33e2c509e72f7b583292fc249394b57af034dd4db380c7f7f961a",
+    "repoId": 1509502592,
+    "firstSeen": "2026-12-25T15:18:06.185Z"
   },
   "liuqhahah.work-dashboard@0.1.0": {
     "commit": "ce70a9e49745b8687af8d13a812cf9b179d26fa9",
