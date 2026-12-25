@@ -965,6 +965,12 @@
     "repository": "aywengo/orca-mlx-plugin",
     "firstSeen": "2026-11-16T22:39:29.022Z"
   },
+  "azazellms.cartoon-break": {
+    "repoId": 1511023704,
+    "ownerId": 297137925,
+    "repository": "azazelLMS/cartoon-break",
+    "firstSeen": "2026-12-25T08:08:38.472Z"
+  },
   "azenking.pstack": {
     "repoId": 1481794442,
     "ownerId": 289546651,
@@ -6061,6 +6067,12 @@
     "ownerId": 1311370,
     "repository": "naitsric/orca-claude-procesos",
     "firstSeen": "2026-11-13T17:13:02.088Z"
+  },
+  "nalardeveloper.usage-savings": {
+    "repoId": 1511108923,
+    "ownerId": 297681087,
+    "repository": "nalardeveloper/orca-usage-savings",
+    "firstSeen": "2026-12-25T08:08:38.472Z"
   },
   "namnameeroo.claude-pinboard": {
     "repoId": 1465097065,
