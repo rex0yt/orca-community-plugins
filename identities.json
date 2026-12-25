@@ -89,6 +89,12 @@
     "repository": "394481125/rssbuddy",
     "firstSeen": "2026-12-11T09:21:25.066Z"
   },
+  "403nvforbidden.seashanty": {
+    "repoId": 1511080623,
+    "ownerId": 37000892,
+    "repository": "403NvForbidden/seashanty",
+    "firstSeen": "2026-12-25T13:12:57.189Z"
+  },
   "437204933.agy-swarm-panel": {
     "repoId": 1480795097,
     "ownerId": 72692118,
@@ -863,6 +869,12 @@
     "repository": "artzeeker/opencode-go-forecast",
     "firstSeen": "2026-12-16T06:08:06.877Z"
   },
+  "arukasaeled.qq-theme": {
+    "repoId": 1511368727,
+    "ownerId": 313235892,
+    "repository": "Arukasaeled/QQ-Theme",
+    "firstSeen": "2026-12-25T13:12:57.189Z"
+  },
   "arvinho2020.bot-todo-md": {
     "repoId": 1477986734,
     "ownerId": 73999996,
@@ -1462,6 +1474,12 @@
     "ownerId": 363561027,
     "repository": "ccmax-ai/quota-monitor",
     "firstSeen": "2026-12-01T15:48:05.182Z"
+  },
+  "ccoalm.ccl-skills": {
+    "repoId": 1331536694,
+    "ownerId": 28621186,
+    "repository": "ccoalm/ccl-skills",
+    "firstSeen": "2026-12-25T13:12:57.189Z"
   },
   "ccyet.grok-bot-direct": {
     "repoId": 1490846381,
@@ -5389,6 +5407,12 @@
     "ownerId": 10157033,
     "repository": "lucas-caribe/agent-kanban",
     "firstSeen": "2026-12-13T05:10:30.904Z"
+  },
+  "lucas-caribe.flow-review": {
+    "repoId": 1508167818,
+    "ownerId": 10157033,
+    "repository": "lucas-caribe/flow-review",
+    "firstSeen": "2026-12-25T13:12:57.189Z"
   },
   "lucasaguiar11.zpl-viewer": {
     "repoId": 1479281837,
