@@ -5807,6 +5807,12 @@
     "repoId": 1511152563,
     "firstSeen": "2026-12-25T10:09:46.142Z"
   },
+  "chenpu17.eyecare-themes@0.1.8": {
+    "commit": "4fed8a78036e3bd76a11d4356684f48f2608c5c1",
+    "contentHash": "e6f1ecd73521e00e0ae4423040f8f5ac194a9f39a4f6390aabdb9a0e4545c614",
+    "repoId": 1511152563,
+    "firstSeen": "2026-12-25T10:43:50.088Z"
+  },
   "cherry-game.one-dark-pro-night-flat@1.0.0": {
     "commit": "35de3a2af76b90effc6c0fa779c49174799c34cc",
     "contentHash": "0d897d5f1507fec50c0134d2e95a85d53fc7393a683d65fe9231c57627d78569",
@@ -8698,6 +8704,12 @@
     "contentHash": "def8d37266c00e59b0bf3f688d322426275acdb432c962105c64db62217777c7",
     "repoId": 1509804289,
     "firstSeen": "2026-12-25T03:42:57.411Z"
+  },
+  "dopafan.quota-duo-panel@1.5.3": {
+    "commit": "f79d7e4fc07e7f8bc77349ea33edbaadaea20676",
+    "contentHash": "dbd4e929143789e1b57a86e863e045a845e293ca723020d5a903d8bb5ffe1d30",
+    "repoId": 1509804289,
+    "firstSeen": "2026-12-25T10:43:50.088Z"
   },
   "dos2locos.openspec-pulse@0.2.1": {
     "commit": "77363f3159f0457075c34534a406016d4f200791",
@@ -25223,6 +25235,12 @@
     "repoId": 1444025053,
     "firstSeen": "2026-12-04T13:17:52.589Z"
   },
+  "plozmun.redmine-tasks@0.4.1": {
+    "commit": "0055af306c2e24699290f5e157313e3a2c1e863a",
+    "contentHash": "567b75a3f62adb2f9d0457ba0700cb1d59021377a5c2a4456c63e5ffcf53cf03",
+    "repoId": 1444025053,
+    "firstSeen": "2026-12-25T10:43:50.088Z"
+  },
   "plumbagoooo-commits.agent-usage@0.1.6": {
     "commit": "0758bd3dbfa7c3321fb25baf74fafdab23beb2b3",
     "contentHash": "fc356e6af92324fab9a60566dc4d1059490a87054b9b66b4a313bcccdfdfafe8",
@@ -28018,6 +28036,12 @@
     "contentHash": "506d020cead7f5214515858e3c30dd0a98272b45fd28a0f43d483bc2c06da7e8",
     "repoId": 1452623725,
     "firstSeen": "2026-11-21T09:42:18.865Z"
+  },
+  "serjd1t.last-question@1.1.1": {
+    "commit": "f1b0d7e4ed133676f8dc2eb4381e1ab4deefc32a",
+    "contentHash": "f078373f18d23c4982c3396ac3390e9f57e94e86358e44743f9aaf12ca125c9c",
+    "repoId": 1511227849,
+    "firstSeen": "2026-12-25T10:43:50.088Z"
   },
   "serjd1t.reverse-ssh@1.2.0": {
     "commit": "d75a27d73bfa10f1ccc2b68f983db360ae0133f0",
