@@ -34613,6 +34613,12 @@
     "repoId": 1495312085,
     "firstSeen": "2026-12-23T03:42:53.721Z"
   },
+  "zdraveski.dandori@1.7.0": {
+    "commit": "d1a72119ec1f2fd70a8d3650d09d5c9f9d9f035d",
+    "contentHash": "12ebe7dd3d79bcc187a5d0f2e16f3ec226bb8e286edb463a0beefddcc7f057e5",
+    "repoId": 1495312085,
+    "firstSeen": "2026-12-25T08:20:04.795Z"
+  },
   "zdraveski.mission-control@0.18.0": {
     "commit": "8ce9bd6e773b6bd3eb1bde5018fe649f521cae8d",
     "contentHash": "bdd0e5f854baae58ce2f4b47bb0cf641bc1fc4e0071a32e80d05c7c618ee82ee",
