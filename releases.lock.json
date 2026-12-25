@@ -10271,6 +10271,12 @@
     "repoId": 1477762965,
     "firstSeen": "2026-12-24T22:43:59.208Z"
   },
+  "etheranl.reviewdock@2.1.0": {
+    "commit": "776f99d66bd1755d7613961c93448d5c69fe24fe",
+    "contentHash": "ef2fbf09e609a3ccef7574a5e466f693cf7490c1ed2c6b86e6c94ef211ffe7e7",
+    "repoId": 1477762965,
+    "firstSeen": "2026-12-25T13:24:08.415Z"
+  },
   "etherll.usage-insights@1.0.1": {
     "commit": "1a340cb675befc069c9293f5432887a679be6c0c",
     "contentHash": "b736bff8ff404ca0a9711fe022b08bd3a1ffd75a57a61eb26b8139d71bed26f1",
@@ -18664,6 +18670,12 @@
     "contentHash": "1a1975420c7b9ea140d3c867ce928ad8c88c03393765c51d2774e505b32afd1a",
     "repoId": 1508167818,
     "firstSeen": "2026-12-25T13:12:57.189Z"
+  },
+  "lucas-caribe.flow-review@0.2.1": {
+    "commit": "cbaa55c28541ed480ddc35d0d854e5a5d87d660f",
+    "contentHash": "977b6810f74f60493aea76982d7fee36b715efa2446dc873516f32c7d25c967e",
+    "repoId": 1508167818,
+    "firstSeen": "2026-12-25T13:24:08.415Z"
   },
   "lucasaguiar11.zpl-viewer@0.1.2": {
     "commit": "e138cf76f0261cf169bcdd2c26e180af963b83d8",
