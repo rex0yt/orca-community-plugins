@@ -8417,6 +8417,12 @@
     "repoId": 1444105283,
     "firstSeen": "2026-12-20T14:09:31.655Z"
   },
+  "dohaidang.vietnamese@1.6.0": {
+    "commit": "f06d2602e02a539392c8fa35a66fb45a2704b803",
+    "contentHash": "26210f6d9acb12c1dc8f99336543fd1a3af336a9bb7b2a8a5295ccd28c1c7db1",
+    "repoId": 1444105283,
+    "firstSeen": "2026-12-25T03:19:16.907Z"
+  },
   "dohaidang.wallpaper-studio@1.0.2": {
     "commit": "6c254ae76114bc045fd48c9c22dad80a7f96fccc",
     "contentHash": "10c45ff8cc35a5f707a5aa52aafad5e43f96ea77a8d498e925c8bd9e3b9f624b",
@@ -10420,6 +10426,12 @@
     "contentHash": "84faf556be38c3442e5b0c5f974bc61e3a456cd5912d1d3526ae782210e2d70e",
     "repoId": 1503604866,
     "firstSeen": "2026-12-20T02:42:25.429Z"
+  },
+  "fawaikuangtuzhangfei.workbench-prompts@1.4.0": {
+    "commit": "75beda2f04ed5d4b0d6feb1191fa343829a86d4a",
+    "contentHash": "becd25d6337c263da1e0d4455589b7486bb2cae8343a4ce4de6d65448f3e9152",
+    "repoId": 1503604866,
+    "firstSeen": "2026-12-25T03:19:16.907Z"
   },
   "fbbin.byo-slack@1.0.0": {
     "commit": "2737af3b8a86a3153aea7ffb793c2463094eed0d",
@@ -18568,6 +18580,12 @@
     "contentHash": "dd7aff4063a1016809dacda9048da6469f6985776c1b981a0ad1c91104777308",
     "repoId": 1508184212,
     "firstSeen": "2026-12-24T05:42:49.186Z"
+  },
+  "lyousan.insighter@0.4.0": {
+    "commit": "a30afe5542af10dd06830e786430a79bb7b1edf9",
+    "contentHash": "6942de43aa49f4884542f9342dacca8e80b94266eadbd34d1132c632162b5848",
+    "repoId": 1508184212,
+    "firstSeen": "2026-12-25T03:19:16.907Z"
   },
   "m-krasikov.remote-stats@0.2.0": {
     "commit": "74f444ab6f358a6da4cb21514a76545d8240194f",
