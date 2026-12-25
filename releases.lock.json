@@ -5153,6 +5153,12 @@
     "repoId": 1331536694,
     "firstSeen": "2026-12-25T13:12:57.189Z"
   },
+  "ccoalm.ccl-skills@0.29.0": {
+    "commit": "33527992da7b0c06701a95e2f82235bd238e72a3",
+    "contentHash": "c039a75fd7410a330f83b19fa1ce32a80091d5426a8acd116f7c86b7bca64158",
+    "repoId": 1331536694,
+    "firstSeen": "2026-12-25T22:09:00.967Z"
+  },
   "ccyet.grok-bot-direct@0.6.1": {
     "commit": "e143da5b011a1bcc71222501cb33257d3faf6916",
     "contentHash": "fb325bf692c7d51bb7cd320bd66e8a0e395cba41ef1342c8ac20e9c5172acd26",
@@ -26866,6 +26872,12 @@
     "contentHash": "2ab91d237368a2f6471eaa8514ed6932eee878992db623b748b62e57c3a7edb1",
     "repoId": 1507801595,
     "firstSeen": "2026-12-24T10:09:51.903Z"
+  },
+  "rikopari.czech@0.2.6": {
+    "commit": "4a8375ce050cf2de14f0e58a117b6d9aec6bb222",
+    "contentHash": "c0f1acf015b8917810f171ca38b2055106dc7e46bd1cf680949b8db9f3c6d9d0",
+    "repoId": 1507801595,
+    "firstSeen": "2026-12-25T22:09:00.967Z"
   },
   "riondev.agentduck@0.0.10": {
     "commit": "9c28e7c7e4c1e11cd9575d4c57e9e4ccc4e5c552",
