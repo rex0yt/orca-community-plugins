@@ -9689,6 +9689,12 @@
     "repoId": 1496905710,
     "firstSeen": "2026-12-24T14:10:18.960Z"
   },
+  "emblema-ai.bot-trace@0.13.0": {
+    "commit": "5b1909da3e4eb755ed2fb6ff13a26c51913122d5",
+    "contentHash": "ce3894d716ef56c286a73eae734efbad22565126fe5922ab5ebfc9eadc2f7988",
+    "repoId": 1496905710,
+    "firstSeen": "2026-12-25T05:08:37.150Z"
+  },
   "emblema-ai.bot-trace@0.6.0": {
     "commit": "b6838903877a1d20a2326c5c070c796d6a78cd43",
     "contentHash": "baf07e50e8e9adf08408394f1f054841be17158b077a0e30177e630d29b01c11",
@@ -32321,6 +32327,12 @@
     "repoId": 1486643175,
     "firstSeen": "2026-12-12T16:11:34.293Z"
   },
+  "woyun520.muse-browser@0.8.10": {
+    "commit": "55fb455c979da4aa8c3e081fad701a75abf93558",
+    "contentHash": "7c9153079f8368aa4756f1d46f6a0e47dd7e14d29768cdf10ce240d50615639f",
+    "repoId": 1486643175,
+    "firstSeen": "2026-12-25T05:08:37.150Z"
+  },
   "woyun520.muse-browser@0.8.8": {
     "commit": "c11ebab20fc78ec03ab804474fdccf4e9df029fc",
     "contentHash": "861dd16777dd447fc46ce0047d3e3d19bd4f1e67fae7b3780456d2bd3a69aefb",
@@ -33052,6 +33064,12 @@
     "contentHash": "bcde7b387dd0bd87a01815b7b7f7c4e29bd3dbc3bd211b45e18a837291dc0e65",
     "repoId": 1506550233,
     "firstSeen": "2026-12-25T04:08:55.588Z"
+  },
+  "xiaosenho.db-studio@0.7.2": {
+    "commit": "154d38074c534e9227ad634b2b46bee281a33eaf",
+    "contentHash": "0523ae9a234d5f630c132c60630ac65739d79ccadbd83c253e9fb6352ac72468",
+    "repoId": 1506550233,
+    "firstSeen": "2026-12-25T05:08:37.150Z"
   },
   "xidoke.showroom@1.0.0": {
     "commit": "121ed3e25e8f25b8f554a81f8c65ad3829bd707a",
