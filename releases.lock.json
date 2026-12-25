@@ -3827,6 +3827,12 @@
     "repoId": 1496244741,
     "firstSeen": "2026-12-25T13:12:57.189Z"
   },
+  "bdjohnson72.orbit-panel@1.6.3": {
+    "commit": "dee0c21e205ba7eaffd72a97c357db279588ff27",
+    "contentHash": "d1a4a3fc9ac2279a80db9ee98d9fbe6758fed2de4d61c80a20e83e68fc7e7cfe",
+    "repoId": 1496244741,
+    "firstSeen": "2026-12-25T21:08:52.943Z"
+  },
   "be0hhh.cpp-kit@1.0.1": {
     "commit": "ac14acefb6f5e3404706211ac08b2805690bee10",
     "contentHash": "31e4ea0991491432f71e2d9364360ba5eb1e05ec420405f1809b5e3d31d3f9d6",
@@ -4468,6 +4474,12 @@
     "contentHash": "1b06f8238b91f3f6ab792ca77cc6e42c26b93512f7261181bffb06b2a1e8a949",
     "repoId": 1505571680,
     "firstSeen": "2026-12-25T15:09:58.135Z"
+  },
+  "braposo.boatyard@0.18.0": {
+    "commit": "19e82f228537f6fde0173f8e262398723147bfcd",
+    "contentHash": "329de9d57e099deda7a09ca5851a360bbbfe49d006a77fc29c6271ddbb46fda3",
+    "repoId": 1505571680,
+    "firstSeen": "2026-12-25T21:08:52.943Z"
   },
   "brekit.kanban-for-bot@0.2.0": {
     "commit": "eae7ca87777168fc294980c26609c323ad805676",
@@ -15209,6 +15221,12 @@
     "repoId": 1502437950,
     "firstSeen": "2026-12-25T19:09:52.952Z"
   },
+  "janvier-s.agent-voice@1.31.0": {
+    "commit": "d1ba7c9f3b28bb96037c9fab57a19280b4950eb8",
+    "contentHash": "e157597ffcea4c3ac0331c18a5a32fe8631eea73eac82ad38c08ea760e60218d",
+    "repoId": 1502437950,
+    "firstSeen": "2026-12-25T21:08:52.943Z"
+  },
   "janvier-s.agent-voice@1.4.3": {
     "commit": "b70611fd1096d992898768499bf1f238ee1e19a7",
     "contentHash": "1f574ebb405d1022f9956d7fc03d17ab1ca2ad2b7cf41e3eb1dd3a636dd9f4e3",
@@ -15304,6 +15322,12 @@
     "contentHash": "eb0efda099890308a9f25bf674990089ee13b23e065003e810f9f70a286f1063",
     "repoId": 1508796617,
     "firstSeen": "2026-12-25T18:42:56.001Z"
+  },
+  "jaylooloomi.cloud-tasks@1.1.1": {
+    "commit": "33b124f00c6f2ec04b691f52fc1e8e2f363a56ba",
+    "contentHash": "14a6a633f94716ddc8c59a261d74527f022a365c80a18553b34d38617b4191d5",
+    "repoId": 1508796617,
+    "firstSeen": "2026-12-25T21:08:52.943Z"
   },
   "jdflament.coordinator-board@1.1.0": {
     "commit": "efd32d89c7e31f546865d5c55d24034b8e1a6aef",
