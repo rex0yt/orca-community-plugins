@@ -13283,6 +13283,12 @@
     "repoId": 1510105761,
     "firstSeen": "2026-12-25T14:23:33.885Z"
   },
+  "hgcsama-ctrl.splitclip@0.6.0": {
+    "commit": "5bfd075d6699c47458832d642961789498445103",
+    "contentHash": "3c19a481ce9c3d60e648a225cff75596fd047716a2f198052914f5ba7d209c4c",
+    "repoId": 1510105761,
+    "firstSeen": "2026-12-25T21:18:11.634Z"
+  },
   "hi5on9.tree-finder@0.6.0": {
     "commit": "acc53bda9c11b5b70591ec0ec941709a8147ecaf",
     "contentHash": "f12b7a2e6d06d11f6e9d5be14cbf921b058a683f1253bed8034c001e599767e5",
