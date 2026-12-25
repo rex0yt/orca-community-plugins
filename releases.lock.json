@@ -3065,6 +3065,12 @@
     "repoId": 1511368727,
     "firstSeen": "2026-12-25T13:12:57.189Z"
   },
+  "arukasaeled.qq-theme@1.0.1": {
+    "commit": "e5924903a5910262b0a074f0e52a6a7bad6037a3",
+    "contentHash": "d9fac9ec3f82fae5b339b195f50eedf1c9adc1e227fab0ae36466983fc61cd75",
+    "repoId": 1511368727,
+    "firstSeen": "2026-12-25T14:42:16.742Z"
+  },
   "arvinho2020.bot-todo-md@0.1.0": {
     "commit": "ead7e1f7fad92207b12817a88f841c07a974c9b8",
     "contentHash": "cecbd943f4763ac6646e3d5d1582e7cdc498462e3e957af086eb457dcca6744d",
@@ -15323,6 +15329,12 @@
     "repoId": 1488768995,
     "firstSeen": "2026-12-09T04:11:01.861Z"
   },
+  "jhonatanmedeiros.agent-tavern@0.27.2": {
+    "commit": "1caeb7875bf0d8b15a74a849976870f3f46614d5",
+    "contentHash": "5e09d0dc01e662a31a48a8e8f7e9ecfcb710af1137968efe6d5e0e9f0099ee7c",
+    "repoId": 1509231966,
+    "firstSeen": "2026-12-25T14:42:16.742Z"
+  },
   "jiang-xiaoxing.quiet-usage@1.0.1": {
     "commit": "8195fc80455e2aab604efed66c64b126567580ba",
     "contentHash": "013d484f6f1cd1f8d3c5e686c8ad3a085ec2a11982aee3285d7902cfcf696984",
@@ -16048,6 +16060,12 @@
     "contentHash": "528585c4a66066804868ec49f56266203d514e5ca0089dfe7c1dadde55e1895c",
     "repoId": 1478583828,
     "firstSeen": "2026-12-04T22:43:05.576Z"
+  },
+  "kaigregliu.token-usage@0.1.5": {
+    "commit": "dd7893e3dc8a9f8affabe8dd3588dbbafbf5198b",
+    "contentHash": "bad9d8b0a34512479616804159feebf96620bd28683033c1cd900cc3c3ac4987",
+    "repoId": 1510895029,
+    "firstSeen": "2026-12-25T14:42:16.742Z"
   },
   "kaio3o.pixel-base@0.4.0": {
     "commit": "c1c3023ae52276cd42652269e52c2ed65381ff2f",
@@ -22414,6 +22432,12 @@
     "contentHash": "f62a0bb40769ce33df83cc34228f3178803a42603e3c2b324eac9c0be5106443",
     "repoId": 1486286266,
     "firstSeen": "2026-12-07T07:33:58.137Z"
+  },
+  "mubeda.ollama-manager@0.3.1": {
+    "commit": "e6dfd7c4590933d9d20edfd8c4e1061f3f335265",
+    "contentHash": "5438870c1fada2d1d9cb73920a5709cbe10739f5f79204dfdf5831bcc9921540",
+    "repoId": 1506282457,
+    "firstSeen": "2026-12-25T14:42:16.742Z"
   },
   "mugiwarafx.iam@0.3.1": {
     "commit": "ddcbf3aa23515f684cb57ad0ac80d6be83531d89",
@@ -33191,6 +33215,12 @@
     "repoId": 1443828386,
     "firstSeen": "2026-12-08T04:08:21.918Z"
   },
+  "wurenrumian.canvas-view@1.4.0": {
+    "commit": "7a8b030b5d47940aad474075b2e47c53aed840fc",
+    "contentHash": "1968bce6375af43202aef14fb3104561e24cd46603d72a4f42c944173c607c12",
+    "repoId": 1443828386,
+    "firstSeen": "2026-12-25T14:42:16.742Z"
+  },
   "wurenrumian.mist-white@1.0.0": {
     "commit": "44353944c9f68a99073d808c6ad645b3265d0161",
     "contentHash": "94d79d3b99e19ff8d3bbf99a6ff8876209607593ca8f540eb70a5deea0b5ea7a",
@@ -33208,6 +33238,12 @@
     "contentHash": "eaac5783beb27950c0d41ffc387a77e158f110b0aee7501d2329640c14af8d8f",
     "repoId": 1487846012,
     "firstSeen": "2026-12-24T02:20:00.871Z"
+  },
+  "wurenrumian.mist-white@1.1.2": {
+    "commit": "56a25b46ecaf818d09852920624713c7efdab709",
+    "contentHash": "6c7d1d71ae7f763f0cac6514c000a308a96739966c90f6f7fb13a10a233db669",
+    "repoId": 1487846012,
+    "firstSeen": "2026-12-25T14:42:16.742Z"
   },
   "wurenrumian.night-owl-custom@1.0.0": {
     "commit": "b13e75840312447b1df6f9b24d8ded9b7b2aec2e",
@@ -34012,6 +34048,12 @@
     "contentHash": "05adb7e4c5f5b5ab38982ec62acc27810cb6c9ed0256ae2ebb596bd0253ed5db",
     "repoId": 1510886830,
     "firstSeen": "2026-12-25T14:23:33.885Z"
+  },
+  "y0ungsavage.sideholdem@1.1.1": {
+    "commit": "5e9bc7d0805dfd3b4328e75fe62937b6bbe452a3",
+    "contentHash": "b4ea9e4ef4f356e251e6dda9fb09b405f4ca60fa5cba38cad4f8fd84402d0fb6",
+    "repoId": 1510886830,
+    "firstSeen": "2026-12-25T14:42:16.742Z"
   },
   "yakwu.feishu-bots@0.1.0": {
     "commit": "eb57d7c815a66208fc39991c67aa694765739363",

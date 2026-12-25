@@ -4532,6 +4532,12 @@
     "repository": "JerryUL/orca-bot-radar",
     "firstSeen": "2026-12-08T17:16:00.555Z"
   },
+  "jhonatanmedeiros.agent-tavern": {
+    "repoId": 1509231966,
+    "ownerId": 29604104,
+    "repository": "JhonatanMedeiros/agent-tavern",
+    "firstSeen": "2026-12-25T14:42:16.742Z"
+  },
   "jiang-xiaoxing.quiet-usage": {
     "repoId": 1472998788,
     "ownerId": 323080157,
@@ -4783,6 +4789,12 @@
     "ownerId": 156231319,
     "repository": "KaichenQu/orca-multica",
     "firstSeen": "2026-12-01T02:51:39.986Z"
+  },
+  "kaigregliu.token-usage": {
+    "repoId": 1510895029,
+    "ownerId": 6142052,
+    "repository": "kaigregliu/orca-plugin-token-usage",
+    "firstSeen": "2026-12-25T14:42:16.742Z"
   },
   "kaio3o.pixel-base": {
     "repoId": 1499507386,
@@ -6025,6 +6037,12 @@
     "ownerId": 29816731,
     "repository": "mtsakharov/piu-orca",
     "firstSeen": "2026-12-07T06:11:55.422Z"
+  },
+  "mubeda.ollama-manager": {
+    "repoId": 1506282457,
+    "ownerId": 1380447,
+    "repository": "mubeda/orca-ollama-manager",
+    "firstSeen": "2026-12-25T14:42:16.742Z"
   },
   "mugiwarafx.iam": {
     "repoId": 1501197963,
