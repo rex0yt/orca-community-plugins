@@ -5423,6 +5423,12 @@
     "repoId": 1494006730,
     "firstSeen": "2026-12-25T04:08:55.588Z"
   },
+  "chaoc2624.board-pro@0.10.29": {
+    "commit": "aa4bc651f7de14b808b2ff8d28c417b6c3f4a3ab",
+    "contentHash": "1f66fce5cbab002eb9511761da9e408240f8bf20b428ddcbb523766562931c6a",
+    "repoId": 1494006730,
+    "firstSeen": "2026-12-25T04:21:41.692Z"
+  },
   "chaoc2624.board-pro@0.10.3": {
     "commit": "9d3fe8392e39570f2940b1e108cd3aac5c77ef4d",
     "contentHash": "173b2aace55a803efd8ec5143dec2eab3091da9b66a622b05af823dcf49ef681",
@@ -32849,6 +32855,12 @@
     "repoId": 1499615835,
     "firstSeen": "2026-12-25T03:42:57.411Z"
   },
+  "x7peeps.bot-world-cn@1.7.33": {
+    "commit": "29d5583ed3f08daf8a7c3d9b6c08b73783efc02e",
+    "contentHash": "3c9db2b6f4919bd4c3bf12d6bbdc4647cc1916c7b482f580f4dc78b5bd80d15a",
+    "repoId": 1499615835,
+    "firstSeen": "2026-12-25T04:21:41.692Z"
+  },
   "x7peeps.bot-world-cn@1.7.7": {
     "commit": "6851284a206eb77e0e6b837044f2763ced26b1b5",
     "contentHash": "d8816cd77daf261faddb38b69a450a2437f9b1b9ca94393e67ccb8940671daf5",
@@ -33184,6 +33196,18 @@
     "contentHash": "fe38a6ca3ca5862f64e4e2ab50596091071817c6667823cabb327c9bab0bf8f5",
     "repoId": 1509839182,
     "firstSeen": "2026-12-25T04:08:55.588Z"
+  },
+  "xxlc.multi-scm@1.4.0": {
+    "commit": "a424c8159b16cd10bcaec819006f68a0479ad680",
+    "contentHash": "bf22087db268228d2c64c5cbda3c0a5fd271da305646a9b237e23124d3a58e33",
+    "repoId": 1509839182,
+    "firstSeen": "2026-12-25T04:21:41.692Z"
+  },
+  "y0ungsavage.sideholdem@1.0.2": {
+    "commit": "0ddeef11e9a1f159874fed36856b4bd2ed434d9f",
+    "contentHash": "c3171634050dfbe49ab6e881df28195783a74d0b51b4beae12fbc56a319c13cd",
+    "repoId": 1510886830,
+    "firstSeen": "2026-12-25T04:21:41.692Z"
   },
   "yakwu.feishu-bots@0.1.0": {
     "commit": "eb57d7c815a66208fc39991c67aa694765739363",
