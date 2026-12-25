@@ -5801,6 +5801,12 @@
     "repoId": 1504216363,
     "firstSeen": "2026-12-24T09:09:18.786Z"
   },
+  "cherrylover.multi-machine-usage@0.3.5": {
+    "commit": "91c5b01b19591c936888943f5e0c3546042d437f",
+    "contentHash": "e5f1e6fc5dff0f0f4e633f7268c4789e7aa84a94754ac814fc5d45c722b426ad",
+    "repoId": 1504216363,
+    "firstSeen": "2026-12-25T06:45:53.614Z"
+  },
   "chibarie.obsidian-prism-themes@2.2.5": {
     "commit": "5c45bbd8ba32d3ad24553ee26d4ffaf788dae7df",
     "contentHash": "513e1e8de8b3c9fb1b648efd98b29f02b54e26222dbd7058c1ab222d03b92561",
@@ -6088,6 +6094,12 @@
     "contentHash": "20fe74550f1f4392b2f497a076f1933c5b81494ca1a89b50277a6a3671312a55",
     "repoId": 1502226434,
     "firstSeen": "2026-12-25T06:08:36.496Z"
+  },
+  "chocologism.latex-revise-studio@1.4.7": {
+    "commit": "5b921f4b804234b957304bf551133a33a8fe2aa5",
+    "contentHash": "d1b73b71a307baa45b73f8651e766481eebc30ab68ddb39a5b821d375c5e28ae",
+    "repoId": 1502226434,
+    "firstSeen": "2026-12-25T06:45:53.614Z"
   },
   "choihjin.agent-haptics@0.1.0": {
     "commit": "3c4c89dbb5c44c168eb6fb6527c136356d3fa0b3",
@@ -17908,6 +17920,12 @@
     "contentHash": "87d16814fa774106e4d3f949638a5e9ff105ddc8f41c390e84adb5684c82d87b",
     "repoId": 1495987098,
     "firstSeen": "2026-12-25T06:08:36.496Z"
+  },
+  "liwiec.token-pulse@0.8.3": {
+    "commit": "db219dad983de3db362f978076b2c6a70988e42b",
+    "contentHash": "8e626b2b522a669f373f126b9869ccbfff3ee3b6a5a51ecd36aa9ea12b19afed",
+    "repoId": 1495987098,
+    "firstSeen": "2026-12-25T06:45:53.614Z"
   },
   "lixeo.bots-context-hub@0.10.0": {
     "commit": "cd909ca6c1e196717e7edac1211795fbed65684b",
@@ -30065,6 +30083,12 @@
     "repoId": 1488083623,
     "firstSeen": "2026-12-24T18:20:36.812Z"
   },
+  "thingweave.thingweave@0.11.5": {
+    "commit": "5a451b58c44c3725aaddd83dd763faef3517f90f",
+    "contentHash": "49a594c76f3baca94ad9a45c87a75997ce7b9301c6acec8406a1d55df87eb795",
+    "repoId": 1488083623,
+    "firstSeen": "2026-12-25T06:45:53.614Z"
+  },
   "thingweave.thingweave@0.9.0": {
     "commit": "53dd5e5bd151df952626a137d86040a7b2d1db22",
     "contentHash": "cffa6d84dc2e7c73f354289cc1bdbde971cfa6535b679c4ccfbdf2de508a5001",
@@ -32213,6 +32237,12 @@
     "repoId": 1453595219,
     "firstSeen": "2026-12-25T02:20:05.810Z"
   },
+  "wilsonliu123.token-pulse@0.4.2": {
+    "commit": "5578c33c138070f3ffc2137c4b5a0b1da51fd730",
+    "contentHash": "62a1abf984d743ca7ffa8bb2a4ed7d68956706e536296f94182d9d93f02c4de2",
+    "repoId": 1453595219,
+    "firstSeen": "2026-12-25T06:45:53.614Z"
+  },
   "wizhelp.proxmox-visualizer@0.1.0": {
     "commit": "e661097caf596d55b3c6518f1a7acf0b0954c59a",
     "contentHash": "5ed01c6ae9f195a575c6ca3b56fc42324d3fa0f8d679643092a6c0258e2aa7ca",
@@ -33191,6 +33221,12 @@
     "repoId": 1506550233,
     "firstSeen": "2026-12-25T06:23:41.613Z"
   },
+  "xiaosenho.db-studio@0.8.0": {
+    "commit": "1d1973785438ab16a3a0196351954d5dcda6ade2",
+    "contentHash": "ba356f7a08e9473e4b0ac730189d853fd363218f0665df7976c484411a238538",
+    "repoId": 1506550233,
+    "firstSeen": "2026-12-25T06:45:53.614Z"
+  },
   "xidoke.showroom@1.0.0": {
     "commit": "121ed3e25e8f25b8f554a81f8c65ad3829bd707a",
     "contentHash": "6df199051c019a6f4270ffc7854265bba29e794a4e1f57085b364bb6de2d216d",
@@ -33364,6 +33400,12 @@
     "contentHash": "246c00ff4ec104da60d94a9fb131ce7d27823530095d73bdac2551bd7620fbea",
     "repoId": 1510886830,
     "firstSeen": "2026-12-25T06:23:41.613Z"
+  },
+  "y0ungsavage.sideholdem@1.0.4": {
+    "commit": "3cbf39e374011fab433a07dbbbca58f7631eab29",
+    "contentHash": "8661af82549063a420d252a5d337805dabdce1f28e08f784293cd25d0c57d60c",
+    "repoId": 1510886830,
+    "firstSeen": "2026-12-25T06:45:53.614Z"
   },
   "yakwu.feishu-bots@0.1.0": {
     "commit": "eb57d7c815a66208fc39991c67aa694765739363",
