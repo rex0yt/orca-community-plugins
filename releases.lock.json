@@ -12917,6 +12917,12 @@
     "repoId": 1481615131,
     "firstSeen": "2026-12-03T04:24:49.181Z"
   },
+  "hamntood.omega-theme@1.0.0": {
+    "commit": "e736186469b06735e25231b7de7dae3a80f97283",
+    "contentHash": "1825eae77da98f7f57f73713942a16a60aa6104c9f03aa0e8dc4d7201fa76e0f",
+    "repoId": 1511857981,
+    "firstSeen": "2026-12-25T23:07:19.671Z"
+  },
   "hanyscz.deepseek-credit@0.1.0": {
     "commit": "adffaa738c73ca5357d2bf4c03fcf29ff0b5c243",
     "contentHash": "10dc4f965f3b3fdb0d0786dd59c62ebdf6aaccf888092bd0bdeb2a2752dc1d1b",
@@ -20500,6 +20506,12 @@
     "contentHash": "21b8f70654e39b904434d6c4e2ff252535e44407a95f77189f5a06e456b9a550",
     "repoId": 1455231145,
     "firstSeen": "2026-12-24T23:09:50.157Z"
+  },
+  "matteoeusebi.italiano@1.4.323": {
+    "commit": "246a069685bc98140ce06310404f53efce8d7896",
+    "contentHash": "3c3e70c89a6dd7bf74d6d690b0d0e08b77326f8b9c5b9e65570719b117bb0dfb",
+    "repoId": 1455231145,
+    "firstSeen": "2026-12-25T23:07:19.671Z"
   },
   "matteoeusebi.project-notes@0.4.0": {
     "commit": "c983377988f53767e38cd1211bdefe619f75b840",
@@ -31577,6 +31589,12 @@
     "repoId": 1494515637,
     "firstSeen": "2026-12-25T21:42:25.886Z"
   },
+  "uiuing.device-monitor@0.1.3": {
+    "commit": "ccceef0ba11a3fb4f1ea66b2a2e26c94e918887c",
+    "contentHash": "5aaf224bf5b68bf68aa639307566bb6b26b55dc6fcb6870d90fcbd08fdf433d1",
+    "repoId": 1494515637,
+    "firstSeen": "2026-12-25T23:07:19.671Z"
+  },
   "undevun.jetbrains-icons@0.1.0": {
     "commit": "1ef416fbf5b771f8e975a816234fae33bbf88608",
     "contentHash": "e4825229c0266aee4ad273768227ab3e07595d7aff26650baa55dcc3f10c28db",
@@ -32248,6 +32266,12 @@
     "contentHash": "dc502e20ec34368922407142d6e11994b155db57c5d71a89b0b6e403f2c51ec2",
     "repoId": 1511830518,
     "firstSeen": "2026-12-25T22:17:58.894Z"
+  },
+  "w00kyz.chamada@0.5.0": {
+    "commit": "5b7b01e9379a13c3498f41b1ffbd5bd09978502f",
+    "contentHash": "ee07a39bf41d743fd53cdcd4cc114d6a9046bbbe7f390fae2b55b35d6b5eb116",
+    "repoId": 1511830518,
+    "firstSeen": "2026-12-25T23:07:19.671Z"
   },
   "wahaha1024.inkstone-theme@0.5.0": {
     "commit": "aa707ec5e38ba39b9c5225757fc7308999e6bb1f",
