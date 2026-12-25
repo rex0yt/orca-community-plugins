@@ -4799,6 +4799,12 @@
     "repoId": 1511294289,
     "firstSeen": "2026-12-25T12:20:39.280Z"
   },
+  "calebrussel77.universal-pip@1.4.0": {
+    "commit": "0706e2704809c8718eeda9af36569d85cdc1d8f5",
+    "contentHash": "3c139d067597be0e4859d2e1759db675b447e69e5d46abe40b44d766e76c35a4",
+    "repoId": 1511294289,
+    "firstSeen": "2026-12-25T13:42:23.260Z"
+  },
   "callumjmac.talkback@0.1.0": {
     "commit": "220822a037f421108b5b4a2672a0794ccd1ce069",
     "contentHash": "d8d973198e51b5a9b2f8ac3cc0ce605aa0292ae4df6727d79aac45f45dfb4e55",
@@ -23998,6 +24004,12 @@
     "contentHash": "28888a15cf714847b27fb2d3de45194659e2d1ef59c8357d7d0e89148309e714",
     "repoId": 1507389031,
     "firstSeen": "2026-12-25T07:42:42.999Z"
+  },
+  "ohzw.mdx-preview@0.2.1": {
+    "commit": "7314c77cdf3cdfd7168a3a9194fb39da8585d204",
+    "contentHash": "2b180b96b8b93ef6e10990d42c9d677ec7442276d9133768359091c289fdef3b",
+    "repoId": 1507389031,
+    "firstSeen": "2026-12-25T13:42:23.260Z"
   },
   "olegoliyar-cmd.oliyar-uk@1.4.278": {
     "commit": "d4cdb18595d04fd414f69391a679beb241968886",
