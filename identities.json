@@ -1613,6 +1613,12 @@
     "repository": "chengzi0103/orca-workbuddy-balance",
     "firstSeen": "2026-12-06T09:16:28.197Z"
   },
+  "chenleshu.farlantern-model-control": {
+    "repoId": 1511620386,
+    "ownerId": 288512556,
+    "repository": "chenleshu/farlantern-model-control",
+    "firstSeen": "2026-12-25T17:15:18.530Z"
+  },
   "chenpu17.eyecare-themes": {
     "repoId": 1511152563,
     "ownerId": 225580689,
@@ -2242,6 +2248,12 @@
     "ownerId": 72082506,
     "repository": "Denszh/colab-monitor",
     "firstSeen": "2026-12-24T11:42:38.218Z"
+  },
+  "desearch-ai.desearch": {
+    "repoId": 1511612881,
+    "ownerId": 207814697,
+    "repository": "Desearch-ai/desearch-orca",
+    "firstSeen": "2026-12-25T17:15:18.530Z"
   },
   "desk36hq.quotamax": {
     "repoId": 1473499544,
