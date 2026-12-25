@@ -7166,6 +7166,12 @@
     "repository": "rzkmak/orca-neuralwatt-usage",
     "firstSeen": "2026-11-10T13:14:32.720Z"
   },
+  "s486tt-ship-it.read-aloud": {
+    "repoId": 1509571883,
+    "ownerId": 223606387,
+    "repository": "s486tt-ship-it/orca-read-aloud",
+    "firstSeen": "2026-12-25T04:08:55.588Z"
+  },
   "saad-isaa.spillover": {
     "repoId": 1500876190,
     "ownerId": 63791098,
@@ -7958,6 +7964,12 @@
     "repository": "sxin0/orca-tab-jump",
     "firstSeen": "2026-12-24T07:10:38.590Z"
   },
+  "sxpsxp12.ip-inspector": {
+    "repoId": 1510213417,
+    "ownerId": 24519721,
+    "repository": "sxpsxp12/orca-ip-inspector",
+    "firstSeen": "2026-12-25T04:08:55.588Z"
+  },
   "syharipf.antigravity-rotator": {
     "repoId": 1458871008,
     "ownerId": 154748261,
@@ -8749,6 +8761,12 @@
     "ownerId": 76511586,
     "repository": "williaminla/founders-guide",
     "firstSeen": "2026-12-15T06:10:48.821Z"
+  },
+  "williamscohen.agent-island": {
+    "repoId": 1509531611,
+    "ownerId": 40487169,
+    "repository": "williamscohen/orca-agent-island",
+    "firstSeen": "2026-12-25T04:08:55.588Z"
   },
   "williamscohen.feishu-bridge": {
     "repoId": 1480328558,
