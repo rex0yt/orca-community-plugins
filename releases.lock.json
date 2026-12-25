@@ -6581,6 +6581,12 @@
     "repoId": 1510302562,
     "firstSeen": "2026-12-24T16:16:53.961Z"
   },
+  "coldfire-x.agent-calendar@0.2.1": {
+    "commit": "e373c35efda5efcc1e537cbe6253b13378bfa3f1",
+    "contentHash": "53c8a289ac614df8baef95055953777bf37cb82a98e8c2056d380897357a8f0c",
+    "repoId": 1510302562,
+    "firstSeen": "2026-12-25T01:11:02.591Z"
+  },
   "commarla.teamclaude@0.1.0": {
     "commit": "2c5ecc5209232f5f4d52de773beb94362e7af5bd",
     "contentHash": "e295751613ba3e25d9e99375ff2224acbc1fb569068bc84e4cec96a3fa4ab42d",
@@ -19379,6 +19385,12 @@
     "repoId": 1486323744,
     "firstSeen": "2026-12-24T22:43:59.208Z"
   },
+  "matrix7095.owlgate@5.2.9": {
+    "commit": "dc81f86107f153897ef0848b4b1d72158573f762",
+    "contentHash": "8d4a8e763dbffdd6200c393982f73ee1792f05371c2c3ce4fc14c246e745dc38",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-25T01:11:02.591Z"
+  },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
     "contentHash": "b6b04ce92b1fffef84999fa35aa016d4dd0b4220ce6191bd36ed79b3d664b779",
@@ -23890,6 +23902,12 @@
     "contentHash": "8416c33cbee898aa253160f49420edf0190c1a62883124ce4d668cf9ff8312d3",
     "repoId": 1505086990,
     "firstSeen": "2026-12-24T03:42:45.045Z"
+  },
+  "otherwow.bot-attendance@1.5.7": {
+    "commit": "8632f5124a67cde0b820949c6e13c950e88e7c11",
+    "contentHash": "1650c31ed147722d1e253951d213c9232f274300c513e27f9ed82b54beb903e8",
+    "repoId": 1505086990,
+    "firstSeen": "2026-12-25T01:11:02.591Z"
   },
   "othmanadi.md-audio-speech@1.1.0": {
     "commit": "3bac66e9b8248b20786edea7386352136a06215b",
@@ -33430,6 +33448,12 @@
     "contentHash": "a89cc63c1a921b14fc7cb46916cd35719879db4f6bf887fe6865c7e5d5e6d11f",
     "repoId": 1484828370,
     "firstSeen": "2026-12-23T13:10:14.114Z"
+  },
+  "yo-goto.repo-deck@0.13.0": {
+    "commit": "660f58b851b73961405d731c885f8eccffc61b83",
+    "contentHash": "83029f122721e938bdc21291daa6436b710aca3097209a6e26e4f4c990050c00",
+    "repoId": 1484828370,
+    "firstSeen": "2026-12-25T01:11:02.591Z"
   },
   "yohaneowo.grill-me-orca-sync@0.1.0": {
     "commit": "74a1ef9f4a1152a68ecad2b2bb15c112690f6581",
