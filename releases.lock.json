@@ -7103,6 +7103,12 @@
     "repoId": 1511072748,
     "firstSeen": "2026-12-25T15:09:58.135Z"
   },
+  "cozooo.diffreplay@1.0.3": {
+    "commit": "080cc8d6c0cca5cdef44c179771fe757196c6f43",
+    "contentHash": "f25e68eeac1f9b1136122c6a34f0b1701dcbbf3dd3a85953cdc0454d0a4d1057",
+    "repoId": 1511072748,
+    "firstSeen": "2026-12-25T15:42:48.314Z"
+  },
   "cplog.github-trending@1.2.0": {
     "commit": "acb413ab058adfe3de20128e13abb21914e4f538",
     "contentHash": "54eedeb580b3845a6cd59f91edafba39e5c8eea52b3275f439f4ad8d2a1c436c",
@@ -11080,6 +11086,12 @@
     "contentHash": "a13f718c6abffde9927cbdc22ec14f03645be34bb8cc5032fcd685dbf356412b",
     "repoId": 1510619290,
     "firstSeen": "2026-12-24T21:17:12.544Z"
+  },
+  "filipemarruda.cofre@0.2.0": {
+    "commit": "b41de61cb86782db1565ee3b785458a4190bf4e1",
+    "contentHash": "4ee43419c515efa28744b539c657d1273aa4a4c84767778b12b44a923b424b59",
+    "repoId": 1510619290,
+    "firstSeen": "2026-12-25T15:42:48.314Z"
   },
   "fireworkofsummer.smart-chat-namer@1.0.0": {
     "commit": "138a03ea41eb3ca8f25cd41ffd2e0a0729390a94",
@@ -16307,6 +16319,12 @@
     "repoId": 1501971749,
     "firstSeen": "2026-12-25T15:18:06.185Z"
   },
+  "katsuotz.workspace-changes@1.0.1": {
+    "commit": "3f8d4af4cb452e44e774fbf7d114f178fb91355b",
+    "contentHash": "b02d01ee5342de0da636d6c1d04e052c0517c4c06dffda0db0a2fbd466796d41",
+    "repoId": 1501971749,
+    "firstSeen": "2026-12-25T15:42:48.314Z"
+  },
   "kawamura0807.asana-tasks@0.2.1": {
     "commit": "5997007624e5e7b52a28eb1bd96d2a85d3e148be",
     "contentHash": "e0efd965ca019788a48ff7a322f7b901611670e57e631aee058f902a2e244740",
@@ -18226,6 +18244,12 @@
     "contentHash": "ed22837d3ac33e2c509e72f7b583292fc249394b57af034dd4db380c7f7f961a",
     "repoId": 1509502592,
     "firstSeen": "2026-12-25T15:18:06.185Z"
+  },
+  "liujungh.project-memory@1.2.5": {
+    "commit": "3bf3574a7f520892fd161ef1f4ddb5c2906f2bf9",
+    "contentHash": "4ceeebad5208cc36d525c7adc41bc3513776051d0f025150f202598a07dc6f74",
+    "repoId": 1509502592,
+    "firstSeen": "2026-12-25T15:42:48.314Z"
   },
   "liuqhahah.work-dashboard@0.1.0": {
     "commit": "ce70a9e49745b8687af8d13a812cf9b179d26fa9",
@@ -23092,6 +23116,12 @@
     "contentHash": "f251b67de314f2bc9f85e2003ab10ae15d46495af7f21b357ccdefa42528ee8f",
     "repoId": 1499483357,
     "firstSeen": "2026-12-25T03:08:30.598Z"
+  },
+  "nemreaper.nem-voice@1.2.1": {
+    "commit": "7580bebaa3f5109bfca39829bfbc600fb19591b1",
+    "contentHash": "948ca2c8ebd20bf282a2a067084bd41dc0546149a7cb37159224ec8cb9966e0c",
+    "repoId": 1499483357,
+    "firstSeen": "2026-12-25T15:42:48.314Z"
   },
   "neoagentman.feishu-notify@0.3.0": {
     "commit": "9a7db42ff9c39222a31b7c2b72864c539cea45c3",
@@ -33172,6 +33202,12 @@
     "contentHash": "05bb28a5baebf2d896c1b340bcc3edce432c26c81faa1cea21ca2fef1fb32ae4",
     "repoId": 1504220984,
     "firstSeen": "2026-12-20T14:42:30.080Z"
+  },
+  "wsiscool.onsite-ssh-tunnel@0.1.1": {
+    "commit": "75f548bac1c35ed37f09e4da993cbe8ae84b9957",
+    "contentHash": "0d8fa12b70a2b64b24d6ee6d6b10d17707c0398ee33ec2367eb0783d8b93cf5c",
+    "repoId": 1511513326,
+    "firstSeen": "2026-12-25T15:42:48.314Z"
   },
   "wsiscool.sftp-manager@0.2.1": {
     "commit": "0d82d7634a38b0282a5aaf1afcb0d79fcd11c0eb",

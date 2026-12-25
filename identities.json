@@ -9026,6 +9026,12 @@
     "repository": "wsiscool/orca-f50pro",
     "firstSeen": "2026-12-20T12:18:32.523Z"
   },
+  "wsiscool.onsite-ssh-tunnel": {
+    "repoId": 1511513326,
+    "ownerId": 39142639,
+    "repository": "wsiscool/onsite-ssh-tunnel",
+    "firstSeen": "2026-12-25T15:42:48.314Z"
+  },
   "wsiscool.sftp-manager": {
     "repoId": 1503055169,
     "ownerId": 39142639,
