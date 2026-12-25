@@ -947,6 +947,12 @@
     "repository": "awallsr/orca-beads",
     "firstSeen": "2026-11-07T08:13:00.007Z"
   },
+  "awish310.circleci": {
+    "repoId": 1510216844,
+    "ownerId": 26518736,
+    "repository": "awish310/orca-circleci",
+    "firstSeen": "2026-12-25T10:09:46.142Z"
+  },
   "axl-zhang.jupyter-workbook": {
     "repoId": 1492050091,
     "ownerId": 15717611,
@@ -1846,6 +1852,12 @@
     "ownerId": 56610160,
     "repository": "controlplane-com/templates",
     "firstSeen": "2026-12-21T22:42:26.486Z"
+  },
+  "cozooo.diffreplay": {
+    "repoId": 1511072748,
+    "ownerId": 57851661,
+    "repository": "CoZooo/DiffReplay",
+    "firstSeen": "2026-12-25T10:09:46.142Z"
   },
   "cplog.github-trending": {
     "repoId": 1469572439,
