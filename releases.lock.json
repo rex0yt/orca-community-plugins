@@ -26555,6 +26555,12 @@
     "repoId": 1508633607,
     "firstSeen": "2026-12-24T07:42:27.425Z"
   },
+  "robinkit.agy-quota@0.6.1": {
+    "commit": "39cdfbb6091b4acb921ff9b8779ac16700b683a8",
+    "contentHash": "331a0d893152032497ab64b94dc8373ad418e94b2f1d7cfeffd406e5d8db1b0d",
+    "repoId": 1508633607,
+    "firstSeen": "2026-12-25T10:35:11.774Z"
+  },
   "robinkit.mihomo-deck@0.1.0": {
     "commit": "d452e1545e3e9ef1db71bab05d46bc923726f0cc",
     "contentHash": "6604d7d6ba4a8214bc7d4259e87001545b7ea5e78e7b70b8bf389e31a39e804e",
@@ -34174,6 +34180,12 @@
     "contentHash": "e49e2222a663b04fb8a0866617344b8d2bb168848e6cebc7455ee98c408c3000",
     "repoId": 1509585523,
     "firstSeen": "2026-12-25T07:42:42.999Z"
+  },
+  "yetiz-org.database-tools@0.8.3": {
+    "commit": "89253e39e64f7c0e92c2328dcd8b38af6de34d15",
+    "contentHash": "c5ccd1f99b01e89f44a96efad879ead170adb4308870fd1c1b664be6c556e6ec",
+    "repoId": 1509585523,
+    "firstSeen": "2026-12-25T10:35:11.774Z"
   },
   "yhwucn12-cell.visual-canvas@0.3.0": {
     "commit": "d7f8ecd877398d5e31e34ff7bf8e427c16b8deb5",
