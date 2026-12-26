@@ -17477,6 +17477,12 @@
     "repoId": 1496075477,
     "firstSeen": "2026-12-24T01:16:39.805Z"
   },
+  "leekh4232.hossam-orcaboard@0.9.45": {
+    "commit": "5b9aeb3d766cc7cc177aadec513b7a32266ca825",
+    "contentHash": "892ee8f60ad1a53c5686f4ce20c9643e8e043ef8668b7a83ec155b8f121bc7a6",
+    "repoId": 1496075477,
+    "firstSeen": "2026-12-26T02:18:58.584Z"
+  },
   "leekh4232.hossam-orcaboard@0.9.5": {
     "commit": "4734f3488283b6b2c68ab78abc3a596f857ea762",
     "contentHash": "0947148661a6c1b5cf58ebb0b03924480a6246ef0a4680c9881d2fc24ae9ab60",
@@ -24239,6 +24245,12 @@
     "repoId": 1509651683,
     "firstSeen": "2026-12-26T01:43:16.782Z"
   },
+  "oddieradhie.delivery-desk@0.2.4": {
+    "commit": "588d0a3a3b1453347d682961cf11a24323ee43c8",
+    "contentHash": "0ec5e947930b650c261e44446ee9887b9e96e1348334d954eb120ff464d9adad",
+    "repoId": 1509651683,
+    "firstSeen": "2026-12-26T02:18:58.584Z"
+  },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
     "contentHash": "6013213ee5e60a0dd747ed459b364c713a3df996c5656d9c7e2c85ca73b31439",
@@ -27598,6 +27610,12 @@
     "contentHash": "575825151dba6dcc8a68b2f22a60dd92f57acad7a820c8bbebbcea21f8277499",
     "repoId": 1452666715,
     "firstSeen": "2026-12-05T00:36:16.466Z"
+  },
+  "s486tt-ship-it.read-aloud@3.10.0": {
+    "commit": "4ca65c3a27b950e27e1a55fd9569be83225f3887",
+    "contentHash": "7e2eb85e7632d180eab09d111a4bd2c99185d7f1522d56db87700dd404c0beb8",
+    "repoId": 1509571883,
+    "firstSeen": "2026-12-26T02:18:58.584Z"
   },
   "s486tt-ship-it.read-aloud@3.9.0": {
     "commit": "c357485b23447f0ae3eb9090e8affea4f447b211",
@@ -33562,6 +33580,12 @@
     "contentHash": "c334aac7b5d8dca92bf68c315781510391f03babc8108b44a17f8ed49ad16b9a",
     "repoId": 1511513326,
     "firstSeen": "2026-12-25T16:16:09.819Z"
+  },
+  "wsiscool.onsite-ssh-tunnel@0.1.3": {
+    "commit": "862ee2afa4ffb43b761f6a800a390948fda588e0",
+    "contentHash": "f320eb3969d1e31024c6a501d589dff29cf77ab64b61c5a0f07e573fd58bc707",
+    "repoId": 1511513326,
+    "firstSeen": "2026-12-26T02:18:58.584Z"
   },
   "wsiscool.sftp-manager@0.2.1": {
     "commit": "0d82d7634a38b0282a5aaf1afcb0d79fcd11c0eb",
