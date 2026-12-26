@@ -25835,6 +25835,12 @@
     "repoId": 1481924072,
     "firstSeen": "2026-12-20T12:18:32.523Z"
   },
+  "plumbagoooo-commits.agent-usage@0.1.8": {
+    "commit": "cd439ff9834561bcdbeb0292d5fff22f6d05852c",
+    "contentHash": "bb98e334c94c57f56b434db08e30272bb756e1177511bf55babbd28b45019e07",
+    "repoId": 1481924072,
+    "firstSeen": "2026-12-26T03:17:06.753Z"
+  },
   "polymath-ai-labs.meadow@0.1.0": {
     "commit": "8c14f73d5f0f716c9713f5b44403873234db071e",
     "contentHash": "bde4356c4fd494e5f6ebde9e08b286da481018ac0505af5b9fdb01e67b55ff0a",
