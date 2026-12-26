@@ -1397,6 +1397,12 @@
     "repoId": 1467246771,
     "firstSeen": "2026-12-25T02:20:05.810Z"
   },
+  "ainlee.zh-hant-full-patch@1.4.323": {
+    "commit": "d7d0e1e9c0418e09e0d308e4c8a77502a177d32f",
+    "contentHash": "a570fee4df21c46ba19b8b82349368630b9be3f386951fd44d7d4eada6598a04",
+    "repoId": 1467246771,
+    "firstSeen": "2026-12-26T02:42:33.805Z"
+  },
   "aiua-dev.freehand-acp-bridge@0.2.0": {
     "commit": "fd37387687b715f0561371f46e78b4183e4641fe",
     "contentHash": "65941d797e20d1cace55ac21a08054dad796b18bffdcbf5861ab8ea7a18af3dc",
@@ -20308,6 +20314,12 @@
     "contentHash": "8e9dd9099567b145a81e45b21582f8612d7df5e4abc84f8b3cdc6643429c8448",
     "repoId": 1486323744,
     "firstSeen": "2026-12-25T17:15:18.530Z"
+  },
+  "matrix7095.owlgate@5.3.2": {
+    "commit": "bb06202532b95ca4eed8b96344cfd4d9f81b8ab4",
+    "contentHash": "54e70a86709e84a0d4d573a1fd74559f1a85ab3701919d6262b9cd99feff891a",
+    "repoId": 1486323744,
+    "firstSeen": "2026-12-26T02:42:33.805Z"
   },
   "matteoeusebi.italiano@1.4.257": {
     "commit": "fd32b4df234c429493c9e9da71ee8fb5b9fe8be7",
