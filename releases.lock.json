@@ -6017,6 +6017,12 @@
     "repoId": 1504216363,
     "firstSeen": "2026-12-25T06:45:53.614Z"
   },
+  "cherrylover.multi-machine-usage@0.3.6": {
+    "commit": "f35e00da658815066da35fa31836bcae6626509f",
+    "contentHash": "536e17bf68dbf798bc8983b03dfe096367cd7bef1a007f32e8f1356320252e82",
+    "repoId": 1504216363,
+    "firstSeen": "2026-12-26T00:50:08.623Z"
+  },
   "chibarie.obsidian-prism-themes@2.2.5": {
     "commit": "5c45bbd8ba32d3ad24553ee26d4ffaf788dae7df",
     "contentHash": "513e1e8de8b3c9fb1b648efd98b29f02b54e26222dbd7058c1ab222d03b92561",
