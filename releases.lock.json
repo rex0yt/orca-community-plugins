@@ -10925,6 +10925,12 @@
     "repoId": 1509707738,
     "firstSeen": "2026-12-25T07:09:38.210Z"
   },
+  "fbbin.byo-slack@1.1.1": {
+    "commit": "fdbda2d141a810a032cead5634c26dddf051c152",
+    "contentHash": "8f2d8c0fefe8b5ba262c3b27e9e1eb10dd07e6937a53c19fee9196151920bb3f",
+    "repoId": 1509707738,
+    "firstSeen": "2026-12-26T05:12:12.659Z"
+  },
   "fbqweasd.antigravity-usage@0.1.0": {
     "commit": "d165c9f402a7dc7618973eb424bc1b14e2bc7f31",
     "contentHash": "7608b9ed0e4d2cca6c1ebd0fcf8d535ca47f3e220baafb82d63e288a224909bf",
@@ -25283,6 +25289,12 @@
     "repoId": 1493113379,
     "firstSeen": "2026-12-15T16:46:01.878Z"
   },
+  "parkth1026.parkth1026-pstack-orca@0.7.1": {
+    "commit": "0c46c8637a301cca1261aafb70c2b81e25415cff",
+    "contentHash": "da1bc10650e7a46643834dd5269c60d5de88a2071b171aff6e6c25da7ae4361d",
+    "repoId": 1493113379,
+    "firstSeen": "2026-12-26T05:12:12.659Z"
+  },
   "patrickschababerle.peer-bridge@0.1.0": {
     "commit": "df2153e93ca7d667f7d1c5241995bdb00f00da28",
     "contentHash": "47f1da34d715a0f1fb03b5fd85b75247163024869738c0d13c69ab70984abce3",
@@ -30958,6 +30970,12 @@
     "contentHash": "069761cee5f6537d4da8f96478e07aab37fa3cd25e98b6a4145600b2abe0ea09",
     "repoId": 952722667,
     "firstSeen": "2026-12-22T11:08:40.616Z"
+  },
+  "the0807.dark-charcoal-theme@2.1.5": {
+    "commit": "79f38ff1178093e334180346016e3dcf837fd4a1",
+    "contentHash": "b56fd51945f7f665bb2e6c298d0b6cd37bc7d638e6eed2c83bffa8a03846b849",
+    "repoId": 952722667,
+    "firstSeen": "2026-12-26T05:12:12.659Z"
   },
   "the0807.git-graph-plus@1.1.0": {
     "commit": "9ca5bab216b14a5b704a05c028f875c6094f71d9",
