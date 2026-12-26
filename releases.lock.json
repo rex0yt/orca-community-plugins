@@ -15251,6 +15251,12 @@
     "repoId": 1502437950,
     "firstSeen": "2026-12-25T21:08:52.943Z"
   },
+  "janvier-s.agent-voice@1.31.3": {
+    "commit": "d68a8a8f6d4a256dade5d0fe9d022942530f3ea1",
+    "contentHash": "08a7c8e2d925f555e8fd0d2c3f1277683ef58664d78ab834f7021cf75ac916a9",
+    "repoId": 1502437950,
+    "firstSeen": "2026-12-26T00:08:00.910Z"
+  },
   "janvier-s.agent-voice@1.4.3": {
     "commit": "b70611fd1096d992898768499bf1f238ee1e19a7",
     "contentHash": "1f574ebb405d1022f9956d7fc03d17ab1ca2ad2b7cf41e3eb1dd3a636dd9f4e3",
@@ -23897,6 +23903,12 @@
     "repoId": 1472732560,
     "firstSeen": "2026-12-23T13:24:01.387Z"
   },
+  "noppu-labs.phpantom@0.8.4": {
+    "commit": "5374a8cb18550f7a23c5789e6e5b9f46d28a0fd0",
+    "contentHash": "d42071e8d882e1f4017b6208ce28d0c3e13c828e5b3dbf6b8193041cb9417e7b",
+    "repoId": 1472732560,
+    "firstSeen": "2026-12-26T00:08:00.910Z"
+  },
   "noripi10.expo-themes@1.0.0": {
     "commit": "692eb4d00b3f25891c5ff89916fd864077fe4558",
     "contentHash": "1b41e37e60290ae4d7dfffa52dc965985b098652a585fe45b6290aee4b373f57",
@@ -31612,6 +31624,12 @@
     "contentHash": "5aaf224bf5b68bf68aa639307566bb6b26b55dc6fcb6870d90fcbd08fdf433d1",
     "repoId": 1494515637,
     "firstSeen": "2026-12-25T23:07:19.671Z"
+  },
+  "uiuing.device-monitor@0.1.4": {
+    "commit": "e04f7b35d935386b693a2ca4ac32aa7519c6e07f",
+    "contentHash": "c598707e6f239a38738f1ac172c43c4c0708f2d9d68ed4fd2edc2df31ba48a34",
+    "repoId": 1494515637,
+    "firstSeen": "2026-12-26T00:08:00.910Z"
   },
   "undevun.jetbrains-icons@0.1.0": {
     "commit": "1ef416fbf5b771f8e975a816234fae33bbf88608",
