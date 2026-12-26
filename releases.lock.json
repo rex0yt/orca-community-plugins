@@ -473,6 +473,12 @@
     "repoId": 1492075106,
     "firstSeen": "2026-12-11T02:26:18.639Z"
   },
+  "751822306.cn-usage-monitor@0.3.0": {
+    "commit": "1be8d804730334db27501cb5c73170a3391ab193",
+    "contentHash": "f3df75ca8e0354a18c297c7627bcd83b390e165912a802ee82355207e81d2177",
+    "repoId": 1512048551,
+    "firstSeen": "2026-12-26T04:10:43.400Z"
+  },
   "812462657.multi-repo-git@0.1.0": {
     "commit": "e0648ec58fa25d8f2bb9f73be257ab7c947be66c",
     "contentHash": "d1caf6c5ced19052c84b7f35ef6efacad703557ecff1aa62fdd953bd51249a4c",
@@ -1042,6 +1048,12 @@
     "contentHash": "79b4444a759c93b5bedca8ae99ae06888cddbf8d6d3ca0fa1d3e05b358fd45c9",
     "repoId": 1451481681,
     "firstSeen": "2026-12-24T07:10:38.590Z"
+  },
+  "addisflava.llm-router@1.4.0": {
+    "commit": "5fff699d7ba6e19ef47227b5fc96e299a257d589",
+    "contentHash": "e01dd9b2cf0d25edd84c6789f6211b88c02eab910694ac2b70bfca91a576425d",
+    "repoId": 1451481681,
+    "firstSeen": "2026-12-26T04:10:43.400Z"
   },
   "adiityaastr.mint-chibi-responses@1.0.2": {
     "commit": "0c7ad8017e19164443842c0459be0b9a298b0842",
@@ -13805,6 +13817,12 @@
     "repoId": 1501741176,
     "firstSeen": "2026-12-24T21:09:00.557Z"
   },
+  "hyperherox.fixly@0.24.1": {
+    "commit": "5090e400b796d15b1f1f46f3e9fd74c442ca49e4",
+    "contentHash": "e4ce04cfa28f784418284c9188185dfee5ab9d7bb0b601d52d27f7a0707f2fba",
+    "repoId": 1501741176,
+    "firstSeen": "2026-12-26T04:10:43.400Z"
+  },
   "i1eanch.obsidian-for-orca@0.15.0": {
     "commit": "091e8abdf6e8377f24d5685f1715627d3995c2d1",
     "contentHash": "72629b70108a26f407c4d73f2aaf97b790cbdef6c07855fab9720a72d751a04b",
@@ -16906,6 +16924,12 @@
     "contentHash": "c9aeb6a85f72451d9fecc9ce75c2b9d6959cc9ed4cfb60b0d7b1346f015a4771",
     "repoId": 1496444367,
     "firstSeen": "2026-12-14T16:08:22.832Z"
+  },
+  "kumopixel-studio.yunxiao-panel@1.0.3": {
+    "commit": "53e70862c94d18600d5418633ec70ce850ab159f",
+    "contentHash": "dfb17e19047c40139ce07739a8ac09c1bf966555c20f1a9476626f8fcd3dddd0",
+    "repoId": 1505675585,
+    "firstSeen": "2026-12-26T04:10:43.400Z"
   },
   "kvdecvlt.russian-language@1.3.2": {
     "commit": "4d23cdbf877fe43c157e3b381edd7e7e394d1d66",
@@ -32921,6 +32945,12 @@
     "repoId": 1509531611,
     "firstSeen": "2026-12-25T09:11:45.798Z"
   },
+  "williamscohen.agent-island@0.2.0": {
+    "commit": "200fbdff8dd00fc745f7bfaa54bb1c7d12f24450",
+    "contentHash": "1e93a2b5b5a9a6ed1aee5dd7771267e2321ff6250725c7ce00868cce3c73ed3f",
+    "repoId": 1509531611,
+    "firstSeen": "2026-12-26T04:10:43.400Z"
+  },
   "williamscohen.feishu-bridge@0.2.0": {
     "commit": "b6ee0cea39714b822f1e6480ded5e0474576cb9c",
     "contentHash": "ac2b19c663bf2a0834f5151be598d4dfca37c19d90b04b6fdaeb19e54ca6a012",
@@ -33670,6 +33700,12 @@
     "contentHash": "67adbf34f151bd598096d87e4c426d29454814259b600b3b426c3bbb6cad0df7",
     "repoId": 1511513326,
     "firstSeen": "2026-12-26T03:42:48.803Z"
+  },
+  "wsiscool.onsite-ssh-tunnel@0.1.6": {
+    "commit": "c1a9b9d6c3c7d9ff8cb86fabcea91f9fd63fb668",
+    "contentHash": "fd9177faa1b29aada43c5f361f4a153c352052f96b9ee2192736440de7656086",
+    "repoId": 1511513326,
+    "firstSeen": "2026-12-26T04:10:43.400Z"
   },
   "wsiscool.sftp-manager@0.2.1": {
     "commit": "0d82d7634a38b0282a5aaf1afcb0d79fcd11c0eb",
@@ -35021,6 +35057,12 @@
     "repoId": 1509585523,
     "firstSeen": "2026-12-25T18:10:35.189Z"
   },
+  "yetiz-org.database-tools@0.10.2": {
+    "commit": "a22b71ca301123963f34b54c2221468cb48e7261",
+    "contentHash": "19d0e36823aeabdd514e3731d0923a06e3de4b08394386bfa444eddde0cff5ef",
+    "repoId": 1509585523,
+    "firstSeen": "2026-12-26T04:10:43.400Z"
+  },
   "yetiz-org.database-tools@0.2.0": {
     "commit": "06fe9f95df4f5faa6785066479fe07a67501fa6e",
     "contentHash": "dc0a91242dd57cc80578a55440bc33c8fba5a268a62484239f04ae5405765f03",
@@ -36016,6 +36058,12 @@
     "contentHash": "ead6dead9bcd0c2f5b4636297f23d974ffaac1afe4477fdd590dff563c6ee1be",
     "repoId": 1482954506,
     "firstSeen": "2026-12-25T14:10:46.110Z"
+  },
+  "zhucl1006.needs-you-inbox@0.7.7": {
+    "commit": "5bbf30ccc665a5fc0ff10eda4a8a5db1bf53745e",
+    "contentHash": "28af323a2267e999c23d0dab9a07bf65c85fc584f855486636996769f0d2bed2",
+    "repoId": 1482954506,
+    "firstSeen": "2026-12-26T04:10:43.400Z"
   },
   "zifengjiang.workspace-namer@0.1.2": {
     "commit": "17236b68aaadab479027b656403aa23b3813a535",

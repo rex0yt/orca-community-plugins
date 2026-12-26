@@ -125,6 +125,12 @@
     "repository": "520Kurumi/orca-agy-usage-monitor",
     "firstSeen": "2026-12-11T02:26:18.639Z"
   },
+  "751822306.cn-usage-monitor": {
+    "repoId": 1512048551,
+    "ownerId": 77398184,
+    "repository": "751822306/USTC-Orca-Usage-Monitor",
+    "firstSeen": "2026-12-26T04:10:43.400Z"
+  },
   "812462657.multi-repo-git": {
     "repoId": 1498641240,
     "ownerId": 89785720,
@@ -5077,6 +5083,12 @@
     "ownerId": 66390885,
     "repository": "kslive/orca-myness",
     "firstSeen": "2026-12-14T14:45:53.132Z"
+  },
+  "kumopixel-studio.yunxiao-panel": {
+    "repoId": 1505675585,
+    "ownerId": 366370202,
+    "repository": "kumopixel-studio/orca-yunxiao-panel",
+    "firstSeen": "2026-12-26T04:10:43.400Z"
   },
   "kvdecvlt.russian-language": {
     "repoId": 1367852002,
