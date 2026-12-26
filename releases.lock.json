@@ -383,6 +383,12 @@
     "repoId": 1511080623,
     "firstSeen": "2026-12-25T13:12:57.189Z"
   },
+  "403nvforbidden.seashanty@0.1.1": {
+    "commit": "a1f98fd9263e19a2cbaf775f8db5c229ce98679f",
+    "contentHash": "6e21b8b01840691397dfd018d0387b4e213afe0b6342daf1ebe37dcc76f9f407",
+    "repoId": 1511080623,
+    "firstSeen": "2026-12-26T01:15:29.937Z"
+  },
   "437204933.agy-swarm-panel@0.1.0": {
     "commit": "dfdfa2d0debda60de2ab6e33cdf690b046eaf53c",
     "contentHash": "01009330980c4d407ca13aa09f51fd7d49dce9831c6846f70bb662b8d1ea950f",
@@ -35224,6 +35230,12 @@
     "contentHash": "7e462c77d3988bdf4c745c9ef66821b1202f80b20bb3190755f97ab979595c2f",
     "repoId": 1490958748,
     "firstSeen": "2026-12-25T23:42:21.869Z"
+  },
+  "yohangwak.quick-prompts@1.0.16": {
+    "commit": "78a7c3c0d5b7bd76d83c04f80c0f6019d2463826",
+    "contentHash": "01c1763095b670fe3192c75bc73b983e06f37ef99eed5cbcc05679f28d2edbf0",
+    "repoId": 1490958748,
+    "firstSeen": "2026-12-26T01:15:29.937Z"
   },
   "yohangwak.quick-prompts@1.0.2": {
     "commit": "8787e2a2157291d5ab62dd270ab8a0ba214a2a11",
