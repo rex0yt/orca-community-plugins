@@ -13847,6 +13847,12 @@
     "repoId": 1501741176,
     "firstSeen": "2026-12-26T04:10:43.400Z"
   },
+  "hyperherox.fixly@0.25.0": {
+    "commit": "95933baaea874bb03a4c80dffa81f3a08ea2bec0",
+    "contentHash": "0090e2e236db4e19a2a5996415fc67127f533c1840268cf579337432a21e24f2",
+    "repoId": 1501741176,
+    "firstSeen": "2026-12-26T06:22:12.301Z"
+  },
   "i1eanch.obsidian-for-orca@0.15.0": {
     "commit": "091e8abdf6e8377f24d5685f1715627d3995c2d1",
     "contentHash": "72629b70108a26f407c4d73f2aaf97b790cbdef6c07855fab9720a72d751a04b",
