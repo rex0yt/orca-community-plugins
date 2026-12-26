@@ -2291,6 +2291,12 @@
     "repoId": 1454216419,
     "firstSeen": "2026-11-11T17:14:43.097Z"
   },
+  "answerzhao.agent-token-usage@0.1.0": {
+    "commit": "1b9568c0ed857594f5751a6c5084c4d6168e4559",
+    "contentHash": "6d3a83f28de0e20807f52aed8f1c0685ffc46fdf04846b210e8fe1d9704a7c80",
+    "repoId": 1503093316,
+    "firstSeen": "2026-12-26T03:08:59.733Z"
+  },
   "anthony-fp.agent-inbox@0.2.2": {
     "commit": "c134b3a18670f16f319d3348ed47e3256dd233b1",
     "contentHash": "9125025e29600aee04d1ee25365a044e8a4648ab1cf03eb26088cc738e71ccb2",
@@ -5950,6 +5956,12 @@
     "contentHash": "2a3b9648721e788b116341ceb626478f81a3079070d98fa53f2fdd5aeaea016c",
     "repoId": 1511152563,
     "firstSeen": "2026-12-26T00:33:06.298Z"
+  },
+  "chenpu17.eyecare-themes@0.1.13": {
+    "commit": "ec4eba993e22186f31e9f5a95af333970c8df087",
+    "contentHash": "ceddd4bcd90c06a7bec842577c9bf0c79757a8275c9de5ac456ab4b8b3bfdcb0",
+    "repoId": 1511152563,
+    "firstSeen": "2026-12-26T03:08:59.733Z"
   },
   "chenpu17.eyecare-themes@0.1.6": {
     "commit": "da58182f9ac85b644cb5444067e7b2f292d02ba1",
@@ -29195,6 +29207,12 @@
     "repoId": 1476182109,
     "firstSeen": "2026-11-29T04:19:06.114Z"
   },
+  "skillguild-ai.codespaces-for-orca@0.1.0": {
+    "commit": "6bf9cb19d4f3cedd874ef17584615e083e024146",
+    "contentHash": "f2bcb64308c654030fefdfe31bd922bc31be86dcb6f2fc253148f994c07f1242",
+    "repoId": 1511946135,
+    "firstSeen": "2026-12-26T03:08:59.733Z"
+  },
   "skillguild-ai.heyfleet@0.5.1": {
     "commit": "81804ea9c2da3ef7392aacaf540283f330d133df",
     "contentHash": "2958c9f8eef1f95d92a11d92188cedda59c37e39c33746a604d829b350c2a378",
@@ -33599,6 +33617,12 @@
     "repoId": 1511513326,
     "firstSeen": "2026-12-26T02:18:58.584Z"
   },
+  "wsiscool.onsite-ssh-tunnel@0.1.4": {
+    "commit": "731ebbc45493c5cff6c9d9730381889f8a298618",
+    "contentHash": "201b1d6ce7aef02ca7a7a9dad0cc678967a0cc8ae5c335a952b46c2c4df29a88",
+    "repoId": 1511513326,
+    "firstSeen": "2026-12-26T03:08:59.733Z"
+  },
   "wsiscool.sftp-manager@0.2.1": {
     "commit": "0d82d7634a38b0282a5aaf1afcb0d79fcd11c0eb",
     "contentHash": "95cc0a78225a74521ae95eeb0dcf5db6dadb4e174e352c4c8f5a23cc536f3d90",
@@ -33712,6 +33736,12 @@
     "contentHash": "6c7d1d71ae7f763f0cac6514c000a308a96739966c90f6f7fb13a10a233db669",
     "repoId": 1487846012,
     "firstSeen": "2026-12-25T14:42:16.742Z"
+  },
+  "wurenrumian.mist-white@1.1.3": {
+    "commit": "1fc7712619b8b7a829f3e76f4b482905a08d0e85",
+    "contentHash": "01dc4430db97dd7e2394b76bdc85cb34cfc952876211c0e3d75c2a5ea0fbcf79",
+    "repoId": 1487846012,
+    "firstSeen": "2026-12-26T03:08:59.733Z"
   },
   "wurenrumian.night-owl-custom@1.0.0": {
     "commit": "b13e75840312447b1df6f9b24d8ded9b7b2aec2e",
@@ -35422,6 +35452,12 @@
     "contentHash": "30280e5e821ab373feee31af647fe20f8edb58363d4d66ceb03e57ba1af41738",
     "repoId": 1473811939,
     "firstSeen": "2026-11-28T16:16:07.586Z"
+  },
+  "yoshhiide.session-board@0.2.16": {
+    "commit": "dc4f2ae97760792e43718db504d91cb669deb4e5",
+    "contentHash": "d87b51e3afd00a13b62df8a68167e722258f35db561e828849eb5a548cb70621",
+    "repoId": 1473811939,
+    "firstSeen": "2026-12-26T03:08:59.733Z"
   },
   "yoshhiide.session-board@0.2.6": {
     "commit": "dc1e11254c2af9b5dca677cafc49134c162894ee",

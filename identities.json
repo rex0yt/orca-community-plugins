@@ -683,6 +683,12 @@
     "repository": "anonalabs/anona-compute-orca",
     "firstSeen": "2026-11-11T17:14:43.097Z"
   },
+  "answerzhao.agent-token-usage": {
+    "repoId": 1503093316,
+    "ownerId": 12807826,
+    "repository": "AnswerZhao/orca-plugin-agent-token-usage",
+    "firstSeen": "2026-12-26T03:08:59.733Z"
+  },
   "anthony-fp.agent-inbox": {
     "repoId": 1447664604,
     "ownerId": 30504,
@@ -7819,6 +7825,12 @@
     "ownerId": 198209872,
     "repository": "sjlee42/seasons",
     "firstSeen": "2026-11-29T02:42:30.766Z"
+  },
+  "skillguild-ai.codespaces-for-orca": {
+    "repoId": 1511946135,
+    "ownerId": 270405946,
+    "repository": "skillguild-ai/codespaces-for-orca",
+    "firstSeen": "2026-12-26T03:08:59.733Z"
   },
   "skillguild-ai.heyfleet": {
     "repoId": 1508734022,
