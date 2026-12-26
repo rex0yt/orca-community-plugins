@@ -3071,6 +3071,12 @@
     "repoId": 1511244688,
     "firstSeen": "2026-12-26T04:20:45.042Z"
   },
+  "aronnaxlin.share-card@0.2.4": {
+    "commit": "837e97e60a63d663e577d142b2b7b66ce6510df7",
+    "contentHash": "bfef198d70456264ad56e3f9c97e10072d94fd0f68c13b07ff397a1803769385",
+    "repoId": 1511244688,
+    "firstSeen": "2026-12-26T04:42:52.318Z"
+  },
   "arookieofc.jetbrains-icons@2.40.0": {
     "commit": "5adf8451dae02f3a7f04f2c6e6e4ebb9a0123499",
     "contentHash": "8a503859c29042aec0a310e8b1692379597419375c9a76b590c28e4fc6ff91eb",
@@ -27707,6 +27713,12 @@
     "repoId": 1509571883,
     "firstSeen": "2026-12-26T03:42:48.803Z"
   },
+  "s486tt-ship-it.read-aloud@3.10.2": {
+    "commit": "174b51626bc5cb3117bf7697511a0211bd29e9b5",
+    "contentHash": "4ca102a1b0013fcd87f96e5ee116f9bea8ce93bb06574142935dad1aa3c3c612",
+    "repoId": 1509571883,
+    "firstSeen": "2026-12-26T04:42:52.318Z"
+  },
   "s486tt-ship-it.read-aloud@3.9.0": {
     "commit": "c357485b23447f0ae3eb9090e8affea4f447b211",
     "contentHash": "0c30cab327c542119f6b1f9da893683a6ef3cbc58eebd0fada1c21c51d58111f",
@@ -35560,6 +35572,12 @@
     "contentHash": "d87b51e3afd00a13b62df8a68167e722258f35db561e828849eb5a548cb70621",
     "repoId": 1473811939,
     "firstSeen": "2026-12-26T03:08:59.733Z"
+  },
+  "yoshhiide.session-board@0.2.17": {
+    "commit": "aba6575b763898ca723cb10de39069c5b0c0ab3d",
+    "contentHash": "735c99edd4b20c0e9829e53cbd9087df22ce04929210f6dd0a249df60b973b39",
+    "repoId": 1473811939,
+    "firstSeen": "2026-12-26T04:42:52.318Z"
   },
   "yoshhiide.session-board@0.2.6": {
     "commit": "dc1e11254c2af9b5dca677cafc49134c162894ee",
