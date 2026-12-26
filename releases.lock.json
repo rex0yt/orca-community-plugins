@@ -16481,6 +16481,12 @@
     "repoId": 1502681044,
     "firstSeen": "2026-12-23T04:18:28.541Z"
   },
+  "kar1n1911.roundtable@1.6.0": {
+    "commit": "f24d5bbe18b00d97e75494357de28009be3657ab",
+    "contentHash": "8c30efa6741926470de59f59e2456cbc05f4c1a7a98d719ec249295f4b9eec36",
+    "repoId": 1502681044,
+    "firstSeen": "2026-12-26T06:44:09.849Z"
+  },
   "karazum.fizz-syntax@0.1.0": {
     "commit": "aec7fbc85f9cbb9be0d709e996051f20dcd79762",
     "contentHash": "360f5d14dd226e403b175d2f88f82b8d387de50c51a6a678c5340bda47896687",
@@ -18664,6 +18670,12 @@
     "contentHash": "af5b567fca6f69322cac5de33d1ca6d4a9d5f3d58ed81d10f20f6c71fb8b3a11",
     "repoId": 1500469926,
     "firstSeen": "2026-12-21T07:42:39.068Z"
+  },
+  "liyd-607.ugreen-nas@1.0.1": {
+    "commit": "c1aa88765d13b30a6b6860caf65e0069720e2975",
+    "contentHash": "e10b616b9bf0a1da86de8c1701c467576ff1d82104810ab0812b6e62616ae408",
+    "repoId": 1512195639,
+    "firstSeen": "2026-12-26T06:44:09.849Z"
   },
   "liyifei457435758-rgb.antigravity-theme@1.0.0": {
     "commit": "2cd39ceec42eb0fe6d4360db08e662bce051106c",
