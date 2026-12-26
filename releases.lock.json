@@ -16313,6 +16313,12 @@
     "repoId": 1478583828,
     "firstSeen": "2026-12-04T22:43:05.576Z"
   },
+  "kaichenqu.multica-inbox@0.3.0": {
+    "commit": "2e29b1c9f85c36cf840f28068b1947753f057b97",
+    "contentHash": "bff71e6b0e890568549cc6b955b7ff78213ca44949b6aa6262c6de4f443c1a60",
+    "repoId": 1478583828,
+    "firstSeen": "2026-12-26T05:21:13.202Z"
+  },
   "kaigregliu.token-usage@0.1.5": {
     "commit": "dd7893e3dc8a9f8affabe8dd3588dbbafbf5198b",
     "contentHash": "bad9d8b0a34512479616804159feebf96620bd28683033c1cd900cc3c3ac4987",
