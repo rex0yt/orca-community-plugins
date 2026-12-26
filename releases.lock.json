@@ -5933,6 +5933,12 @@
     "repoId": 1511152563,
     "firstSeen": "2026-12-25T11:42:51.973Z"
   },
+  "chenpu17.eyecare-themes@0.1.12": {
+    "commit": "c5b163ad6ef1a0efe859da0f8f25c46e648ce1f9",
+    "contentHash": "2a3b9648721e788b116341ceb626478f81a3079070d98fa53f2fdd5aeaea016c",
+    "repoId": 1511152563,
+    "firstSeen": "2026-12-26T00:33:06.298Z"
+  },
   "chenpu17.eyecare-themes@0.1.6": {
     "commit": "da58182f9ac85b644cb5444067e7b2f292d02ba1",
     "contentHash": "fc219f21bbee2308b8c5af2e34fe04d6ddea04773a38aa3c1e38d3419690709c",
@@ -9628,6 +9634,12 @@
     "contentHash": "8a53b98ff27c6131ee0e4e47956b005854ca503a804ac1ed797d0a72e6524eec",
     "repoId": 1448741097,
     "firstSeen": "2026-12-24T20:15:31.203Z"
+  },
+  "ebbop.italiano@1.4.323": {
+    "commit": "5aed4d20e9c8b0addd4fe41f7fa656c8d813e404",
+    "contentHash": "3a8664489bb496daf4d81818a34634afe91d2aba4f62f78fe43050c8c220f76c",
+    "repoId": 1448741097,
+    "firstSeen": "2026-12-26T00:33:06.298Z"
   },
   "ebrgr.backlog-md@0.1.0": {
     "commit": "4054862a86a7eb50e36020d17b4394d30cdc120e",
