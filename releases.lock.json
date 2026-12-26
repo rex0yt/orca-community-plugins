@@ -21095,6 +21095,12 @@
     "repoId": 1483065336,
     "firstSeen": "2026-12-25T05:42:45.111Z"
   },
+  "meteorpark.looknmedam@0.24.0": {
+    "commit": "9c9f4f28ea5b275d2314ce600f692198d156f8be",
+    "contentHash": "df29375140df51b65d5bec6120bb721ed4678a50cf7ad24f1d360f4faab341ee",
+    "repoId": 1483065336,
+    "firstSeen": "2026-12-26T01:43:16.782Z"
+  },
   "meteorpark.looknmedam@0.8.0": {
     "commit": "2e010e8f3a77e1a62adc8c963f8c55dce8f9c6bc",
     "contentHash": "184eb6931221100657634a3c4a0a2ce1337daff288bcea34c608cb45d88044e5",
@@ -24227,6 +24233,12 @@
     "repoId": 1509651683,
     "firstSeen": "2026-12-25T05:19:59.218Z"
   },
+  "oddieradhie.delivery-desk@0.2.3": {
+    "commit": "704b19309bccaac08c6a39530b9aa7a4624e8b88",
+    "contentHash": "5903211ef5503a24433059d3b55838991e15bc1da30781f08b96bfd7fff18730",
+    "repoId": 1509651683,
+    "firstSeen": "2026-12-26T01:43:16.782Z"
+  },
   "oddieradhie.jenkins@1.0.0": {
     "commit": "d8f1a041edbcd21f54a2a16b7d04c85e4228ccd6",
     "contentHash": "6013213ee5e60a0dd747ed459b364c713a3df996c5656d9c7e2c85ca73b31439",
@@ -24958,6 +24970,12 @@
     "contentHash": "84f27261d2beb762984ce2517721294eec2e99b87136c7daab99bf50e6c93cf8",
     "repoId": 1505086990,
     "firstSeen": "2026-12-25T05:42:45.111Z"
+  },
+  "otherwow.bot-attendance@1.6.0": {
+    "commit": "d16ec4d2a76cecd012df8a1fd7850c07bc2e5bcd",
+    "contentHash": "1ca6ad36b319801310e0438ac5600fb4be274dc2715cf1447dbda51d628b9126",
+    "repoId": 1505086990,
+    "firstSeen": "2026-12-26T01:43:16.782Z"
   },
   "othmanadi.md-audio-speech@1.1.0": {
     "commit": "3bac66e9b8248b20786edea7386352136a06215b",
@@ -33214,6 +33232,12 @@
     "contentHash": "807d170c0ab88aee5fd7ed058e38ba02ddbc9a7974f52642277c717073e67fdf",
     "repoId": 1453595219,
     "firstSeen": "2026-12-25T08:08:38.472Z"
+  },
+  "wilsonliu123.token-pulse@0.4.4": {
+    "commit": "888bcd4a66a24e90649f15abf26f9b3213e4b800",
+    "contentHash": "748c9bcb28c85f4017c2a094f3e541e3b9fe572536118f92df0040b57f42662e",
+    "repoId": 1453595219,
+    "firstSeen": "2026-12-26T01:43:16.782Z"
   },
   "wizhelp.proxmox-visualizer@0.1.0": {
     "commit": "e661097caf596d55b3c6518f1a7acf0b0954c59a",
